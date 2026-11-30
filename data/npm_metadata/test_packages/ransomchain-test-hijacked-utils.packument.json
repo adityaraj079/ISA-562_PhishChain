@@ -1,0 +1,122 @@
+{
+ "name": "ransomchain-test-hijacked-utils",
+ "dist-tags": {
+  "latest": "1.0.3"
+ },
+ "time": {
+  "1.0.0": "2022-03-01T12:00:00.000Z",
+  "1.0.1": "2022-03-20T12:00:00.000Z",
+  "1.0.2": "2022-05-04T12:00:00.000Z",
+  "1.0.3": "2024-01-15T12:00:00.000Z"
+ },
+ "versions": {
+  "1.0.0": {
+   "name": "ransomchain-test-hijacked-utils",
+   "version": "1.0.0",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {},
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-hijacked-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-original"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-original"
+   },
+   "dist": {
+    "unpackedSize": 3000,
+    "fileCount": 3
+   }
+  },
+  "1.0.1": {
+   "name": "ransomchain-test-hijacked-utils",
+   "version": "1.0.1",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {},
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-hijacked-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-original"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-original"
+   },
+   "dist": {
+    "unpackedSize": 3050,
+    "fileCount": 3
+   }
+  },
+  "1.0.2": {
+   "name": "ransomchain-test-hijacked-utils",
+   "version": "1.0.2",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {},
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-hijacked-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-original"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-original"
+   },
+   "dist": {
+    "unpackedSize": 3100,
+    "fileCount": 3
+   }
+  },
+  "1.0.3": {
+   "name": "ransomchain-test-hijacked-utils",
+   "version": "1.0.3",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js",
+    "postinstall": "node -e \"console.log('RansomChain harmless test hook - no action taken')\""
+   },
+   "dependencies": {
+    "ransomchain-test-helper": "^1.0.0"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-newcomer"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-newcomer"
+   },
+   "dist": {
+    "unpackedSize": 9800,
+    "fileCount": 5
+   }
+  }
+ },
+ "_provenance": "simulated harmless test fixture"
+}

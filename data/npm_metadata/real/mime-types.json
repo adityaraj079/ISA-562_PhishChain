@@ -1,0 +1,1187 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 58,
+ "dist-tags": {
+  "latest": "3.0.2",
+  "next": "3.0.0"
+ },
+ "name": "mime-types",
+ "time": {
+  "2.0.14": "2015-06-06T22:55:10.695Z",
+  "2.1.0": "2015-06-08T03:53:55.197Z",
+  "2.1.1": "2015-06-08T14:30:21.703Z",
+  "2.1.10": "2016-02-15T22:27:21.187Z",
+  "2.1.11": "2016-05-02T05:02:47.292Z",
+  "2.1.12": "2016-09-18T22:23:37.122Z",
+  "2.1.13": "2016-11-18T21:39:28.247Z",
+  "2.1.14": "2017-01-15T05:29:02.108Z",
+  "2.1.15": "2017-03-24T03:55:55.438Z",
+  "2.1.16": "2017-07-25T02:42:39.330Z",
+  "2.1.17": "2017-09-02T03:26:34.147Z",
+  "2.1.18": "2018-02-16T17:34:21.420Z",
+  "2.1.19": "2018-07-18T05:29:59.712Z",
+  "2.1.2": "2015-06-26T02:31:38.715Z",
+  "2.1.20": "2018-08-26T22:07:10.102Z",
+  "2.1.21": "2018-10-20T03:37:07.996Z",
+  "2.1.22": "2019-02-14T22:47:38.276Z",
+  "2.1.23": "2019-04-18T04:41:15.063Z",
+  "2.1.24": "2019-04-21T03:46:47.001Z",
+  "2.1.25": "2019-11-12T14:18:16.771Z",
+  "2.1.26": "2020-01-06T03:47:55.198Z",
+  "2.1.27": "2020-04-24T03:36:12.387Z",
+  "2.1.28": "2021-01-02T04:28:59.153Z",
+  "2.1.29": "2021-02-18T00:33:48.436Z",
+  "2.1.3": "2015-07-13T22:21:31.913Z",
+  "2.1.30": "2021-04-02T05:06:28.101Z",
+  "2.1.31": "2021-06-01T17:29:08.384Z",
+  "2.1.32": "2021-07-27T17:39:18.598Z",
+  "2.1.33": "2021-10-01T17:09:22.903Z",
+  "2.1.34": "2021-11-09T04:30:21.904Z",
+  "2.1.35": "2022-03-12T18:04:43.042Z",
+  "2.1.4": "2015-07-31T01:37:15.784Z",
+  "2.1.5": "2015-08-20T18:14:08.205Z",
+  "2.1.6": "2015-09-04T00:14:46.978Z",
+  "2.1.7": "2015-09-20T18:44:04.903Z",
+  "2.1.8": "2015-12-01T05:55:42.054Z",
+  "2.1.9": "2016-01-06T17:52:14.411Z",
+  "3.0.0": "2024-08-31T13:57:14.134Z",
+  "3.0.1": "2025-03-26T22:53:47.851Z",
+  "3.0.2": "2025-11-20T11:12:29.693Z",
+  "created": "2014-05-02T15:54:00.885Z",
+  "modified": "2025-11-20T11:12:29.913Z"
+ },
+ "versions": {
+  "2.0.14": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.12.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.0.14"
+  },
+  "2.1.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.13.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.0"
+  },
+  "2.1.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.13.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.1"
+  },
+  "2.1.10": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.22.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.10"
+  },
+  "2.1.11": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.23.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.11"
+  },
+  "2.1.12": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.24.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.12"
+  },
+  "2.1.13": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.25.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.13"
+  },
+  "2.1.14": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.26.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.14"
+  },
+  "2.1.15": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.27.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.15"
+  },
+  "2.1.16": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.29.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.16"
+  },
+  "2.1.17": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.30.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.17"
+  },
+  "2.1.18": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.33.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 14341
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.18"
+  },
+  "2.1.19": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.35.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 14676
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.19"
+  },
+  "2.1.2": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.14.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.2"
+  },
+  "2.1.20": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.36.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 14871
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.20"
+  },
+  "2.1.21": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.37.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 14860
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.21"
+  },
+  "2.1.22": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.38.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 15532
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.22"
+  },
+  "2.1.23": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.39.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 15698
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.23"
+  },
+  "2.1.24": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.40.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 15858
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.24"
+  },
+  "2.1.25": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.42.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 16062
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.25"
+  },
+  "2.1.26": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.43.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 16332
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.26"
+  },
+  "2.1.27": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.44.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 16721
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.27"
+  },
+  "2.1.28": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.45.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17239
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.28"
+  },
+  "2.1.29": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.46.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17269
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.29"
+  },
+  "2.1.3": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.15.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.3"
+  },
+  "2.1.30": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.47.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17521
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.30"
+  },
+  "2.1.31": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.48.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17728
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.31"
+  },
+  "2.1.32": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.49.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17879
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.32"
+  },
+  "2.1.33": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.50.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 18034
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.33"
+  },
+  "2.1.34": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.51.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 18023
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.34"
+  },
+  "2.1.35": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "1.52.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 18272
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "2.1.35"
+  },
+  "2.1.4": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.16.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.4"
+  },
+  "2.1.5": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.17.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.5"
+  },
+  "2.1.6": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.18.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.6"
+  },
+  "2.1.7": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.19.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.7"
+  },
+  "2.1.8": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.20.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.8"
+  },
+  "2.1.9": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "mime-db": "~1.21.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/mime-types"
+   },
+   "scripts": {},
+   "version": "2.1.9"
+  },
+  "3.0.0": {
+   "_npmUser": {
+    "name": "wesleytodd"
+   },
+   "dependencies": {
+    "mime-db": "^1.53.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 22277
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "ulisesgascon"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "3.0.0"
+  },
+  "3.0.1": {
+   "_npmUser": {
+    "name": "ulisesgascon"
+   },
+   "dependencies": {
+    "mime-db": "^1.54.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 22341
+   },
+   "maintainers": [
+    {
+     "name": "blakeembrey"
+    },
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "ulisesgascon"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "3.0.1"
+  },
+  "3.0.2": {
+   "_npmUser": {
+    "name": "ulisesgascon"
+   },
+   "dependencies": {
+    "mime-db": "^1.54.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 22871
+   },
+   "maintainers": [
+    {
+     "name": "blakeembrey"
+    },
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "ulisesgascon"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "mime-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/mime-types.git"
+   },
+   "scripts": {},
+   "version": "3.0.2"
+  }
+ }
+}

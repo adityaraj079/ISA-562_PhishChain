@@ -1,0 +1,1523 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 245,
+ "dist-tags": {
+  "latest": "14.3.1",
+  "legacy": "9.3.8"
+ },
+ "name": "inquirer",
+ "time": {
+  "0.8.1": "2015-01-21T07:00:01.717Z",
+  "1.3.0": "2016-11-24T03:58:51.286Z",
+  "12.10.0": "2025-10-13T21:25:14.265Z",
+  "12.11.0": "2025-11-08T19:45:43.868Z",
+  "12.11.1": "2025-11-12T21:41:13.082Z",
+  "12.9.1": "2025-08-08T21:15:51.544Z",
+  "12.9.2": "2025-08-13T18:19:16.405Z",
+  "12.9.3": "2025-08-17T17:42:25.689Z",
+  "12.9.4": "2025-08-24T20:37:47.135Z",
+  "12.9.5": "2025-09-14T14:08:58.878Z",
+  "12.9.6": "2025-09-14T15:56:49.996Z",
+  "13.0.0": "2025-11-16T22:28:14.445Z",
+  "13.0.1": "2025-11-17T01:53:43.681Z",
+  "13.0.2": "2025-12-02T20:49:45.142Z",
+  "13.1.0": "2025-12-13T17:55:16.005Z",
+  "13.2.0": "2026-01-11T18:34:19.857Z",
+  "13.2.1": "2026-01-20T22:37:12.623Z",
+  "13.2.2": "2026-01-28T22:34:03.726Z",
+  "13.2.3": "2026-02-14T19:33:46.860Z",
+  "13.2.4": "2026-02-14T20:12:35.805Z",
+  "13.2.5": "2026-02-16T18:44:49.320Z",
+  "13.3.0": "2026-02-22T22:16:37.573Z",
+  "13.3.1": "2026-03-15T20:15:09.545Z",
+  "13.3.2": "2026-03-15T20:48:47.147Z",
+  "13.4.0": "2026-04-06T19:34:49.003Z",
+  "13.4.1": "2026-04-07T16:32:23.002Z",
+  "13.4.2": "2026-04-19T16:52:14.647Z",
+  "13.4.3": "2026-05-10T17:14:08.653Z",
+  "14.0.0": "2026-05-25T19:47:41.063Z",
+  "14.0.1": "2026-05-29T21:56:40.063Z",
+  "14.0.2": "2026-05-31T17:42:44.844Z",
+  "14.1.0": "2026-08-19T17:29:55.376Z",
+  "14.2.0": "2026-08-26T23:04:18.247Z",
+  "14.2.1": "2026-09-02T21:53:38.215Z",
+  "14.2.2": "2026-09-07T17:58:32.185Z",
+  "14.2.3": "2026-10-04T17:41:33.243Z",
+  "14.2.4": "2026-10-19T21:42:24.525Z",
+  "14.2.5": "2026-10-27T00:50:04.704Z",
+  "14.3.0": "2026-11-10T22:14:57.305Z",
+  "14.3.1": "2026-11-22T00:03:47.381Z",
+  "8.2.7": "2025-08-08T21:23:22.420Z",
+  "9.3.8": "2025-09-14T14:26:21.347Z",
+  "created": "2013-05-19T20:15:49.971Z",
+  "modified": "2026-11-22T00:03:47.721Z"
+ },
+ "versions": {
+  "12.10.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^1.0.1",
+    "@inquirer/core": "^10.3.0",
+    "@inquirer/prompts": "^7.9.0",
+    "@inquirer/type": "^3.0.9",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71926
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.10.0"
+  },
+  "12.11.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^1.0.2",
+    "@inquirer/core": "^10.3.1",
+    "@inquirer/prompts": "^7.10.0",
+    "@inquirer/type": "^3.0.10",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 72687
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.11.0"
+  },
+  "12.11.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^1.0.2",
+    "@inquirer/core": "^10.3.2",
+    "@inquirer/prompts": "^7.10.1",
+    "@inquirer/type": "^3.0.10",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 72803
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.11.1"
+  },
+  "12.9.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/core": "^10.1.15",
+    "@inquirer/prompts": "^7.8.1",
+    "@inquirer/type": "^3.0.8",
+    "ansi-escapes": "^4.3.2",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71921
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.9.1"
+  },
+  "12.9.2": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/core": "^10.1.15",
+    "@inquirer/prompts": "^7.8.2",
+    "@inquirer/type": "^3.0.8",
+    "ansi-escapes": "^4.3.2",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71921
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.9.2"
+  },
+  "12.9.3": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/core": "^10.1.15",
+    "@inquirer/prompts": "^7.8.3",
+    "@inquirer/type": "^3.0.8",
+    "ansi-escapes": "^4.3.2",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71921
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.9.3"
+  },
+  "12.9.4": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/core": "^10.2.0",
+    "@inquirer/prompts": "^7.8.4",
+    "@inquirer/type": "^3.0.8",
+    "ansi-escapes": "^4.3.2",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71920
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.9.4"
+  },
+  "12.9.5": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/core": "^10.2.1",
+    "@inquirer/prompts": "^7.8.5",
+    "@inquirer/type": "^3.0.8",
+    "ansi-escapes": "^4.3.2",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71920
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.9.5"
+  },
+  "12.9.6": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^1.0.0",
+    "@inquirer/core": "^10.2.2",
+    "@inquirer/prompts": "^7.8.6",
+    "@inquirer/type": "^3.0.8",
+    "mute-stream": "^2.0.0",
+    "run-async": "^4.0.5",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 71876
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "12.9.6"
+  },
+  "13.0.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.0",
+    "@inquirer/core": "^11.0.0",
+    "@inquirer/prompts": "^8.0.0",
+    "@inquirer/type": "^4.0.0",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 95135
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.0.0"
+  },
+  "13.0.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.1",
+    "@inquirer/core": "^11.0.1",
+    "@inquirer/prompts": "^8.0.1",
+    "@inquirer/type": "^4.0.1",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 48306
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.0.1"
+  },
+  "13.0.2": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.2",
+    "@inquirer/core": "^11.0.2",
+    "@inquirer/prompts": "^8.0.2",
+    "@inquirer/type": "^4.0.2",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 48367
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.0.2"
+  },
+  "13.1.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.2",
+    "@inquirer/core": "^11.1.0",
+    "@inquirer/prompts": "^8.1.0",
+    "@inquirer/type": "^4.0.2",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 48398
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.1.0"
+  },
+  "13.2.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.1",
+    "@inquirer/prompts": "^8.2.0",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51282
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.2.0"
+  },
+  "13.2.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.1",
+    "@inquirer/prompts": "^8.2.0",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51798
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.2.1"
+  },
+  "13.2.2": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.1",
+    "@inquirer/prompts": "^8.2.0",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51758
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.2.2"
+  },
+  "13.2.3": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.2",
+    "@inquirer/prompts": "^8.2.1",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51758
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.2.3"
+  },
+  "13.2.4": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.3",
+    "@inquirer/prompts": "^8.2.1",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51758
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.2.4"
+  },
+  "13.2.5": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.4",
+    "@inquirer/prompts": "^8.2.1",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51758
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.2.5"
+  },
+  "13.3.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.5",
+    "@inquirer/prompts": "^8.3.0",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 51758
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.3.0"
+  },
+  "13.3.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.3",
+    "@inquirer/core": "^11.1.6",
+    "@inquirer/prompts": "^8.3.1",
+    "@inquirer/type": "^4.0.3",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 3,
+    "unpackedSize": 25677
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.3.1"
+  },
+  "13.3.2": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.4",
+    "@inquirer/core": "^11.1.7",
+    "@inquirer/prompts": "^8.3.2",
+    "@inquirer/type": "^4.0.4",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 48782
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.3.2"
+  },
+  "13.4.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.5",
+    "@inquirer/core": "^11.1.8",
+    "@inquirer/prompts": "^8.4.0",
+    "@inquirer/type": "^4.0.5",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 49224
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.4.0"
+  },
+  "13.4.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.5",
+    "@inquirer/core": "^11.1.8",
+    "@inquirer/prompts": "^8.4.1",
+    "@inquirer/type": "^4.0.5",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 49224
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.4.1"
+  },
+  "13.4.2": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.5",
+    "@inquirer/core": "^11.1.9",
+    "@inquirer/prompts": "^8.4.2",
+    "@inquirer/type": "^4.0.5",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 49234
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.4.2"
+  },
+  "13.4.3": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.5",
+    "@inquirer/core": "^11.1.10",
+    "@inquirer/prompts": "^8.4.3",
+    "@inquirer/type": "^4.0.5",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6",
+    "rxjs": "^7.8.2"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 49620
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "13.4.3"
+  },
+  "14.0.0": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.6",
+    "@inquirer/core": "^11.2.0",
+    "@inquirer/prompts": "^8.5.0",
+    "@inquirer/type": "^4.0.6",
+    "mute-stream": "^4.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60369
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.0.0"
+  },
+  "14.0.1": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.7",
+    "@inquirer/core": "^11.2.1",
+    "@inquirer/prompts": "^8.5.1",
+    "@inquirer/type": "^4.0.7",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60358
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.0.1"
+  },
+  "14.0.2": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.7",
+    "@inquirer/core": "^11.2.1",
+    "@inquirer/prompts": "^8.5.2",
+    "@inquirer/type": "^4.0.7",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60358
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.0.2"
+  },
+  "14.1.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.7",
+    "@inquirer/core": "^12.0.0",
+    "@inquirer/prompts": "^8.6.0",
+    "@inquirer/type": "^4.0.7",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60415
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.1.0"
+  },
+  "14.2.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.7",
+    "@inquirer/core": "^12.0.1",
+    "@inquirer/prompts": "^8.7.0",
+    "@inquirer/type": "^4.1.0",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60343
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.2.0"
+  },
+  "14.2.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.8",
+    "@inquirer/core": "^12.0.2",
+    "@inquirer/prompts": "^8.7.1",
+    "@inquirer/type": "4.1.1",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60342
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.2.1"
+  },
+  "14.2.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.8",
+    "@inquirer/core": "^12.0.3",
+    "@inquirer/prompts": "^8.7.2",
+    "@inquirer/type": "4.1.1",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60342
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.2.2"
+  },
+  "14.2.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.9",
+    "@inquirer/core": "^12.0.4",
+    "@inquirer/prompts": "^8.7.3",
+    "@inquirer/type": "4.2.0",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60883
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.2.3"
+  },
+  "14.2.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.9",
+    "@inquirer/core": "^12.0.5",
+    "@inquirer/prompts": "^8.7.4",
+    "@inquirer/type": "4.2.0",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60883
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.2.4"
+  },
+  "14.2.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.0.10",
+    "@inquirer/core": "^12.0.6",
+    "@inquirer/prompts": "^8.7.5",
+    "@inquirer/type": "4.2.1",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 60884
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.2.5"
+  },
+  "14.3.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.1.0",
+    "@inquirer/core": "^12.1.0",
+    "@inquirer/prompts": "^8.8.0",
+    "@inquirer/type": "4.3.0",
+    "mute-stream": "^4.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 61284
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.3.0"
+  },
+  "14.3.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@inquirer/ansi": "^2.1.1",
+    "@inquirer/core": "^12.1.1",
+    "@inquirer/prompts": "^8.8.1",
+    "@inquirer/type": "4.3.1",
+    "mute-stream": "^3.0.0",
+    "run-async": "^4.0.6"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 61011
+   },
+   "maintainers": [
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "14.3.1"
+  },
+  "8.2.7": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/external-editor": "^1.0.0",
+    "ansi-escapes": "^4.2.1",
+    "chalk": "^4.1.1",
+    "cli-cursor": "^3.1.0",
+    "cli-width": "^3.0.0",
+    "figures": "^3.0.0",
+    "lodash": "^4.17.21",
+    "mute-stream": "0.0.8",
+    "ora": "^5.4.1",
+    "run-async": "^2.4.0",
+    "rxjs": "^7.5.5",
+    "string-width": "^4.1.0",
+    "strip-ansi": "^6.0.0",
+    "through": "^2.3.6",
+    "wrap-ansi": "^6.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 87642
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "8.2.7"
+  },
+  "9.3.8": {
+   "_npmUser": {
+    "name": "sboudrias"
+   },
+   "dependencies": {
+    "@inquirer/external-editor": "^1.0.2",
+    "@inquirer/figures": "^1.0.3",
+    "ansi-escapes": "^4.3.2",
+    "cli-width": "^4.1.0",
+    "mute-stream": "1.0.0",
+    "ora": "^5.4.1",
+    "run-async": "^3.0.0",
+    "rxjs": "^7.8.1",
+    "string-width": "^4.2.3",
+    "strip-ansi": "^6.0.1",
+    "wrap-ansi": "^6.2.0",
+    "yoctocolors-cjs": "^2.1.2"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 90442
+   },
+   "maintainers": [
+    {
+     "name": "danielchatfield"
+    },
+    {
+     "name": "mischah"
+    },
+    {
+     "name": "ruyadorno"
+    },
+    {
+     "name": "sboudrias"
+    }
+   ],
+   "name": "inquirer",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/SBoudrias/Inquirer.js.git"
+   },
+   "scripts": {},
+   "version": "9.3.8"
+  }
+ }
+}

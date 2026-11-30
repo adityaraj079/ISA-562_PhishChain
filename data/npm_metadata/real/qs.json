@@ -1,0 +1,1120 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 158,
+ "dist-tags": {
+  "latest": "6.17.1",
+  "v5.x-latest": "5.2.1",
+  "v6.0-latest": "6.0.6",
+  "v6.1-latest": "6.1.4",
+  "v6.10-latest": "6.10.7",
+  "v6.11-latest": "6.11.4",
+  "v6.12-latest": "6.12.6",
+  "v6.13-latest": "6.13.4",
+  "v6.14-latest": "6.14.3",
+  "v6.15-latest": "6.15.4",
+  "v6.16-latest": "6.16.2",
+  "v6.2-latest": "6.2.6",
+  "v6.3-latest": "6.3.5",
+  "v6.4-latest": "6.4.3",
+  "v6.5-latest": "6.5.5",
+  "v6.6-latest": "6.6.3",
+  "v6.7-latest": "6.7.5",
+  "v6.8-latest": "6.8.5",
+  "v6.9-latest": "6.9.9"
+ },
+ "name": "qs",
+ "time": {
+  "6.0.5": "2026-02-12T08:12:43.529Z",
+  "6.0.6": "2026-02-13T00:41:06.253Z",
+  "6.1.3": "2026-02-12T08:12:31.574Z",
+  "6.1.4": "2026-02-13T00:41:23.090Z",
+  "6.10.6": "2026-02-12T08:10:48.799Z",
+  "6.10.7": "2026-02-13T00:42:57.548Z",
+  "6.11.3": "2026-02-12T08:10:29.301Z",
+  "6.11.4": "2026-02-13T00:43:02.782Z",
+  "6.12.4": "2026-02-12T08:10:06.495Z",
+  "6.12.5": "2026-02-13T00:43:12.005Z",
+  "6.12.6": "2026-10-27T18:46:20.406Z",
+  "6.13.3": "2026-02-13T00:43:50.039Z",
+  "6.13.4": "2026-10-27T18:57:42.156Z",
+  "6.14.3": "2026-10-27T19:11:10.393Z",
+  "6.15.0": "2026-02-15T06:54:45.700Z",
+  "6.15.1": "2026-04-08T19:37:55.541Z",
+  "6.15.2": "2026-05-16T23:19:19.539Z",
+  "6.15.3": "2026-06-24T20:03:49.752Z",
+  "6.15.4": "2026-10-27T19:21:37.563Z",
+  "6.16.0": "2026-08-29T23:50:15.803Z",
+  "6.16.1": "2026-10-14T22:06:17.002Z",
+  "6.16.2": "2026-10-27T19:27:00.389Z",
+  "6.17.0": "2026-10-27T06:23:47.002Z",
+  "6.17.1": "2026-10-28T23:41:47.540Z",
+  "6.2.5": "2026-02-12T08:12:20.709Z",
+  "6.2.6": "2026-02-13T00:41:49.825Z",
+  "6.3.4": "2026-02-12T08:12:10.328Z",
+  "6.3.5": "2026-02-13T00:41:53.740Z",
+  "6.4.2": "2026-02-12T08:12:00.853Z",
+  "6.4.3": "2026-02-13T00:42:07.407Z",
+  "6.5.4": "2026-02-12T08:11:49.692Z",
+  "6.5.5": "2026-02-13T00:42:29.092Z",
+  "6.6.2": "2026-02-12T08:11:35.725Z",
+  "6.6.3": "2026-02-13T00:42:34.237Z",
+  "6.7.4": "2026-02-12T08:11:24.601Z",
+  "6.7.5": "2026-02-13T00:42:38.912Z",
+  "6.8.4": "2026-02-12T08:11:10.589Z",
+  "6.8.5": "2026-02-13T00:42:44.050Z",
+  "6.9.8": "2026-02-12T08:10:59.407Z",
+  "6.9.9": "2026-02-13T00:42:49.518Z",
+  "created": "2011-02-04T04:40:23.617Z",
+  "modified": "2026-10-28T23:41:47.644Z"
+ },
+ "versions": {
+  "6.0.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 39,
+    "unpackedSize": 1509421
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.0.5"
+  },
+  "6.0.6": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 36,
+    "unpackedSize": 1272156
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.0.6"
+  },
+  "6.1.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 39,
+    "unpackedSize": 1511408
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.1.3"
+  },
+  "6.1.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 36,
+    "unpackedSize": 1274143
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.1.4"
+  },
+  "6.10.6": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.4"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 244326
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.10.6"
+  },
+  "6.10.7": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.4"
+   },
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 245020
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.10.7"
+  },
+  "6.11.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.4"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 256647
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.11.3"
+  },
+  "6.11.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.4"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 257341
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.11.4"
+  },
+  "6.12.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.6"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 251510
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.12.4"
+  },
+  "6.12.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.6"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 252206
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.12.5"
+  },
+  "6.12.6": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 256159
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.12.6"
+  },
+  "6.13.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.0.6"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 258841
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.13.3"
+  },
+  "6.13.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 262800
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.13.4"
+  },
+  "6.14.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 301341
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.14.3"
+  },
+  "6.15.0": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 306988
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.15.0"
+  },
+  "6.15.1": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 312854
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.15.1"
+  },
+  "6.15.2": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "side-channel": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 322295
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.15.2"
+  },
+  "6.15.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 346555
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.15.3"
+  },
+  "6.15.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 350486
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.15.4"
+  },
+  "6.16.0": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 374851
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.16.0"
+  },
+  "6.16.1": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 418793
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.16.1"
+  },
+  "6.16.2": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 422702
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.16.2"
+  },
+  "6.17.0": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 450716
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.17.0"
+  },
+  "6.17.1": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "es-define-property": "^1.0.1",
+    "side-channel": "^1.1.1"
+   },
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 459008
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.17.1"
+  },
+  "6.2.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 97526
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.2.5"
+  },
+  "6.2.6": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 97388
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.2.6"
+  },
+  "6.3.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 111604
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.3.4"
+  },
+  "6.3.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 111739
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.3.5"
+  },
+  "6.4.2": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 115963
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.4.2"
+  },
+  "6.4.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 116098
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.4.3"
+  },
+  "6.5.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 126291
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.5.4"
+  },
+  "6.5.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 126426
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.5.5"
+  },
+  "6.6.2": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 156935
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.6.2"
+  },
+  "6.6.3": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 148077
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.6.3"
+  },
+  "6.7.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 169900
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.7.4"
+  },
+  "6.7.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 161042
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.7.5"
+  },
+  "6.8.4": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 171105
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.8.4"
+  },
+  "6.8.5": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 162247
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.8.5"
+  },
+  "6.9.8": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 180393
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.9.8"
+  },
+  "6.9.9": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 171535
+   },
+   "maintainers": [
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "qs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ljharb/qs.git"
+   },
+   "scripts": {},
+   "version": "6.9.9"
+  }
+ }
+}

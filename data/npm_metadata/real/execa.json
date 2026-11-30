@@ -1,0 +1,1515 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:14+00:00",
+ "_total_versions": 70,
+ "dist-tags": {
+  "latest": "10.2.1",
+  "next": "2.0.0-alpha.0"
+ },
+ "name": "execa",
+ "time": {
+  "10.0.0": "2026-07-17T00:32:39.689Z",
+  "10.0.1": "2026-07-31T02:11:27.763Z",
+  "10.1.0": "2026-10-06T16:05:04.120Z",
+  "10.1.1": "2026-10-13T07:00:14.368Z",
+  "10.2.0": "2026-10-18T05:43:13.506Z",
+  "10.2.1": "2026-10-23T09:16:50.918Z",
+  "3.3.0": "2019-11-12T10:07:50.203Z",
+  "3.4.0": "2019-11-25T10:19:23.519Z",
+  "4.0.0": "2019-12-19T09:49:46.049Z",
+  "4.0.1": "2020-05-08T14:19:42.795Z",
+  "4.0.2": "2020-05-22T14:08:36.806Z",
+  "4.0.3": "2020-07-07T18:32:23.136Z",
+  "4.1.0": "2020-10-28T11:30:52.359Z",
+  "5.0.0": "2020-12-03T05:19:51.155Z",
+  "5.0.1": "2021-05-30T17:44:36.615Z",
+  "5.1.0": "2021-06-02T17:36:50.972Z",
+  "5.1.1": "2021-06-04T16:38:11.620Z",
+  "6.0.0": "2021-11-17T11:06:04.038Z",
+  "6.1.0": "2022-02-13T10:40:34.019Z",
+  "7.0.0": "2023-02-11T17:17:41.259Z",
+  "7.1.0": "2023-03-11T23:56:50.346Z",
+  "7.1.1": "2023-03-14T19:44:10.464Z",
+  "7.2.0": "2023-07-27T00:21:48.750Z",
+  "8.0.0": "2023-08-19T00:27:07.586Z",
+  "8.0.1": "2023-08-19T15:43:49.166Z",
+  "9.0.0": "2024-05-08T20:24:36.054Z",
+  "9.0.1": "2024-05-09T17:08:56.044Z",
+  "9.0.2": "2024-05-10T06:11:55.996Z",
+  "9.1.0": "2024-05-13T14:41:33.759Z",
+  "9.2.0": "2024-06-06T17:44:07.194Z",
+  "9.3.0": "2024-06-21T18:22:21.706Z",
+  "9.3.1": "2024-08-14T19:59:27.851Z",
+  "9.4.0": "2024-09-16T22:41:06.438Z",
+  "9.4.1": "2024-10-16T19:01:22.009Z",
+  "9.5.0": "2024-10-27T07:55:20.023Z",
+  "9.5.1": "2024-10-29T07:27:04.290Z",
+  "9.5.2": "2024-12-07T23:12:12.891Z",
+  "9.5.3": "2025-05-08T20:11:08.632Z",
+  "9.6.0": "2025-05-26T21:59:25.151Z",
+  "9.6.1": "2025-11-29T20:53:46.888Z",
+  "created": "2015-12-05T23:03:32.752Z",
+  "modified": "2026-10-23T09:16:51.124Z"
+ },
+ "versions": {
+  "10.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.1",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "path-key": "^4.0.0",
+    "pretty-ms": "^9.3.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "which-command": "^0.1.0",
+    "yoctocolors": "^2.1.2"
+   },
+   "dist": {
+    "fileCount": 145,
+    "unpackedSize": 358342
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "10.0.0"
+  },
+  "10.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.1",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.3.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "which-command": "^0.1.0",
+    "yoctocolors": "^2.1.2"
+   },
+   "dist": {
+    "fileCount": 145,
+    "unpackedSize": 360571
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "10.0.1"
+  },
+  "10.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.1",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.3.1",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "which-command": "^0.1.0",
+    "yoctocolors": "^2.2.0"
+   },
+   "dist": {
+    "fileCount": 146,
+    "unpackedSize": 392299
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "10.1.0"
+  },
+  "10.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.1",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.3.1",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "which-command": "^0.1.0",
+    "yoctocolors": "^2.2.0"
+   },
+   "dist": {
+    "fileCount": 147,
+    "unpackedSize": 413410
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "10.1.1"
+  },
+  "10.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.1",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.3.1",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "which-command": "^0.1.0",
+    "yoctocolors": "^2.2.0"
+   },
+   "dist": {
+    "fileCount": 148,
+    "unpackedSize": 424747
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "10.2.0"
+  },
+  "10.2.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.1",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.3.1",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "which-command": "^0.1.0",
+    "yoctocolors": "^2.2.0"
+   },
+   "dist": {
+    "fileCount": 148,
+    "unpackedSize": 424921
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "10.2.1"
+  },
+  "3.3.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "p-finally": "^2.0.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 52934
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "3.3.0"
+  },
+  "3.4.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "p-finally": "^2.0.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 53960
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "3.4.0"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 55369
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "4.0.0"
+  },
+  "4.0.1": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 55476
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "4.0.1"
+  },
+  "4.0.2": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 55554
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "4.0.2"
+  },
+  "4.0.3": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 55590
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "4.0.3"
+  },
+  "4.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.0",
+    "get-stream": "^5.0.0",
+    "human-signals": "^1.1.1",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.0",
+    "onetime": "^5.1.0",
+    "signal-exit": "^3.0.2",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 56040
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "4.1.0"
+  },
+  "5.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.0",
+    "human-signals": "^2.1.0",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.1",
+    "onetime": "^5.1.2",
+    "signal-exit": "^3.0.3",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 55471
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "5.0.0"
+  },
+  "5.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.0",
+    "human-signals": "^2.1.0",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.1",
+    "onetime": "^5.1.2",
+    "signal-exit": "^3.0.3",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 55699
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "5.0.1"
+  },
+  "5.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.0",
+    "human-signals": "^2.1.0",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.1",
+    "onetime": "^5.1.2",
+    "signal-exit": "^3.0.3",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 57498
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "5.1.0"
+  },
+  "5.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.0",
+    "human-signals": "^2.1.0",
+    "is-stream": "^2.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^4.0.1",
+    "onetime": "^5.1.2",
+    "signal-exit": "^3.0.3",
+    "strip-final-newline": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 57525
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "5.1.1"
+  },
+  "6.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.1",
+    "human-signals": "^3.0.1",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.0.1",
+    "onetime": "^6.0.0",
+    "signal-exit": "^3.0.5",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 56711
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "6.0.0"
+  },
+  "6.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.1",
+    "human-signals": "^3.0.1",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^3.0.7",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 58260
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "6.1.0"
+  },
+  "7.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.1",
+    "human-signals": "^4.3.0",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^3.0.7",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 58145
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "7.0.0"
+  },
+  "7.1.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.1",
+    "human-signals": "^4.3.0",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^3.0.7",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 13,
+    "unpackedSize": 76053
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "7.1.0"
+  },
+  "7.1.1": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.1",
+    "human-signals": "^4.3.0",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^3.0.7",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 13,
+    "unpackedSize": 77042
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "7.1.1"
+  },
+  "7.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^6.0.1",
+    "human-signals": "^4.3.0",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^3.0.7",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 13,
+    "unpackedSize": 78941
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "7.2.0"
+  },
+  "8.0.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^8.0.1",
+    "human-signals": "^5.0.0",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 13,
+    "unpackedSize": 79424
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "8.0.0"
+  },
+  "8.0.1": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "cross-spawn": "^7.0.3",
+    "get-stream": "^8.0.1",
+    "human-signals": "^5.0.0",
+    "is-stream": "^3.0.0",
+    "merge-stream": "^2.0.0",
+    "npm-run-path": "^5.1.0",
+    "onetime": "^6.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 13,
+    "unpackedSize": 80144
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "8.0.1"
+  },
+  "9.0.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^7.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 125,
+    "unpackedSize": 288824
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.0.0"
+  },
+  "9.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^7.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 117,
+    "unpackedSize": 257907
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.0.1"
+  },
+  "9.0.2": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^7.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 129,
+    "unpackedSize": 310789
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.0.2"
+  },
+  "9.1.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^7.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 129,
+    "unpackedSize": 311022
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.1.0"
+  },
+  "9.2.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^7.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 137,
+    "unpackedSize": 314014
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.2.0"
+  },
+  "9.3.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^7.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 320815
+   },
+   "maintainers": null,
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.3.0"
+  },
+  "9.3.1": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^5.2.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 322819
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.3.1"
+  },
+  "9.4.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 322959
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.4.0"
+  },
+  "9.4.1": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 323477
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.4.1"
+  },
+  "9.5.0": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 323685
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.5.0"
+  },
+  "9.5.1": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 324065
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.5.1"
+  },
+  "9.5.2": {
+   "_npmUser": {
+    "name": "ehmicky"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 141,
+    "unpackedSize": 324196
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.5.2"
+  },
+  "9.5.3": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.3",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.0",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.0.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 142,
+    "unpackedSize": 324313
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.5.3"
+  },
+  "9.6.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.6",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.2.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.1.1"
+   },
+   "dist": {
+    "fileCount": 142,
+    "unpackedSize": 324314
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.6.0"
+  },
+  "9.6.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@sindresorhus/merge-streams": "^4.0.0",
+    "cross-spawn": "^7.0.6",
+    "figures": "^6.1.0",
+    "get-stream": "^9.0.0",
+    "human-signals": "^8.0.1",
+    "is-plain-obj": "^4.1.0",
+    "is-stream": "^4.0.1",
+    "npm-run-path": "^6.0.0",
+    "pretty-ms": "^9.2.0",
+    "signal-exit": "^4.1.0",
+    "strip-final-newline": "^4.0.0",
+    "yoctocolors": "^2.1.1"
+   },
+   "dist": {
+    "fileCount": 142,
+    "unpackedSize": 325374
+   },
+   "maintainers": [
+    {
+     "name": "ehmicky"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "execa",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/execa.git"
+   },
+   "scripts": {},
+   "version": "9.6.1"
+  }
+ }
+}

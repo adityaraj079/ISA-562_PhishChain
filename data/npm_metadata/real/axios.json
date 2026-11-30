@@ -1,0 +1,1306 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:14+00:00",
+ "_total_versions": 148,
+ "dist-tags": {
+  "latest": "1.21.1",
+  "next": "1.7.0-beta.2",
+  "old-version": "0.30.0",
+  "v0x": "0.35.0"
+ },
+ "name": "axios",
+ "time": {
+  "0.30.0": "2025-03-26T17:55:30.023Z",
+  "0.30.1": "2025-08-04T18:21:01.791Z",
+  "0.30.2": "2025-09-27T10:29:01.127Z",
+  "0.30.3": "2026-02-18T17:19:20.081Z",
+  "0.30.4": "2026-03-31T01:00:57.285Z",
+  "0.31.0": "2026-04-12T09:59:51.437Z",
+  "0.31.1": "2026-04-19T17:11:34.320Z",
+  "0.32.0": "2026-05-04T18:08:25.798Z",
+  "0.33.0": "2026-06-14T18:07:21.271Z",
+  "0.34.0": "2026-09-16T07:18:01.205Z",
+  "0.35.0": "2026-11-03T07:17:49.288Z",
+  "1.10.0": "2025-06-14T12:11:51.341Z",
+  "1.11.0": "2025-07-23T06:05:16.520Z",
+  "1.12.0": "2025-09-11T19:33:13.459Z",
+  "1.12.1": "2025-09-12T14:19:34.109Z",
+  "1.12.2": "2025-09-14T12:59:27.346Z",
+  "1.13.0": "2025-10-27T16:08:14.422Z",
+  "1.13.1": "2025-10-28T18:55:32.544Z",
+  "1.13.2": "2025-11-04T20:01:20.058Z",
+  "1.13.3": "2026-01-25T14:21:38.842Z",
+  "1.13.4": "2026-01-27T18:18:38.613Z",
+  "1.13.5": "2026-02-08T11:05:13.696Z",
+  "1.13.6": "2026-02-27T15:35:51.983Z",
+  "1.14.0": "2026-03-27T19:01:40.915Z",
+  "1.14.1": "2026-03-31T00:21:58.168Z",
+  "1.15.0": "2026-04-08T16:09:38.623Z",
+  "1.15.1": "2026-04-19T17:07:36.011Z",
+  "1.15.2": "2026-04-21T17:53:03.731Z",
+  "1.16.0": "2026-05-02T15:04:00.274Z",
+  "1.16.1": "2026-05-13T16:22:46.037Z",
+  "1.17.0": "2026-06-03T06:58:28.145Z",
+  "1.18.0": "2026-06-14T18:07:37.143Z",
+  "1.18.1": "2026-06-22T18:28:17.985Z",
+  "1.19.0": "2026-07-29T17:07:54.912Z",
+  "1.20.0": "2026-08-26T08:20:14.517Z",
+  "1.21.0": "2026-10-27T07:18:54.313Z",
+  "1.21.1": "2026-11-09T16:17:55.565Z",
+  "1.8.1": "2025-02-26T09:07:00.236Z",
+  "1.8.2": "2025-03-07T07:41:11.719Z",
+  "1.8.3": "2025-03-12T07:24:04.212Z",
+  "1.8.4": "2025-03-19T19:27:47.752Z",
+  "1.9.0": "2025-04-24T20:18:59.701Z",
+  "created": "2014-08-29T23:08:36.810Z",
+  "modified": "2026-11-09T16:17:55.824Z"
+ },
+ "versions": {
+  "0.30.0": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 70,
+    "unpackedSize": 869071
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.30.0"
+  },
+  "0.30.1": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 70,
+    "unpackedSize": 869150
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.30.1"
+  },
+  "0.30.2": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 72,
+    "unpackedSize": 872037
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.30.2"
+  },
+  "0.30.3": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 72,
+    "unpackedSize": 874741
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.30.3"
+  },
+  "0.31.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 74,
+    "unpackedSize": 886532
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.31.0"
+  },
+  "0.31.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 74,
+    "unpackedSize": 912411
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.31.1"
+  },
+  "0.32.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 963808
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.32.0"
+  },
+  "0.33.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 990575
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.33.0"
+  },
+  "0.34.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 78,
+    "unpackedSize": 1059523
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.34.0"
+  },
+  "0.35.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.4",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 80,
+    "unpackedSize": 1149355
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "0.35.0"
+  },
+  "1.10.0": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2165128
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.10.0"
+  },
+  "1.11.0": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2177355
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.11.0"
+  },
+  "1.12.0": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2237771
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.12.0"
+  },
+  "1.12.1": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2238457
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.12.1"
+  },
+  "1.12.2": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2241796
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.12.2"
+  },
+  "1.13.0": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2291032
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.0"
+  },
+  "1.13.1": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2291796
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.1"
+  },
+  "1.13.2": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2292298
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.2"
+  },
+  "1.13.3": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2333939
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.3"
+  },
+  "1.13.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.4",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2333264
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.4"
+  },
+  "1.13.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.11",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2338733
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.5"
+  },
+  "1.13.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.11",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2423319
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.13.6"
+  },
+  "1.14.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.11",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 86,
+    "unpackedSize": 2408136
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.14.0"
+  },
+  "1.15.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.11",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 87,
+    "unpackedSize": 2445962
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.15.0"
+  },
+  "1.15.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.11",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 87,
+    "unpackedSize": 2503738
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.15.1"
+  },
+  "1.15.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.11",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 87,
+    "unpackedSize": 2535735
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.15.2"
+  },
+  "1.16.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.5",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 87,
+    "unpackedSize": 2763426
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.16.0"
+  },
+  "1.16.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.5",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 88,
+    "unpackedSize": 2813064
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.16.1"
+  },
+  "1.17.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.5",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 1652671
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.17.0"
+  },
+  "1.18.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.5",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 1745809
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.18.0"
+  },
+  "1.18.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.5",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 1772607
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.18.1"
+  },
+  "1.19.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.6",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 87,
+    "unpackedSize": 1867705
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.19.0"
+  },
+  "1.20.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.6",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 89,
+    "unpackedSize": 1983343
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.20.0"
+  },
+  "1.21.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.0",
+    "form-data": "^4.0.6",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 92,
+    "unpackedSize": 2215223
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.21.0"
+  },
+  "1.21.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.16.2",
+    "form-data": "^4.0.6",
+    "https-proxy-agent": "^5.0.1",
+    "proxy-from-env": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 92,
+    "unpackedSize": 2235438
+   },
+   "maintainers": [
+    {
+     "name": "jasonsaayman"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.21.1"
+  },
+  "1.8.1": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2140813
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.8.1"
+  },
+  "1.8.2": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2140651
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.8.2"
+  },
+  "1.8.3": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2142312
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.8.3"
+  },
+  "1.8.4": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2142875
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.8.4"
+  },
+  "1.9.0": {
+   "_npmUser": {
+    "name": "jasonsaayman"
+   },
+   "dependencies": {
+    "follow-redirects": "^1.15.6",
+    "form-data": "^4.0.0",
+    "proxy-from-env": "^1.1.0"
+   },
+   "dist": {
+    "fileCount": 85,
+    "unpackedSize": 2155396
+   },
+   "maintainers": [
+    {
+     "name": "emilyemorehouse"
+    },
+    {
+     "name": "jasonsaayman"
+    },
+    {
+     "name": "mzabriskie"
+    },
+    {
+     "name": "nickuraltsev"
+    }
+   ],
+   "name": "axios",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axios/axios.git"
+   },
+   "scripts": {},
+   "version": "1.9.0"
+  }
+ }
+}

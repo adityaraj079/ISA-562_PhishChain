@@ -1,0 +1,2124 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 94,
+ "dist-tags": {
+  "latest": "2.0.10",
+  "legacy": "1.0.41",
+  "next": "2.0.0"
+ },
+ "name": "ua-parser-js",
+ "time": {
+  "0.3.0": "2012-07-28T20:54:44.026Z",
+  "0.3.1": "2012-09-10T20:20:00.942Z",
+  "0.4.0": "2012-09-14T20:57:54.701Z",
+  "0.4.1": "2012-09-17T18:04:46.834Z",
+  "0.4.13": "2012-11-28T08:53:08.175Z",
+  "0.4.15": "2012-12-05T04:16:44.852Z",
+  "0.4.3": "2012-09-21T17:22:56.478Z",
+  "0.4.4": "2012-10-22T09:08:22.907Z",
+  "0.4.6": "2012-11-02T11:32:02.442Z",
+  "0.4.7": "2012-11-06T10:47:25.024Z",
+  "0.5.1": "2013-01-25T13:31:43.684Z",
+  "0.5.11": "2013-02-07T16:28:17.480Z",
+  "0.5.12": "2013-02-15T03:27:50.741Z",
+  "0.5.15": "2013-03-05T14:07:51.010Z",
+  "0.5.2": "2013-01-28T12:25:58.465Z",
+  "0.5.20": "2013-03-16T07:40:04.255Z",
+  "0.5.22": "2013-03-20T05:06:21.724Z",
+  "0.5.23": "2013-03-20T06:07:12.618Z",
+  "0.5.25": "2013-03-22T06:27:07.654Z",
+  "0.5.27": "2013-03-26T07:19:53.728Z",
+  "0.5.3": "2013-02-05T15:37:01.349Z",
+  "0.6.0": "2013-04-04T06:50:31.599Z",
+  "0.6.2": "2013-07-04T12:36:10.667Z",
+  "0.7.0": "2014-06-25T07:47:33.048Z",
+  "0.7.1": "2014-10-19T10:06:38.811Z",
+  "0.7.10": "2015-12-12T12:12:29.429Z",
+  "0.7.11": "2016-11-06T17:39:55.270Z",
+  "0.7.12": "2016-11-14T03:31:33.789Z",
+  "0.7.13": "2017-06-22T07:21:36.408Z",
+  "0.7.14": "2017-07-19T12:47:34.873Z",
+  "0.7.15": "2017-10-12T02:29:39.998Z",
+  "0.7.16": "2017-10-12T05:13:04.568Z",
+  "0.7.17": "2017-10-12T08:18:01.762Z",
+  "0.7.18": "2018-05-04T16:18:07.045Z",
+  "0.7.19": "2018-10-25T18:36:50.279Z",
+  "0.7.20": "2019-06-08T14:53:29.472Z",
+  "0.7.21": "2019-12-19T18:16:14.356Z",
+  "0.7.22": "2020-09-12T09:15:07.793Z",
+  "0.7.23": "2020-12-10T04:19:29.137Z",
+  "0.7.24": "2021-02-12T03:02:48.105Z",
+  "0.7.25": "2021-03-24T09:02:44.830Z",
+  "0.7.26": "2021-03-27T14:35:49.434Z",
+  "0.7.27": "2021-04-02T11:28:17.797Z",
+  "0.7.28": "2021-04-10T14:42:47.159Z",
+  "0.7.29": "2021-10-22T12:15:21.378Z",
+  "0.7.3": "2014-11-09T14:12:36.569Z",
+  "0.7.30": "2021-10-22T16:16:08.807Z",
+  "0.7.31": "2021-10-27T07:02:53.068Z",
+  "0.7.32": "2022-10-15T09:40:09.992Z",
+  "0.7.33": "2023-01-22T15:33:20.167Z",
+  "0.7.34": "2023-03-05T14:21:07.975Z",
+  "0.7.35": "2023-04-01T23:13:09.178Z",
+  "0.7.36": "2023-09-09T13:59:29.197Z",
+  "0.7.37": "2023-10-27T12:47:26.646Z",
+  "0.7.38": "2024-05-28T14:23:45.560Z",
+  "0.7.39": "2024-09-11T13:55:19.323Z",
+  "0.7.4": "2015-04-06T18:58:58.378Z",
+  "0.7.40": "2024-12-21T07:56:57.181Z",
+  "0.7.41": "2025-08-19T12:44:58.278Z",
+  "0.7.6": "2015-04-14T18:42:32.420Z",
+  "0.7.7": "2015-05-01T10:29:49.151Z",
+  "0.7.9": "2015-07-18T21:10:26.295Z",
+  "0.8.0": "2021-10-22T12:16:06.877Z",
+  "0.8.1": "2021-10-22T16:23:53.062Z",
+  "1.0.0": "2021-10-22T12:16:19.726Z",
+  "1.0.1": "2021-10-22T16:26:19.004Z",
+  "1.0.2": "2021-10-27T10:24:04.532Z",
+  "1.0.32": "2022-10-15T09:40:36.992Z",
+  "1.0.33": "2023-01-22T15:32:50.234Z",
+  "1.0.34": "2023-03-05T14:21:20.761Z",
+  "1.0.35": "2023-04-01T23:13:21.362Z",
+  "1.0.36": "2023-09-09T14:02:42.383Z",
+  "1.0.37": "2023-10-27T12:51:13.949Z",
+  "1.0.38": "2024-05-28T14:24:43.180Z",
+  "1.0.39": "2024-09-14T02:35:54.527Z",
+  "1.0.40": "2024-12-21T08:01:56.221Z",
+  "1.0.41": "2025-08-19T12:45:30.307Z",
+  "2.0.0": "2024-11-18T01:27:23.540Z",
+  "2.0.0-alpha.1": "2023-03-29T11:03:42.695Z",
+  "2.0.0-alpha.2": "2023-04-03T01:00:50.062Z",
+  "2.0.0-alpha.3": "2023-08-17T04:44:30.527Z",
+  "2.0.0-beta.1": "2023-10-05T12:44:05.105Z",
+  "2.0.0-beta.2": "2024-02-01T04:28:05.574Z",
+  "2.0.0-beta.3": "2024-06-07T18:23:00.158Z",
+  "2.0.0-rc.1": "2024-10-29T15:38:30.987Z",
+  "2.0.0-rc.2": "2024-11-08T02:54:35.384Z",
+  "2.0.0-rc.3": "2024-11-13T10:59:07.641Z",
+  "2.0.1": "2025-02-04T14:57:01.927Z",
+  "2.0.10": "2026-05-21T06:32:19.841Z",
+  "2.0.2": "2025-02-09T18:00:12.597Z",
+  "2.0.3": "2025-03-14T18:06:56.665Z",
+  "2.0.4": "2025-06-24T03:53:12.129Z",
+  "2.0.5": "2025-09-09T13:56:40.283Z",
+  "2.0.6": "2025-10-10T03:51:52.463Z",
+  "2.0.7": "2025-12-09T06:30:00.031Z",
+  "2.0.8": "2026-01-13T09:15:19.437Z",
+  "2.0.9": "2026-02-03T15:50:07.888Z",
+  "created": "2012-07-28T20:54:42.902Z",
+  "modified": "2026-11-16T13:53:14.756Z"
+ },
+ "versions": {
+  "0.3.0": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": "git://github.com/faisalman/ua-parser-js.git",
+   "scripts": {},
+   "version": "0.3.0"
+  },
+  "0.3.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.3.1"
+  },
+  "0.4.0": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.0"
+  },
+  "0.4.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.1"
+  },
+  "0.4.13": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.13"
+  },
+  "0.4.15": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.15"
+  },
+  "0.4.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.3"
+  },
+  "0.4.4": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.4"
+  },
+  "0.4.6": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.6"
+  },
+  "0.4.7": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.4.7"
+  },
+  "0.5.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.1"
+  },
+  "0.5.11": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.11"
+  },
+  "0.5.12": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.12"
+  },
+  "0.5.15": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.15"
+  },
+  "0.5.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.2"
+  },
+  "0.5.20": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.20"
+  },
+  "0.5.22": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.22"
+  },
+  "0.5.23": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.23"
+  },
+  "0.5.25": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.25"
+  },
+  "0.5.27": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.27"
+  },
+  "0.5.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.5.3"
+  },
+  "0.6.0": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.6.0"
+  },
+  "0.6.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.6.2"
+  },
+  "0.7.0": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.0"
+  },
+  "0.7.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.1"
+  },
+  "0.7.10": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.10"
+  },
+  "0.7.11": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.11"
+  },
+  "0.7.12": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.12"
+  },
+  "0.7.13": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.13"
+  },
+  "0.7.14": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.14"
+  },
+  "0.7.15": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.15"
+  },
+  "0.7.16": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.16"
+  },
+  "0.7.17": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.17"
+  },
+  "0.7.18": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 16,
+    "unpackedSize": 203398
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.18"
+  },
+  "0.7.19": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 213388
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.19"
+  },
+  "0.7.20": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 210509
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.20"
+  },
+  "0.7.21": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 216084
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.21"
+  },
+  "0.7.22": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 216356
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.22"
+  },
+  "0.7.23": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 227825
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.23"
+  },
+  "0.7.24": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 230712
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.24"
+  },
+  "0.7.25": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 245552
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.25"
+  },
+  "0.7.26": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 289129
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.26"
+  },
+  "0.7.27": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 294854
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.27"
+  },
+  "0.7.28": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 300519
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.28"
+  },
+  "0.7.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.3"
+  },
+  "0.7.30": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 327144
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.30"
+  },
+  "0.7.31": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 328403
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.31"
+  },
+  "0.7.32": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 103445
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.32"
+  },
+  "0.7.33": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 103783
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.33"
+  },
+  "0.7.34": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 109130
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.34"
+  },
+  "0.7.35": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 110096
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.35"
+  },
+  "0.7.36": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 110073
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.36"
+  },
+  "0.7.37": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 112080
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.37"
+  },
+  "0.7.38": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 112992
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.38"
+  },
+  "0.7.39": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 115721
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.39"
+  },
+  "0.7.4": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.4"
+  },
+  "0.7.40": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 118884
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.40"
+  },
+  "0.7.41": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 124426
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.41"
+  },
+  "0.7.6": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.6"
+  },
+  "0.7.7": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.7"
+  },
+  "0.7.9": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.7.9"
+  },
+  "0.8.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 327140
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "0.8.1"
+  },
+  "1.0.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 327140
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.1"
+  },
+  "1.0.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 328394
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.2"
+  },
+  "1.0.32": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 103445
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.32"
+  },
+  "1.0.33": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 103785
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.33"
+  },
+  "1.0.34": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 109130
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.34"
+  },
+  "1.0.35": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 110096
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.35"
+  },
+  "1.0.36": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 110073
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.36"
+  },
+  "1.0.37": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 112080
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.37"
+  },
+  "1.0.38": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 112992
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.38"
+  },
+  "1.0.39": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 115721
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.39"
+  },
+  "1.0.40": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 118884
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.40"
+  },
+  "1.0.41": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 8,
+    "unpackedSize": 124449
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "1.0.41"
+  },
+  "2.0.0": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 200,
+    "unpackedSize": 1128356
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0"
+  },
+  "2.0.0-alpha.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 204811
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.1"
+  },
+  "2.0.0-alpha.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 206950
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.2"
+  },
+  "2.0.0-alpha.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 14,
+    "unpackedSize": 224982
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.3"
+  },
+  "2.0.0-beta.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 13,
+    "unpackedSize": 245902
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-beta.1"
+  },
+  "2.0.0-beta.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 17,
+    "unpackedSize": 263083
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-beta.2"
+  },
+  "2.0.0-beta.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 18,
+    "unpackedSize": 273244
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-beta.3"
+  },
+  "2.0.0-rc.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.1"
+   },
+   "dist": {
+    "fileCount": 200,
+    "unpackedSize": 1116846
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-rc.1"
+  },
+  "2.0.0-rc.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.1",
+    "is-standalone-pwa": "^0.1.0",
+    "ua-is-frozen": "^0.1.1"
+   },
+   "dist": {
+    "fileCount": 200,
+    "unpackedSize": 1117549
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-rc.2"
+  },
+  "2.0.0-rc.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 200,
+    "unpackedSize": 1124327
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-rc.3"
+  },
+  "2.0.1": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 203,
+    "unpackedSize": 1202521
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.1"
+  },
+  "2.0.10": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 211,
+    "unpackedSize": 1320012
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.10"
+  },
+  "2.0.2": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "@types/node-fetch": "^2.6.12",
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "node-fetch": "^2.7.0",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 203,
+    "unpackedSize": 1202491
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.2"
+  },
+  "2.0.3": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "@types/node-fetch": "^2.6.12",
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "node-fetch": "^2.7.0",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 203,
+    "unpackedSize": 1210045
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.3"
+  },
+  "2.0.4": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "@types/node-fetch": "^2.6.12",
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "node-fetch": "^2.7.0",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 203,
+    "unpackedSize": 1226174
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.4"
+  },
+  "2.0.5": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2",
+    "undici": "^7.12.0"
+   },
+   "dist": {
+    "fileCount": 203,
+    "unpackedSize": 1274693
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.5"
+  },
+  "2.0.6": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 203,
+    "unpackedSize": 1282718
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.6"
+  },
+  "2.0.7": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 212,
+    "unpackedSize": 1294267
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.7"
+  },
+  "2.0.8": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 29,
+    "unpackedSize": 479326
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.8"
+  },
+  "2.0.9": {
+   "_npmUser": {
+    "name": "faisalman"
+   },
+   "dependencies": {
+    "detect-europe-js": "^0.1.2",
+    "is-standalone-pwa": "^0.1.1",
+    "ua-is-frozen": "^0.1.2"
+   },
+   "dist": {
+    "fileCount": 211,
+    "unpackedSize": 1309928
+   },
+   "maintainers": [
+    {
+     "name": "faisalman"
+    }
+   ],
+   "name": "ua-parser-js",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faisalman/ua-parser-js.git"
+   },
+   "scripts": {},
+   "version": "2.0.9"
+  }
+ }
+}

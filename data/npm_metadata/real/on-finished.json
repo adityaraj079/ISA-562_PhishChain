@@ -1,0 +1,240 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 9,
+ "dist-tags": {
+  "latest": "2.4.2"
+ },
+ "name": "on-finished",
+ "time": {
+  "2.0.0": "2014-08-16T05:19:04.281Z",
+  "2.1.0": "2014-08-17T02:49:35.720Z",
+  "2.1.1": "2014-10-23T01:19:12.662Z",
+  "2.2.0": "2014-12-23T06:51:30.412Z",
+  "2.2.1": "2015-04-23T01:33:13.247Z",
+  "2.3.0": "2015-05-27T01:58:14.758Z",
+  "2.4.0": "2022-02-21T16:32:52.633Z",
+  "2.4.1": "2022-02-22T16:10:48.714Z",
+  "2.4.2": "2026-10-22T13:21:19.221Z",
+  "created": "2014-08-16T05:19:04.281Z",
+  "modified": "2026-10-22T13:21:19.676Z"
+ },
+ "versions": {
+  "2.0.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.0.5"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/on-finished"
+   },
+   "scripts": {},
+   "version": "2.0.0"
+  },
+  "2.1.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.0.5"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/on-finished"
+   },
+   "scripts": {},
+   "version": "2.1.0"
+  },
+  "2.1.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/on-finished"
+   },
+   "scripts": {},
+   "version": "2.1.1"
+  },
+  "2.2.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/on-finished"
+   },
+   "scripts": {},
+   "version": "2.2.0"
+  },
+  "2.2.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/on-finished"
+   },
+   "scripts": {},
+   "version": "2.2.1"
+  },
+  "2.3.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.1.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jshttp/on-finished"
+   },
+   "scripts": {},
+   "version": "2.3.0"
+  },
+  "2.4.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.1.1"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 13502
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/on-finished.git"
+   },
+   "scripts": {},
+   "version": "2.4.0"
+  },
+  "2.4.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "ee-first": "1.1.1"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 13679
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/on-finished.git"
+   },
+   "scripts": {},
+   "version": "2.4.1"
+  },
+  "2.4.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "ee-first": "1.1.1"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12172
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "ulisesgascon"
+    }
+   ],
+   "name": "on-finished",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jshttp/on-finished.git"
+   },
+   "scripts": {},
+   "version": "2.4.2"
+  }
+ }
+}

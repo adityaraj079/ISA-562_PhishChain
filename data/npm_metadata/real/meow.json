@@ -1,0 +1,1303 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 46,
+ "dist-tags": {
+  "latest": "14.1.0"
+ },
+ "name": "meow",
+ "time": {
+  "0.0.0": "2013-01-24T03:46:15.395Z",
+  "10.0.0": "2021-05-05T15:17:55.700Z",
+  "10.0.1": "2021-06-08T07:25:06.672Z",
+  "10.1.0": "2021-07-15T22:22:47.235Z",
+  "10.1.1": "2021-07-29T12:11:04.938Z",
+  "10.1.2": "2021-11-21T06:50:44.661Z",
+  "10.1.3": "2022-06-21T21:46:03.764Z",
+  "10.1.4": "2022-09-27T14:07:10.648Z",
+  "10.1.5": "2022-10-03T14:24:46.777Z",
+  "11.0.0": "2022-10-11T03:50:51.861Z",
+  "12.0.0": "2023-05-02T13:00:27.046Z",
+  "12.0.1": "2023-05-04T13:53:40.755Z",
+  "12.1.0": "2023-08-16T11:08:13.368Z",
+  "12.1.1": "2023-08-27T23:09:44.998Z",
+  "13.0.0": "2023-12-22T20:15:36.293Z",
+  "13.1.0": "2024-01-04T01:49:10.943Z",
+  "13.2.0": "2024-02-06T10:06:22.005Z",
+  "14.0.0": "2025-09-15T11:23:42.176Z",
+  "14.1.0": "2026-02-20T10:30:43.850Z",
+  "3.4.0": "2015-10-03T16:49:46.630Z",
+  "3.4.1": "2015-10-03T18:05:20.683Z",
+  "3.4.2": "2015-10-07T06:51:39.741Z",
+  "3.5.0": "2015-10-30T05:04:51.853Z",
+  "3.6.0": "2015-11-15T12:55:03.287Z",
+  "3.7.0": "2016-01-04T14:20:49.240Z",
+  "4.0.0": "2017-11-26T10:49:43.309Z",
+  "4.0.1": "2018-04-25T03:05:56.651Z",
+  "5.0.0": "2018-04-25T03:22:50.133Z",
+  "6.0.0": "2019-12-07T14:55:05.771Z",
+  "6.0.1": "2020-02-14T18:25:50.016Z",
+  "6.1.0": "2020-03-19T17:58:18.280Z",
+  "6.1.1": "2020-05-02T10:02:36.697Z",
+  "7.0.0": "2020-05-07T05:49:56.632Z",
+  "7.0.1": "2020-05-11T13:58:13.246Z",
+  "7.1.0": "2020-08-10T20:29:43.861Z",
+  "7.1.1": "2020-08-29T09:27:16.605Z",
+  "8.0.0": "2020-10-28T22:38:47.670Z",
+  "8.1.0": "2020-12-25T04:24:36.241Z",
+  "8.1.1": "2021-01-07T08:11:49.568Z",
+  "8.1.2": "2021-01-07T11:21:04.505Z",
+  "9.0.0": "2021-01-07T11:23:09.986Z",
+  "created": "2013-01-24T03:46:08.917Z",
+  "modified": "2026-11-16T13:52:45.914Z"
+ },
+ "versions": {
+  "10.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.1",
+    "camelcase-keys": "^6.2.2",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.0",
+    "type-fest": "^1.0.2",
+    "yargs-parser": "^20.2.7"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24559
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.0.0"
+  },
+  "10.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.1",
+    "camelcase-keys": "^6.2.2",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.1",
+    "type-fest": "^1.0.2",
+    "yargs-parser": "^20.2.7"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24668
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.0.1"
+  },
+  "10.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^7.0.0",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^1.2.2",
+    "yargs-parser": "^20.2.9"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24760
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.1.0"
+  },
+  "10.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^7.0.0",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^1.2.2",
+    "yargs-parser": "^20.2.9"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24778
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.1.1"
+  },
+  "10.1.2": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^7.0.0",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^1.2.2",
+    "yargs-parser": "^20.2.9"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24803
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.1.2"
+  },
+  "10.1.3": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^7.0.0",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^1.2.2",
+    "yargs-parser": "^20.2.9"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24928
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.1.3"
+  },
+  "10.1.4": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^7.0.0",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^1.2.2",
+    "yargs-parser": "^20.2.9"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 25199
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.1.4"
+  },
+  "10.1.5": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^7.0.0",
+    "decamelize": "^5.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.2",
+    "read-pkg-up": "^8.0.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^1.2.2",
+    "yargs-parser": "^20.2.9"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 25248
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "10.1.5"
+  },
+  "11.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^8.0.2",
+    "decamelize": "^6.0.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^4.0.1",
+    "read-pkg-up": "^9.1.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^4.0.2",
+    "type-fest": "^3.1.0",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 25292
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "11.0.0"
+  },
+  "12.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^8.0.2",
+    "decamelize": "^6.0.0",
+    "decamelize-keys": "^2.0.1",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^5.0.0",
+    "read-pkg-up": "^9.1.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^5.0.0",
+    "type-fest": "^3.9.0",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 32184
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "12.0.0"
+  },
+  "12.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.2",
+    "camelcase-keys": "^8.0.2",
+    "decamelize": "^6.0.0",
+    "decamelize-keys": "^2.0.1",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^5.0.0",
+    "read-pkg-up": "^9.1.0",
+    "redent": "^4.0.0",
+    "trim-newlines": "^5.0.0",
+    "type-fest": "^3.9.0",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 32185
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "12.0.1"
+  },
+  "12.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 389705
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "12.1.0"
+  },
+  "12.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 491221
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "12.1.1"
+  },
+  "13.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 420234
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "13.0.0"
+  },
+  "13.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 417929
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "13.1.0"
+  },
+  "13.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 419101
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "13.2.0"
+  },
+  "14.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 472429
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "14.0.0"
+  },
+  "14.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 410886
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "14.1.0"
+  },
+  "3.4.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "object-assign": "^4.0.1",
+    "read-pkg-up": "^1.0.1",
+    "redent": "^1.0.0",
+    "trim-newlines": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/sindresorhus/meow"
+   },
+   "scripts": {},
+   "version": "3.4.0"
+  },
+  "3.4.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "object-assign": "^4.0.1",
+    "read-pkg-up": "^1.0.1",
+    "redent": "^1.0.0",
+    "trim-newlines": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/sindresorhus/meow"
+   },
+   "scripts": {},
+   "version": "3.4.1"
+  },
+  "3.4.2": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "normalize-package-data": "^2.3.4",
+    "object-assign": "^4.0.1",
+    "read-pkg-up": "^1.0.1",
+    "redent": "^1.0.0",
+    "trim-newlines": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/sindresorhus/meow"
+   },
+   "scripts": {},
+   "version": "3.4.2"
+  },
+  "3.5.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "normalize-package-data": "^2.3.4",
+    "object-assign": "^4.0.1",
+    "read-pkg-up": "^1.0.1",
+    "redent": "^1.0.0",
+    "trim-newlines": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/sindresorhus/meow"
+   },
+   "scripts": {},
+   "version": "3.5.0"
+  },
+  "3.6.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^2.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "normalize-package-data": "^2.3.4",
+    "object-assign": "^4.0.1",
+    "read-pkg-up": "^1.0.1",
+    "redent": "^1.0.0",
+    "trim-newlines": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/sindresorhus/meow"
+   },
+   "scripts": {},
+   "version": "3.6.0"
+  },
+  "3.7.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^2.0.0",
+    "decamelize": "^1.1.2",
+    "loud-rejection": "^1.0.0",
+    "map-obj": "^1.0.1",
+    "minimist": "^1.1.3",
+    "normalize-package-data": "^2.3.4",
+    "object-assign": "^4.0.1",
+    "read-pkg-up": "^1.0.1",
+    "redent": "^1.0.0",
+    "trim-newlines": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "3.7.0"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^4.0.0",
+    "decamelize-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "minimist-options": "^3.0.1",
+    "normalize-package-data": "^2.3.4",
+    "read-pkg-up": "^3.0.0",
+    "redent": "^2.0.0",
+    "trim-newlines": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "4.0.0"
+  },
+  "4.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^4.0.0",
+    "decamelize-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist": "^1.1.3",
+    "minimist-options": "^3.0.1",
+    "normalize-package-data": "^2.3.4",
+    "read-pkg-up": "^3.0.0",
+    "redent": "^2.0.0",
+    "trim-newlines": "^2.0.0"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 8773
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "4.0.1"
+  },
+  "5.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "camelcase-keys": "^4.0.0",
+    "decamelize-keys": "^1.0.0",
+    "loud-rejection": "^1.0.0",
+    "minimist-options": "^3.0.1",
+    "normalize-package-data": "^2.3.4",
+    "read-pkg-up": "^3.0.0",
+    "redent": "^2.0.0",
+    "trim-newlines": "^2.0.0",
+    "yargs-parser": "^10.0.0"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 10123
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "5.0.0"
+  },
+  "6.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.1.1",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.0.0",
+    "minimist-options": "^4.0.1",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.0",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.8.1",
+    "yargs-parser": "^16.1.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17400
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "6.0.0"
+  },
+  "6.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.1.1",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.0.0",
+    "minimist-options": "^4.0.1",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.0",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.8.1",
+    "yargs-parser": "^16.1.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17707
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "6.0.1"
+  },
+  "6.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.1.1",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.0.0",
+    "minimist-options": "^4.0.1",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.0",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.8.1",
+    "yargs-parser": "^18.1.1"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17745
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "6.1.0"
+  },
+  "6.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "^4.0.2",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.13.1",
+    "yargs-parser": "^18.1.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 17778
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "6.1.1"
+  },
+  "7.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "arrify": "^2.0.1",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "^4.0.2",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.13.1",
+    "yargs-parser": "^18.1.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 22979
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "7.0.0"
+  },
+  "7.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "arrify": "^2.0.1",
+    "camelcase": "^6.0.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "^4.0.2",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.13.1",
+    "yargs-parser": "^18.1.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 23060
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "7.0.1"
+  },
+  "7.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.13.1",
+    "yargs-parser": "^18.1.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 22577
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "7.1.0"
+  },
+  "7.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^2.5.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.13.1",
+    "yargs-parser": "^18.1.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 22626
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "7.1.1"
+  },
+  "8.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.18.0",
+    "yargs-parser": "^20.2.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 23459
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "8.0.0"
+  },
+  "8.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.18.0",
+    "yargs-parser": "^20.2.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24124
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "8.1.0"
+  },
+  "8.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize": "^1.2.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.18.0",
+    "yargs-parser": "^20.2.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24773
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "8.1.1"
+  },
+  "8.1.2": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.18.0",
+    "yargs-parser": "^20.2.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24124
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "8.1.2"
+  },
+  "9.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "@types/minimist": "^1.2.0",
+    "camelcase-keys": "^6.2.2",
+    "decamelize": "^1.2.0",
+    "decamelize-keys": "^1.1.0",
+    "hard-rejection": "^2.1.0",
+    "minimist-options": "4.1.0",
+    "normalize-package-data": "^3.0.0",
+    "read-pkg-up": "^7.0.1",
+    "redent": "^3.0.0",
+    "trim-newlines": "^3.0.0",
+    "type-fest": "^0.18.0",
+    "yargs-parser": "^20.2.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 24773
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "meow",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sindresorhus/meow.git"
+   },
+   "scripts": {},
+   "version": "9.0.0"
+  }
+ }
+}

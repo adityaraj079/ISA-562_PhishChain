@@ -1,0 +1,1295 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 232,
+ "dist-tags": {
+  "latest": "18.3.0"
+ },
+ "name": "marked",
+ "time": {
+  "15.0.12": "2025-05-20T05:03:10.728Z",
+  "16.0.0": "2025-06-27T04:49:52.725Z",
+  "16.1.0": "2025-07-17T15:04:48.143Z",
+  "16.1.1": "2025-07-18T14:52:17.946Z",
+  "16.1.2": "2025-08-04T02:30:25.143Z",
+  "16.2.0": "2025-08-18T00:58:06.134Z",
+  "16.2.1": "2025-08-27T13:08:01.920Z",
+  "16.3.0": "2025-09-14T14:33:13.655Z",
+  "16.4.0": "2025-10-07T03:35:21.359Z",
+  "16.4.1": "2025-10-17T07:26:49.668Z",
+  "16.4.2": "2025-11-06T22:29:20.004Z",
+  "17.0.0": "2025-11-07T06:41:22.436Z",
+  "17.0.1": "2025-11-20T17:01:43.302Z",
+  "17.0.2": "2026-02-11T16:45:40.359Z",
+  "17.0.3": "2026-02-17T20:09:57.414Z",
+  "17.0.4": "2026-03-04T17:35:45.678Z",
+  "17.0.5": "2026-03-20T15:13:52.293Z",
+  "17.0.6": "2026-04-05T06:07:06.987Z",
+  "18.0.0": "2026-04-07T05:38:37.265Z",
+  "18.0.1": "2026-04-17T03:17:29.955Z",
+  "18.0.10": "2026-08-18T03:07:06.748Z",
+  "18.0.11": "2026-08-24T16:55:21.888Z",
+  "18.0.12": "2026-09-07T20:40:26.015Z",
+  "18.0.13": "2026-09-12T21:44:16.925Z",
+  "18.0.14": "2026-09-22T06:09:15.277Z",
+  "18.0.2": "2026-04-18T13:12:26.049Z",
+  "18.0.3": "2026-05-01T14:23:57.979Z",
+  "18.0.4": "2026-05-19T05:19:46.179Z",
+  "18.0.5": "2026-06-04T14:17:47.684Z",
+  "18.0.6": "2026-07-09T17:06:33.174Z",
+  "18.0.7": "2026-07-21T01:50:38.417Z",
+  "18.0.8": "2026-08-04T03:29:53.106Z",
+  "18.0.9": "2026-08-04T04:35:37.017Z",
+  "18.1.0": "2026-10-05T15:40:41.608Z",
+  "18.1.1": "2026-10-12T12:29:51.405Z",
+  "18.1.2": "2026-10-26T14:54:49.753Z",
+  "18.1.3": "2026-11-02T18:00:32.810Z",
+  "18.2.0": "2026-11-09T23:05:41.759Z",
+  "18.2.1": "2026-11-16T17:22:22.604Z",
+  "18.3.0": "2026-11-24T02:52:39.598Z",
+  "created": "2011-07-24T13:15:09.719Z",
+  "modified": "2026-11-24T02:52:39.891Z"
+ },
+ "versions": {
+  "15.0.12": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 16,
+    "unpackedSize": 757923
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "15.0.12"
+  },
+  "16.0.0": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 408892
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.0.0"
+  },
+  "16.1.0": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 420217
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.1.0"
+  },
+  "16.1.1": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 420237
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.1.1"
+  },
+  "16.1.2": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 421040
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.1.2"
+  },
+  "16.2.0": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 421915
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.2.0"
+  },
+  "16.2.1": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 422089
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.2.1"
+  },
+  "16.3.0": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 424225
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.3.0"
+  },
+  "16.4.0": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 427376
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.4.0"
+  },
+  "16.4.1": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 428137
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.4.1"
+  },
+  "16.4.2": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 430268
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "16.4.2"
+  },
+  "17.0.0": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 429802
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.0"
+  },
+  "17.0.1": {
+   "_npmUser": {
+    "name": "tonybrix"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 432701
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.1"
+  },
+  "17.0.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 445155
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.2"
+  },
+  "17.0.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 445199
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.3"
+  },
+  "17.0.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 444469
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.4"
+  },
+  "17.0.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 444731
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.5"
+  },
+  "17.0.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 445103
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "17.0.6"
+  },
+  "18.0.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 447263
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.0"
+  },
+  "18.0.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 447433
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.1"
+  },
+  "18.0.10": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 469664
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.10"
+  },
+  "18.0.11": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 479846
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.11"
+  },
+  "18.0.12": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 483102
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.12"
+  },
+  "18.0.13": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 494656
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.13"
+  },
+  "18.0.14": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 504507
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.14"
+  },
+  "18.0.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 448793
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.2"
+  },
+  "18.0.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 448757
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.3"
+  },
+  "18.0.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 450018
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.4"
+  },
+  "18.0.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 450269
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.5"
+  },
+  "18.0.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 451294
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.6"
+  },
+  "18.0.7": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 449700
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.7"
+  },
+  "18.0.8": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 449814
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.8"
+  },
+  "18.0.9": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 468359
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.0.9"
+  },
+  "18.1.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 510368
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.1.0"
+  },
+  "18.1.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 518121
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.1.1"
+  },
+  "18.1.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 533908
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.1.2"
+  },
+  "18.1.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 558450
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.1.3"
+  },
+  "18.2.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 569026
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.2.0"
+  },
+  "18.2.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 591857
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.2.1"
+  },
+  "18.3.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 620056
+   },
+   "maintainers": [
+    {
+     "name": "amidknight"
+    },
+    {
+     "name": "chjj"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "tonybrix"
+    }
+   ],
+   "name": "marked",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markedjs/marked.git"
+   },
+   "scripts": {},
+   "version": "18.3.0"
+  }
+ }
+}

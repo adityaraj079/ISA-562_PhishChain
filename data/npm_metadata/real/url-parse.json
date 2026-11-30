@@ -1,0 +1,1295 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 51,
+ "dist-tags": {
+  "latest": "1.5.10"
+ },
+ "name": "url-parse",
+ "time": {
+  "0.2.0": "2014-12-08T22:47:54.810Z",
+  "0.2.1": "2014-12-16T22:42:13.253Z",
+  "0.2.2": "2014-12-17T11:07:14.920Z",
+  "0.2.3": "2014-12-17T19:07:02.987Z",
+  "1.0.0": "2015-01-18T21:31:55.934Z",
+  "1.0.1": "2015-05-06T09:44:49.172Z",
+  "1.0.2": "2015-07-03T07:26:05.371Z",
+  "1.0.3": "2015-09-25T06:46:36.669Z",
+  "1.0.4": "2015-10-09T12:13:30.044Z",
+  "1.0.5": "2015-10-30T14:43:32.842Z",
+  "1.1.0": "2016-03-28T11:19:15.294Z",
+  "1.1.1": "2016-03-30T13:50:10.212Z",
+  "1.1.2": "2016-08-15T08:25:30.415Z",
+  "1.1.3": "2016-08-15T10:41:33.356Z",
+  "1.1.4": "2016-10-06T08:58:00.711Z",
+  "1.1.5": "2016-10-10T14:42:09.483Z",
+  "1.1.6": "2016-10-10T14:46:22.618Z",
+  "1.1.7": "2016-10-31T15:27:42.243Z",
+  "1.1.8": "2017-02-18T15:58:11.450Z",
+  "1.1.9": "2017-05-03T16:49:04.462Z",
+  "1.2.0": "2017-11-02T13:59:04.266Z",
+  "1.3.0": "2018-04-06T00:12:02.700Z",
+  "1.4.0": "2018-04-19T14:02:58.027Z",
+  "1.4.1": "2018-06-05T13:55:26.937Z",
+  "1.4.3": "2018-07-29T12:44:10.337Z",
+  "1.4.4": "2018-11-05T13:36:52.984Z",
+  "1.4.5": "2019-04-11T22:38:00.194Z",
+  "1.4.6": "2019-04-12T16:33:53.772Z",
+  "1.4.7": "2019-04-26T15:13:23.330Z",
+  "1.5.0": "2021-02-17T15:18:56.760Z",
+  "1.5.1": "2021-02-18T14:47:12.880Z",
+  "1.5.10": "2022-02-22T15:49:03.624Z",
+  "1.5.2": "2021-07-25T12:43:57.784Z",
+  "1.5.3": "2021-07-25T22:17:40.625Z",
+  "1.5.4": "2021-12-28T02:16:44.974Z",
+  "1.5.5": "2022-02-13T10:39:02.807Z",
+  "1.5.6": "2022-02-13T15:27:08.505Z",
+  "1.5.7": "2022-02-16T20:02:35.351Z",
+  "1.5.8": "2022-02-19T17:41:53.142Z",
+  "1.5.9": "2022-02-20T16:16:35.764Z",
+  "created": "2014-10-08T14:47:45.158Z",
+  "modified": "2022-06-28T06:17:22.395Z"
+ },
+ "versions": {
+  "0.2.0": {
+   "_npmUser": {
+    "name": "v1"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse"
+   },
+   "scripts": {},
+   "version": "0.2.0"
+  },
+  "0.2.1": {
+   "_npmUser": {
+    "name": "v1"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse"
+   },
+   "scripts": {},
+   "version": "0.2.1"
+  },
+  "0.2.2": {
+   "_npmUser": {
+    "name": "v1"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse"
+   },
+   "scripts": {},
+   "version": "0.2.2"
+  },
+  "0.2.3": {
+   "_npmUser": {
+    "name": "v1"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse"
+   },
+   "scripts": {},
+   "version": "0.2.3"
+  },
+  "1.0.0": {
+   "_npmUser": {
+    "name": "v1"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse"
+   },
+   "scripts": {},
+   "version": "1.0.0"
+  },
+  "1.0.1": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/unshiftio/url-parse"
+   },
+   "scripts": {},
+   "version": "1.0.1"
+  },
+  "1.0.2": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.0.2"
+  },
+  "1.0.3": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.0.3"
+  },
+  "1.0.4": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "0.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.0.4"
+  },
+  "1.0.5": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.0.5"
+  },
+  "1.1.0": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.0"
+  },
+  "1.1.1": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.1"
+  },
+  "1.1.2": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.2"
+  },
+  "1.1.3": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.3"
+  },
+  "1.1.4": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.4"
+  },
+  "1.1.5": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.5"
+  },
+  "1.1.6": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.6"
+  },
+  "1.1.7": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.7"
+  },
+  "1.1.8": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "0.0.x",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.8"
+  },
+  "1.1.9": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "~1.0.0",
+    "requires-port": "1.0.x"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.1.9"
+  },
+  "1.2.0": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "~1.0.0",
+    "requires-port": "~1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.2.0"
+  },
+  "1.3.0": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "~1.0.0",
+    "requires-port": "~1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 47094
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.3.0"
+  },
+  "1.4.0": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.0.0",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 47238
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.0"
+  },
+  "1.4.1": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.0.0",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 47340
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.1"
+  },
+  "1.4.3": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.0.0",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 48337
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.3"
+  },
+  "1.4.4": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.0.0",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 48899
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.4"
+  },
+  "1.4.5": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.0.0",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 50413
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.5"
+  },
+  "1.4.6": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.0.0",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 50463
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.6"
+  },
+  "1.4.7": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 50462
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.4.7"
+  },
+  "1.5.0": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 52599
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.0"
+  },
+  "1.5.1": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 52827
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshift"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.1"
+  },
+  "1.5.10": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 62957
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.10"
+  },
+  "1.5.2": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 56997
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.2"
+  },
+  "1.5.3": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 57366
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.3"
+  },
+  "1.5.4": {
+   "_npmUser": {
+    "name": "3rdeden"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 58213
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.4"
+  },
+  "1.5.5": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 58259
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.5"
+  },
+  "1.5.6": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 60550
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.6"
+  },
+  "1.5.7": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 61641
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.7"
+  },
+  "1.5.8": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 62329
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.8"
+  },
+  "1.5.9": {
+   "_npmUser": {
+    "name": "swaagie"
+   },
+   "dependencies": {
+    "querystringify": "^2.1.1",
+    "requires-port": "^1.0.0"
+   },
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 62323
+   },
+   "maintainers": [
+    {
+     "name": "3rdeden"
+    },
+    {
+     "name": "swaagie"
+    },
+    {
+     "name": "unshiftio"
+    },
+    {
+     "name": "v1"
+    }
+   ],
+   "name": "url-parse",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unshiftio/url-parse.git"
+   },
+   "scripts": {},
+   "version": "1.5.9"
+  }
+ }
+}

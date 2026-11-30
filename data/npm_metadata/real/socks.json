@@ -1,0 +1,1056 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 57,
+ "dist-tags": {
+  "latest": "2.8.11"
+ },
+ "name": "socks",
+ "time": {
+  "2.1.3": "2018-03-09T06:02:46.967Z",
+  "2.1.4": "2018-03-09T06:20:49.529Z",
+  "2.1.5": "2018-03-11T03:49:49.484Z",
+  "2.1.6": "2018-03-18T06:04:51.026Z",
+  "2.2.0": "2018-04-04T03:31:51.143Z",
+  "2.2.1": "2018-06-27T20:31:44.116Z",
+  "2.2.2": "2018-11-06T19:13:45.856Z",
+  "2.2.3": "2019-01-24T06:36:43.043Z",
+  "2.3.0": "2019-02-01T16:11:18.635Z",
+  "2.3.1": "2019-02-03T06:43:19.731Z",
+  "2.3.2": "2019-02-19T04:17:24.379Z",
+  "2.3.3": "2019-11-06T18:00:52.554Z",
+  "2.4.0": "2020-06-21T22:28:07.875Z",
+  "2.4.1": "2020-06-21T22:40:11.577Z",
+  "2.4.2": "2020-08-29T05:12:31.695Z",
+  "2.4.3": "2020-09-08T23:15:26.482Z",
+  "2.4.4": "2020-09-08T23:19:57.959Z",
+  "2.5.0": "2020-10-26T04:28:20.339Z",
+  "2.5.1": "2020-12-04T04:52:12.716Z",
+  "2.6.0": "2021-03-17T01:54:35.666Z",
+  "2.6.0-beta.1": "2021-03-16T02:51:00.434Z",
+  "2.6.1": "2021-04-18T04:11:14.072Z",
+  "2.6.2": "2022-02-05T22:52:33.381Z",
+  "2.7.0": "2022-07-17T22:57:07.934Z",
+  "2.7.1": "2022-10-02T03:00:27.528Z",
+  "2.7.2": "2024-02-12T03:39:09.348Z",
+  "2.7.3": "2024-02-12T04:00:43.811Z",
+  "2.7.4": "2024-02-23T04:19:59.703Z",
+  "2.8.0": "2024-02-12T01:27:29.515Z",
+  "2.8.1": "2024-02-23T04:24:25.622Z",
+  "2.8.10": "2026-09-02T21:42:49.608Z",
+  "2.8.11": "2026-11-19T18:58:42.007Z",
+  "2.8.2": "2024-04-09T17:39:29.988Z",
+  "2.8.3": "2024-04-10T02:05:21.594Z",
+  "2.8.4": "2025-02-09T23:07:25.079Z",
+  "2.8.5": "2025-06-10T02:39:06.624Z",
+  "2.8.6": "2025-07-11T05:00:41.778Z",
+  "2.8.7": "2025-08-12T05:20:24.955Z",
+  "2.8.8": "2026-04-28T06:19:04.302Z",
+  "2.8.9": "2026-05-08T19:49:47.594Z",
+  "created": "2013-02-15T12:58:54.652Z",
+  "modified": "2026-11-19T18:58:42.170Z"
+ },
+ "versions": {
+  "2.1.3": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 200841
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.1.3"
+  },
+  "2.1.4": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 200841
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.1.4"
+  },
+  "2.1.5": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 201217
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.1.5"
+  },
+  "2.1.6": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 201217
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.1.6"
+  },
+  "2.2.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 301904
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.2.0"
+  },
+  "2.2.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 218207
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.2.1"
+  },
+  "2.2.2": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.0.1"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 302236
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.2.2"
+  },
+  "2.2.3": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "4.0.2"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 302901
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.2.3"
+  },
+  "2.3.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "4.0.2"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 303362
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.3.0"
+  },
+  "2.3.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "4.0.2"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 303992
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.3.1"
+  },
+  "2.3.2": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "4.0.2"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 217751
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.3.2"
+  },
+  "2.3.3": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 140234
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.3.3"
+  },
+  "2.4.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "1.1.5",
+    "prettier": "^2.0.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 141116
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.4.0"
+  },
+  "2.4.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 141116
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.4.1"
+  },
+  "2.4.2": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 141031
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.4.2"
+  },
+  "2.4.3": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 141058
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.4.3"
+  },
+  "2.4.4": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 141166
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.4.4"
+  },
+  "2.5.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 142288
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.5.0"
+  },
+  "2.5.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 142299
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.5.1"
+  },
+  "2.6.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 151626
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.6.0"
+  },
+  "2.6.0-beta.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 150623
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.6.0-beta.1"
+  },
+  "2.6.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 151648
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.6.1"
+  },
+  "2.6.2": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^1.1.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 151784
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.6.2"
+  },
+  "2.7.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^2.0.0",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 152224
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.7.0"
+  },
+  "2.7.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip": "^2.0.0",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 152060
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.7.1"
+  },
+  "2.7.2": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156030
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.7.2"
+  },
+  "2.7.3": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156030
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.7.3"
+  },
+  "2.7.4": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156030
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.7.4"
+  },
+  "2.8.0": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 155977
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.0"
+  },
+  "2.8.1": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156030
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.1"
+  },
+  "2.8.10": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^10.1.1",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 31,
+    "unpackedSize": 156009
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.10"
+  },
+  "2.8.11": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^10.1.1",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 31,
+    "unpackedSize": 156009
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.11"
+  },
+  "2.8.2": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156030
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.2"
+  },
+  "2.8.3": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156302
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.3"
+  },
+  "2.8.4": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156296
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.4"
+  },
+  "2.8.5": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156312
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.5"
+  },
+  "2.8.6": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^9.0.5",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156420
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.6"
+  },
+  "2.8.7": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^10.0.1",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156421
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.7"
+  },
+  "2.8.8": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^10.1.1",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 156987
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.8"
+  },
+  "2.8.9": {
+   "_npmUser": {
+    "name": "joshglazebrook"
+   },
+   "dependencies": {
+    "ip-address": "^10.1.1",
+    "smart-buffer": "^4.2.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 156425
+   },
+   "maintainers": [
+    {
+     "name": "joshglazebrook"
+    }
+   ],
+   "name": "socks",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoshGlazebrook/socks.git"
+   },
+   "scripts": {},
+   "version": "2.8.9"
+  }
+ }
+}

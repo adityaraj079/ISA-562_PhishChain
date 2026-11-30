@@ -1,0 +1,1055 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 117,
+ "dist-tags": {
+  "latest": "4.18.1"
+ },
+ "name": "lodash",
+ "time": {
+  "4.10.0": "2016-04-11T14:43:56.586Z",
+  "4.11.0": "2016-04-13T15:32:30.507Z",
+  "4.11.1": "2016-04-14T07:21:23.548Z",
+  "4.11.2": "2016-05-02T15:01:02.189Z",
+  "4.12.0": "2016-05-08T19:25:43.826Z",
+  "4.13.0": "2016-05-23T05:07:23.403Z",
+  "4.13.1": "2016-05-23T15:59:05.944Z",
+  "4.14.0": "2016-07-24T18:40:58.495Z",
+  "4.14.1": "2016-07-29T14:49:10.278Z",
+  "4.14.2": "2016-08-08T15:35:49.019Z",
+  "4.15.0": "2016-08-12T14:39:28.783Z",
+  "4.16.0": "2016-09-19T14:59:14.886Z",
+  "4.16.1": "2016-09-20T16:59:53.967Z",
+  "4.16.2": "2016-09-26T03:11:05.302Z",
+  "4.16.3": "2016-10-03T16:43:31.571Z",
+  "4.16.4": "2016-10-06T15:13:30.196Z",
+  "4.16.5": "2016-10-31T06:49:14.797Z",
+  "4.16.6": "2016-11-01T06:38:07.989Z",
+  "4.17.0": "2016-11-14T07:00:08.291Z",
+  "4.17.1": "2016-11-15T07:03:25.950Z",
+  "4.17.10": "2018-04-24T18:07:37.696Z",
+  "4.17.11": "2018-09-12T18:32:16.141Z",
+  "4.17.12": "2019-07-09T21:07:51.647Z",
+  "4.17.13": "2019-07-09T22:24:38.453Z",
+  "4.17.14": "2019-07-10T15:44:39.173Z",
+  "4.17.15": "2019-07-19T02:28:46.584Z",
+  "4.17.16": "2020-07-08T10:50:37.915Z",
+  "4.17.17": "2020-07-08T12:08:37.292Z",
+  "4.17.18": "2020-07-08T16:07:27.110Z",
+  "4.17.19": "2020-07-08T17:14:40.866Z",
+  "4.17.2": "2016-11-16T07:21:41.106Z",
+  "4.17.20": "2020-08-13T16:53:54.152Z",
+  "4.17.21": "2021-02-20T15:42:16.891Z",
+  "4.17.23": "2026-01-21T17:29:52.831Z",
+  "4.17.3": "2016-12-24T14:25:39.754Z",
+  "4.17.4": "2016-12-31T22:33:56.623Z",
+  "4.17.5": "2018-02-04T00:34:41.111Z",
+  "4.17.9": "2018-04-24T17:44:40.268Z",
+  "4.18.0": "2026-03-31T18:18:42.717Z",
+  "4.18.1": "2026-04-01T21:01:20.458Z",
+  "created": "2012-04-23T16:37:11.912Z",
+  "modified": "2026-11-30T00:40:16.427Z"
+ },
+ "versions": {
+  "4.10.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "jridgewell"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.10.0"
+  },
+  "4.11.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "jridgewell"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.11.0"
+  },
+  "4.11.1": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "jridgewell"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.11.1"
+  },
+  "4.11.2": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.11.2"
+  },
+  "4.12.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.12.0"
+  },
+  "4.13.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.13.0"
+  },
+  "4.13.1": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.13.1"
+  },
+  "4.14.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.14.0"
+  },
+  "4.14.1": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.14.1"
+  },
+  "4.14.2": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.14.2"
+  },
+  "4.15.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.15.0"
+  },
+  "4.16.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.0"
+  },
+  "4.16.1": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.1"
+  },
+  "4.16.2": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.2"
+  },
+  "4.16.3": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.3"
+  },
+  "4.16.4": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    },
+    {
+     "name": "phated"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.4"
+  },
+  "4.16.5": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.5"
+  },
+  "4.16.6": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.16.6"
+  },
+  "4.17.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.0"
+  },
+  "4.17.1": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.1"
+  },
+  "4.17.10": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1049,
+    "unpackedSize": 1399800
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.10"
+  },
+  "4.17.11": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1049,
+    "unpackedSize": 1399577
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.11"
+  },
+  "4.17.12": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1050,
+    "unpackedSize": 1402075
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.12"
+  },
+  "4.17.13": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1050,
+    "unpackedSize": 1402106
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.13"
+  },
+  "4.17.14": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1051,
+    "unpackedSize": 1403248
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.14"
+  },
+  "4.17.15": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1049,
+    "unpackedSize": 1401029
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.15"
+  },
+  "4.17.16": {
+   "_npmUser": {
+    "name": "mathias"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 628,
+    "unpackedSize": 588290
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.16"
+  },
+  "4.17.17": {
+   "_npmUser": {
+    "name": "mathias"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1044,
+    "unpackedSize": 1200157
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.17"
+  },
+  "4.17.18": {
+   "_npmUser": {
+    "name": "mathias"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1046,
+    "unpackedSize": 1273063
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.18"
+  },
+  "4.17.19": {
+   "_npmUser": {
+    "name": "mathias"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1049,
+    "unpackedSize": 1401746
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.19"
+  },
+  "4.17.2": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.2"
+  },
+  "4.17.20": {
+   "_npmUser": {
+    "name": "bnjmnt4n"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1049,
+    "unpackedSize": 1406354
+   },
+   "maintainers": [
+    {
+     "name": "bnjmnt4n"
+    },
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.20"
+  },
+  "4.17.21": {
+   "_npmUser": {
+    "name": "bnjmnt4n"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1054,
+    "unpackedSize": 1412415
+   },
+   "maintainers": [
+    {
+     "name": "bnjmnt4n"
+    },
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.21"
+  },
+  "4.17.23": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1051,
+    "unpackedSize": 1411664
+   },
+   "maintainers": [
+    {
+     "name": "bnjmnt4n"
+    },
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.23"
+  },
+  "4.17.3": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.3"
+  },
+  "4.17.4": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.4"
+  },
+  "4.17.5": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.5"
+  },
+  "4.17.9": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1049,
+    "unpackedSize": 1399757
+   },
+   "maintainers": [
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.17.9"
+  },
+  "4.18.0": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1051,
+    "unpackedSize": 1413943
+   },
+   "maintainers": [
+    {
+     "name": "bnjmnt4n"
+    },
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.18.0"
+  },
+  "4.18.1": {
+   "_npmUser": {
+    "name": "jdalton"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 1051,
+    "unpackedSize": 1413741
+   },
+   "maintainers": [
+    {
+     "name": "bnjmnt4n"
+    },
+    {
+     "name": "jdalton"
+    },
+    {
+     "name": "mathias"
+    }
+   ],
+   "name": "lodash",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lodash/lodash.git"
+   },
+   "scripts": {},
+   "version": "4.18.1"
+  }
+ }
+}

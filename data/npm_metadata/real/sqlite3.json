@@ -1,0 +1,1920 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 104,
+ "dist-tags": {
+  "alpha": "3.1.10-alpha",
+  "latest": "6.0.1"
+ },
+ "name": "sqlite3",
+ "time": {
+  "2.2.5": "2014-08-06T18:32:21.422Z",
+  "3.1.10": "2017-09-08T15:44:41.688Z",
+  "3.1.10-alpha": "2017-09-07T22:00:27.579Z",
+  "3.1.11": "2017-09-13T04:45:21.700Z",
+  "3.1.12": "2017-09-22T16:10:46.403Z",
+  "3.1.13": "2017-09-28T19:37:33.180Z",
+  "3.1.9": "2017-08-05T00:50:06.371Z",
+  "4.0.0": "2018-03-15T14:59:06.395Z",
+  "4.0.1": "2018-06-23T16:34:40.263Z",
+  "4.0.2": "2018-07-16T01:04:14.960Z",
+  "4.0.3": "2018-10-22T23:40:22.070Z",
+  "4.0.4": "2018-11-10T14:57:35.822Z",
+  "4.0.5": "2019-01-04T21:05:22.798Z",
+  "4.0.6": "2019-01-11T18:21:05.139Z",
+  "4.0.7": "2019-05-08T15:52:46.741Z",
+  "4.0.8": "2019-05-11T02:38:18.985Z",
+  "4.0.9": "2019-06-13T15:02:54.596Z",
+  "4.1.0": "2019-08-16T19:34:26.198Z",
+  "4.1.1": "2019-12-05T02:43:16.305Z",
+  "4.2.0": "2020-04-27T19:57:14.057Z",
+  "5.0.0": "2020-07-01T08:48:28.719Z",
+  "5.0.1": "2021-01-08T14:42:49.075Z",
+  "5.0.10": "2022-07-22T08:02:03.276Z",
+  "5.0.11": "2022-07-31T10:11:24.524Z",
+  "5.0.2": "2021-02-15T21:08:36.117Z",
+  "5.0.3": "2022-04-13T14:40:29.693Z",
+  "5.0.4": "2022-04-18T08:43:49.403Z",
+  "5.0.5": "2022-04-22T08:52:07.600Z",
+  "5.0.6": "2022-04-27T15:39:13.865Z",
+  "5.0.7": "2022-05-05T11:19:32.179Z",
+  "5.0.8": "2022-05-06T11:51:48.857Z",
+  "5.0.9": "2022-07-14T16:00:15.468Z",
+  "5.1.0": "2022-09-14T09:05:10.430Z",
+  "5.1.1": "2022-09-15T14:15:26.402Z",
+  "5.1.2": "2022-10-03T04:23:22.203Z",
+  "5.1.3": "2022-12-12T06:44:48.190Z",
+  "5.1.4": "2022-12-12T14:55:20.169Z",
+  "5.1.5": "2023-03-13T16:26:56.048Z",
+  "5.1.6": "2023-03-14T14:43:55.338Z",
+  "5.1.7": "2024-01-05T08:48:16.555Z",
+  "5.1.7-rc.0": "2023-12-29T11:04:15.427Z",
+  "6.0.1": "2026-03-12T15:28:29.461Z",
+  "created": "2011-02-24T15:45:51.936Z",
+  "modified": "2026-03-12T15:28:29.587Z"
+ },
+ "versions": {
+  "3.1.10": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.7.0",
+    "node-pre-gyp": "~0.6.37"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "3.1.10"
+  },
+  "3.1.10-alpha": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.7.0",
+    "node-pre-gyp": "~0.6.37"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "3.1.10-alpha"
+  },
+  "3.1.11": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.7.0",
+    "node-pre-gyp": "~0.6.37"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "3.1.11"
+  },
+  "3.1.12": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.7.0",
+    "node-pre-gyp": "~0.6.38"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "3.1.12"
+  },
+  "3.1.13": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.7.0",
+    "node-pre-gyp": "~0.6.38"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "3.1.13"
+  },
+  "3.1.9": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.6.2",
+    "node-pre-gyp": "~0.6.36"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "3.1.9"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.9.2",
+    "node-pre-gyp": "~0.9.0"
+   },
+   "dist": {
+    "fileCount": 563,
+    "unpackedSize": 4502461
+   },
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.0"
+  },
+  "4.0.1": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.10.0",
+    "node-pre-gyp": "~0.10.1"
+   },
+   "dist": {
+    "fileCount": 25,
+    "unpackedSize": 2813018
+   },
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.1"
+  },
+  "4.0.2": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.10.0",
+    "node-pre-gyp": "^0.10.3",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 2808905
+   },
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.2"
+  },
+  "4.0.3": {
+   "_npmUser": {
+    "name": "mapsam"
+   },
+   "dependencies": {
+    "nan": "~2.10.0",
+    "node-pre-gyp": "^0.10.3",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 2808905
+   },
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.3"
+  },
+  "4.0.4": {
+   "_npmUser": {
+    "name": "springmeyer"
+   },
+   "dependencies": {
+    "nan": "~2.10.0",
+    "node-pre-gyp": "^0.10.3",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 2809206
+   },
+   "maintainers": [
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.4"
+  },
+  "4.0.6": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "nan": "~2.10.0",
+    "node-pre-gyp": "^0.11.0",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 28,
+    "unpackedSize": 2890567
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.6"
+  },
+  "4.0.7": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.11.0",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 44,
+    "unpackedSize": 153819719
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.7"
+  },
+  "4.0.8": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.11.0",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 38,
+    "unpackedSize": 2950951
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.8"
+  },
+  "4.0.9": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.11.0",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 38,
+    "unpackedSize": 2950951
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.0.9"
+  },
+  "4.1.0": {
+   "_npmUser": {
+    "name": "mapsam"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.11.0",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 31,
+    "unpackedSize": 2956359
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.1.0"
+  },
+  "4.1.1": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.11.0",
+    "request": "^2.87.0"
+   },
+   "dist": {
+    "fileCount": 41,
+    "unpackedSize": 2995921
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.1.1"
+  },
+  "4.2.0": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.11.0"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 3035498
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "4.2.0"
+  },
+  "5.0.0": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "node-addon-api": "2.0.0",
+    "node-gyp": "3.x",
+    "node-pre-gyp": "^0.11.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 3043777
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.0"
+  },
+  "5.0.1": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "node-addon-api": "^3.0.0",
+    "node-gyp": "3.x",
+    "node-pre-gyp": "^0.11.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 3062835
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.1"
+  },
+  "5.0.10": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3199001
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.10"
+  },
+  "5.0.11": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3199291
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.11"
+  },
+  "5.0.2": {
+   "_npmUser": {
+    "name": "kewde_"
+   },
+   "dependencies": {
+    "node-addon-api": "^3.0.0",
+    "node-gyp": "3.x",
+    "node-pre-gyp": "^0.11.0"
+   },
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 3088618
+   },
+   "maintainers": [
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/mapbox/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.2"
+  },
+  "5.0.3": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 3179565
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.3"
+  },
+  "5.0.4": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 3180702
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.4"
+  },
+  "5.0.5": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3167495
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.5"
+  },
+  "5.0.6": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3168074
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.6"
+  },
+  "5.0.7": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3168028
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.7"
+  },
+  "5.0.8": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3167445
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.8"
+  },
+  "5.0.9": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 22,
+    "unpackedSize": 3199109
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.0.9"
+  },
+  "5.1.0": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3210183
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.0"
+  },
+  "5.1.1": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3210249
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.1"
+  },
+  "5.1.2": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3210493
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.2"
+  },
+  "5.1.3": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3243035
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.3"
+  },
+  "5.1.4": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3242746
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.4"
+  },
+  "5.1.5": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3270186
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.5"
+  },
+  "5.1.6": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "@mapbox/node-pre-gyp": "^1.0.0",
+    "node-addon-api": "^4.2.0",
+    "node-gyp": "8.x",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3270334
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "5.1.6"
+  },
+  "5.1.7": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "bindings": "^1.5.0",
+    "node-addon-api": "^7.0.0",
+    "prebuild-install": "^7.1.1",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3345079
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "prebuild-install -r napi || node-gyp rebuild"
+   },
+   "version": "5.1.7"
+  },
+  "5.1.7-rc.0": {
+   "_npmUser": {
+    "name": "daniellockyer"
+   },
+   "dependencies": {
+    "bindings": "^1.5.0",
+    "node-addon-api": "^7.0.0",
+    "prebuild-install": "^7.1.1",
+    "tar": "^6.1.11"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3345084
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "prebuild-install -r napi || node-gyp rebuild"
+   },
+   "version": "5.1.7-rc.0"
+  },
+  "6.0.1": {
+   "_npmUser": {
+    "name": "jonatan-ghost"
+   },
+   "dependencies": {
+    "bindings": "^1.5.0",
+    "node-addon-api": "^8.0.0",
+    "prebuild-install": "^7.1.3",
+    "tar": "^7.5.10"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 3399835
+   },
+   "maintainers": [
+    {
+     "name": "daniellockyer"
+    },
+    {
+     "name": "erisds"
+    },
+    {
+     "name": "jonatan-ghost"
+    },
+    {
+     "name": "kewde_"
+    },
+    {
+     "name": "kkaefer"
+    },
+    {
+     "name": "mapsam"
+    },
+    {
+     "name": "springmeyer"
+    },
+    {
+     "name": "tmcw"
+    },
+    {
+     "name": "yhahn"
+    },
+    {
+     "name": "zmully"
+    }
+   ],
+   "name": "sqlite3",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TryGhost/node-sqlite3.git"
+   },
+   "scripts": {
+    "install": "prebuild-install -r napi || node-gyp rebuild"
+   },
+   "version": "6.0.1"
+  }
+ }
+}

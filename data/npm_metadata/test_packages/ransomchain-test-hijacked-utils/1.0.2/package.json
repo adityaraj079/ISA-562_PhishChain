@@ -1,0 +1,15 @@
+{
+  "name": "ransomchain-test-hijacked-utils",
+  "version": "1.0.2",
+  "description": "Harmless RansomChain test fixture. Not published to npm.",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-hijacked-utils.git"
+  }
+}

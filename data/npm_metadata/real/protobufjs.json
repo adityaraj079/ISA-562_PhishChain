@@ -1,0 +1,1515 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 221,
+ "dist-tags": {
+  "latest": "8.8.1",
+  "latest-6": "6.11.6",
+  "latest-7": "7.6.6"
+ },
+ "name": "protobufjs",
+ "time": {
+  "2.2.0": "2014-06-04T09:39:46.573Z",
+  "4.0.0-b1": "2015-03-13T00:44:16.569Z",
+  "6.11.5": "2026-04-14T07:19:08.054Z",
+  "6.11.6": "2026-05-03T19:34:31.395Z",
+  "7.5.3": "2025-05-28T22:23:52.634Z",
+  "7.5.4": "2025-08-15T23:29:00.027Z",
+  "7.5.5": "2026-04-15T04:40:17.513Z",
+  "7.5.6": "2026-04-28T00:45:30.215Z",
+  "7.5.7": "2026-05-09T05:45:50.962Z",
+  "7.5.8": "2026-05-12T09:40:11.300Z",
+  "7.5.9": "2026-05-17T16:52:12.270Z",
+  "7.6.0": "2026-05-18T18:11:20.346Z",
+  "7.6.1": "2026-05-22T02:52:20.599Z",
+  "7.6.2": "2026-05-30T21:58:08.603Z",
+  "7.6.3": "2026-06-09T20:47:59.707Z",
+  "7.6.4": "2026-06-12T12:10:59.442Z",
+  "7.6.5": "2026-07-04T01:13:19.092Z",
+  "7.6.6": "2026-08-27T10:15:37.337Z",
+  "8.0.0": "2025-12-16T22:00:11.067Z",
+  "8.0.1": "2026-04-04T19:23:18.396Z",
+  "8.0.2": "2026-04-27T23:05:35.584Z",
+  "8.0.3": "2026-04-27T23:40:38.158Z",
+  "8.1.6-experimental": "2025-05-27T22:16:24.494Z",
+  "8.2.0": "2026-05-09T19:38:01.056Z",
+  "8.2.1": "2026-05-13T10:18:11.598Z",
+  "8.3.0": "2026-05-13T21:15:57.638Z",
+  "8.4.0": "2026-05-18T17:55:31.299Z",
+  "8.4.1": "2026-05-21T18:52:30.820Z",
+  "8.4.2": "2026-05-22T02:44:36.640Z",
+  "8.5.0": "2026-05-29T22:57:44.362Z",
+  "8.6.0": "2026-06-04T21:47:35.599Z",
+  "8.6.1": "2026-06-07T00:06:33.205Z",
+  "8.6.2": "2026-06-09T21:09:41.553Z",
+  "8.6.3": "2026-06-11T00:02:51.321Z",
+  "8.6.4": "2026-06-16T14:36:08.869Z",
+  "8.6.5": "2026-06-23T14:36:56.304Z",
+  "8.6.6": "2026-07-04T01:10:19.741Z",
+  "8.7.0": "2026-07-06T13:50:23.013Z",
+  "8.7.1": "2026-07-13T11:04:32.757Z",
+  "8.7.2": "2026-08-08T13:19:33.501Z",
+  "8.8.0": "2026-08-27T00:03:40.592Z",
+  "8.8.1": "2026-10-11T17:12:37.434Z",
+  "created": "2013-03-01T19:04:59.883Z",
+  "modified": "2026-10-11T17:12:37.771Z"
+ },
+ "versions": {
+  "6.11.5": {
+   "_npmUser": {
+    "name": "fenster"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/long": "^4.0.1",
+    "@types/node": ">=13.7.0",
+    "long": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 112,
+    "unpackedSize": 2846208
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "6.11.5"
+  },
+  "6.11.6": {
+   "_npmUser": {
+    "name": "fenster"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/long": "^4.0.1",
+    "@types/node": ">=13.7.0",
+    "long": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 2338,
+    "unpackedSize": 14882730
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "6.11.6"
+  },
+  "7.5.3": {
+   "_npmUser": {
+    "name": "google-wombot"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 2948430
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.3"
+  },
+  "7.5.4": {
+   "_npmUser": {
+    "name": "google-wombot"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 2948443
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.4"
+  },
+  "7.5.5": {
+   "_npmUser": {
+    "name": "fenster"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 2949726
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.5"
+  },
+  "7.5.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.1",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 78,
+    "unpackedSize": 2994927
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.6"
+  },
+  "7.5.7": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.1",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 78,
+    "unpackedSize": 2995282
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.7"
+  },
+  "7.5.8": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.1",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 78,
+    "unpackedSize": 3007221
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.8"
+  },
+  "7.5.9": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3016066
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.5.9"
+  },
+  "7.6.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3019829
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.0"
+  },
+  "7.6.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.1",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3044963
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.1"
+  },
+  "7.6.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.1",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3046138
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.2"
+  },
+  "7.6.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.1",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3048282
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.3"
+  },
+  "7.6.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.1",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3033917
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.4"
+  },
+  "7.6.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.1",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3034479
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.5"
+  },
+  "7.6.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.5",
+    "@protobufjs/eventemitter": "^1.1.1",
+    "@protobufjs/fetch": "^1.1.1",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.1",
+    "@types/node": ">=13.7.0",
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 79,
+    "unpackedSize": 3053104
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "7.6.6"
+  },
+  "8.0.0": {
+   "_npmUser": {
+    "name": "google-wombot"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 2962197
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.0.0"
+  },
+  "8.0.1": {
+   "_npmUser": {
+    "name": "fenster"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 2963555
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.0.1"
+  },
+  "8.0.2": {
+   "_npmUser": {
+    "name": "dcode"
+   },
+   "dependencies": {
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 98,
+    "unpackedSize": 3160753
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.0.2"
+  },
+  "8.0.3": {
+   "_npmUser": {
+    "name": "dcode"
+   },
+   "dependencies": {
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 98,
+    "unpackedSize": 3160178
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.0.3"
+  },
+  "8.1.6-experimental": {
+   "_npmUser": {
+    "name": "google-wombot"
+   },
+   "dependencies": {
+    "@protobufjs/aspromise": "^1.1.2",
+    "@protobufjs/base64": "^1.1.2",
+    "@protobufjs/codegen": "^2.0.4",
+    "@protobufjs/eventemitter": "^1.1.0",
+    "@protobufjs/fetch": "^1.1.0",
+    "@protobufjs/float": "^1.0.2",
+    "@protobufjs/inquire": "^1.1.0",
+    "@protobufjs/path": "^1.1.2",
+    "@protobufjs/pool": "^1.1.0",
+    "@protobufjs/utf8": "^1.1.0",
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 2948521
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.1.6-experimental"
+  },
+  "8.2.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 105,
+    "unpackedSize": 3230017
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.2.0"
+  },
+  "8.2.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "@types/node": ">=13.7.0",
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 105,
+    "unpackedSize": 3256227
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.2.1"
+  },
+  "8.3.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 107,
+    "unpackedSize": 3266191
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.3.0"
+  },
+  "8.4.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 107,
+    "unpackedSize": 3270001
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.4.0"
+  },
+  "8.4.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 107,
+    "unpackedSize": 3288755
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.4.1"
+  },
+  "8.4.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 107,
+    "unpackedSize": 3290656
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.4.2"
+  },
+  "8.5.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 107,
+    "unpackedSize": 3301320
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "version": "8.5.0"
+  },
+  "8.6.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 110,
+    "unpackedSize": 3378525
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.0"
+  },
+  "8.6.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3366933
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.1"
+  },
+  "8.6.2": {
+   "_npmUser": {
+    "name": "dcode"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3493718
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.2"
+  },
+  "8.6.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3411869
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.3"
+  },
+  "8.6.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3414881
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.4"
+  },
+  "8.6.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3487679
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.5"
+  },
+  "8.6.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3488699
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.6.6"
+  },
+  "8.7.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3682011
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.7.0"
+  },
+  "8.7.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3696443
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.7.1"
+  },
+  "8.7.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3704064
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.7.2"
+  },
+  "8.8.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 108,
+    "unpackedSize": 3758553
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.8.0"
+  },
+  "8.8.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "long": "^5.3.2"
+   },
+   "dist": {
+    "fileCount": 110,
+    "unpackedSize": 3778568
+   },
+   "maintainers": [
+    {
+     "name": "dcode"
+    },
+    {
+     "name": "fenster"
+    },
+    {
+     "name": "google-wombot"
+    }
+   ],
+   "name": "protobufjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/protobufjs/protobuf.js.git"
+   },
+   "scripts": {},
+   "version": "8.8.1"
+  }
+ }
+}

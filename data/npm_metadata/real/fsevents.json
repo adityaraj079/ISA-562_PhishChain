@@ -1,0 +1,1390 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:14+00:00",
+ "_total_versions": 67,
+ "dist-tags": {
+  "latest": "2.3.3",
+  "nan": "1.2.13"
+ },
+ "name": "fsevents",
+ "time": {
+  "1.0.12": "2016-04-29T14:34:06.131Z",
+  "1.0.13": "2016-07-13T23:39:07.203Z",
+  "1.0.14": "2016-07-18T12:56:52.080Z",
+  "1.0.15": "2016-11-02T23:38:09.421Z",
+  "1.0.16": "2017-01-04T20:34:46.603Z",
+  "1.0.17": "2017-01-04T22:25:53.376Z",
+  "1.0.18-0": "2017-02-19T16:55:47.760Z",
+  "1.1.0": "2017-02-19T17:47:36.660Z",
+  "1.1.1": "2017-02-20T05:18:05.877Z",
+  "1.1.2": "2017-06-13T04:40:40.543Z",
+  "1.1.3": "2017-11-10T22:23:22.311Z",
+  "1.2.0": "2018-04-20T14:59:24.344Z",
+  "1.2.1": "2018-04-23T15:09:13.576Z",
+  "1.2.10": "2019-12-13T11:25:04.547Z",
+  "1.2.11": "2019-12-14T11:28:18.959Z",
+  "1.2.12": "2020-03-19T09:14:58.168Z",
+  "1.2.13": "2020-05-05T21:06:30.384Z",
+  "1.2.2": "2018-04-23T15:58:15.735Z",
+  "1.2.3": "2018-04-27T17:30:08.673Z",
+  "1.2.4": "2018-05-15T14:49:30.090Z",
+  "1.2.6": "2019-01-15T19:22:35.178Z",
+  "1.2.7": "2019-01-18T15:54:27.775Z",
+  "1.2.8": "2019-04-16T16:45:14.068Z",
+  "1.2.9": "2019-04-29T16:17:22.547Z",
+  "2.0.0": "2018-11-10T13:45:29.438Z",
+  "2.0.1": "2018-11-10T14:25:27.802Z",
+  "2.0.2-pre-1": "2018-12-29T10:57:04.076Z",
+  "2.0.3": "2019-04-01T13:51:03.216Z",
+  "2.0.4": "2019-04-16T15:19:08.646Z",
+  "2.0.5": "2019-04-16T16:50:24.835Z",
+  "2.0.6": "2019-04-16T19:19:31.595Z",
+  "2.0.7": "2019-05-16T13:07:15.212Z",
+  "2.1.0": "2019-10-01T00:52:09.822Z",
+  "2.1.1": "2019-10-14T00:14:41.467Z",
+  "2.1.2": "2019-11-09T17:08:30.550Z",
+  "2.1.3": "2020-04-22T08:48:23.251Z",
+  "2.2.0": "2020-11-03T12:58:19.820Z",
+  "2.2.1": "2020-11-05T16:51:19.929Z",
+  "2.2.2": "2021-01-05T02:47:04.296Z",
+  "2.3.0": "2021-01-05T11:06:52.663Z",
+  "2.3.1": "2021-01-05T15:23:19.751Z",
+  "2.3.2": "2021-02-05T14:46:33.925Z",
+  "2.3.3": "2023-08-21T16:24:22.854Z",
+  "created": "2013-07-06T22:03:58.681Z",
+  "modified": "2024-09-18T05:34:02.904Z"
+ },
+ "versions": {
+  "1.0.12": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.25"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    },
+    {
+     "name": "strongloop"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "1.0.12"
+  },
+  "1.0.14": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.29"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    },
+    {
+     "name": "strongloop"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "1.0.14"
+  },
+  "1.0.15": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.29"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    },
+    {
+     "name": "strongloop"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "1.0.15"
+  },
+  "1.0.17": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.29"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    },
+    {
+     "name": "strongloop"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "version": "1.0.17"
+  },
+  "1.0.18-0": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.29"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "es128"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.0.18-0"
+  },
+  "1.1.0": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.29"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "es128"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.1.0"
+  },
+  "1.1.1": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.29"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "es128"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.1.1"
+  },
+  "1.1.2": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.36"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "es128"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.1.2"
+  },
+  "1.1.3": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.3.0",
+    "node-pre-gyp": "^0.6.39"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    },
+    {
+     "name": "strongloop"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.1.3"
+  },
+  "1.2.0": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.9.2",
+    "node-pre-gyp": "^0.9.0"
+   },
+   "dist": {
+    "fileCount": 1140,
+    "unpackedSize": 6689091
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.0"
+  },
+  "1.2.10": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.12.0"
+   },
+   "dist": {
+    "fileCount": 542,
+    "unpackedSize": 2067539
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.10"
+  },
+  "1.2.11": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "bindings": "^1.5.0",
+    "nan": "^2.12.1",
+    "node-pre-gyp": "*"
+   },
+   "dist": {
+    "fileCount": 541,
+    "unpackedSize": 2071252
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "1.2.11"
+  },
+  "1.2.12": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {
+    "bindings": "^1.5.0",
+    "nan": "^2.12.1",
+    "node-pre-gyp": "*"
+   },
+   "dist": {
+    "fileCount": 508,
+    "unpackedSize": 2031881
+   },
+   "maintainers": [
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "1.2.12"
+  },
+  "1.2.13": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "bindings": "^1.5.0",
+    "nan": "^2.12.1"
+   },
+   "dist": {
+    "fileCount": 14,
+    "unpackedSize": 25750
+   },
+   "maintainers": [
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install.js"
+   },
+   "version": "1.2.13"
+  },
+  "1.2.2": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.9.2",
+    "node-pre-gyp": "^0.9.0"
+   },
+   "dist": {
+    "fileCount": 561,
+    "unpackedSize": 2432099
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.2"
+  },
+  "1.2.3": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.9.2",
+    "node-pre-gyp": "^0.9.0"
+   },
+   "dist": {
+    "fileCount": 561,
+    "unpackedSize": 2427185
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.3"
+  },
+  "1.2.4": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "nan": "^2.9.2",
+    "node-pre-gyp": "^0.10.0"
+   },
+   "dist": {
+    "fileCount": 559,
+    "unpackedSize": 2490951
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.4"
+  },
+  "1.2.6": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "nan": "^2.9.2",
+    "node-pre-gyp": "^0.10.0"
+   },
+   "dist": {
+    "fileCount": 14,
+    "unpackedSize": 26383
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.6"
+  },
+  "1.2.7": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "nan": "^2.9.2",
+    "node-pre-gyp": "^0.10.0"
+   },
+   "dist": {
+    "fileCount": 539,
+    "unpackedSize": 1868964
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.7"
+  },
+  "1.2.8": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.12.0"
+   },
+   "dist": {
+    "fileCount": 534,
+    "unpackedSize": 1923669
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.8"
+  },
+  "1.2.9": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {
+    "nan": "^2.12.1",
+    "node-pre-gyp": "^0.12.0"
+   },
+   "dist": {
+    "fileCount": 534,
+    "unpackedSize": 1920140
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "node install"
+   },
+   "version": "1.2.9"
+  },
+  "2.0.0": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 51467
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "[ -f fsevents.node ] || npm run prepare"
+   },
+   "version": "2.0.0"
+  },
+  "2.0.1": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 51504
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "[ -f fsevents.node ] || npm run prepare"
+   },
+   "version": "2.0.1"
+  },
+  "2.0.2-pre-1": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 59344
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/strongloop/fsevents.git"
+   },
+   "scripts": {
+    "install": "[ -f fsevents.node ] || npm run prepare"
+   },
+   "version": "2.0.2-pre-1"
+  },
+  "2.0.3": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 57191
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "[ -f fsevents.node ] || npm run prepublishOnly"
+   },
+   "version": "2.0.3"
+  },
+  "2.0.4": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 57471
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "[ -f fsevents.node ] || npm run prepublishOnly"
+   },
+   "version": "2.0.4"
+  },
+  "2.0.5": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 20,
+    "unpackedSize": 95640
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "[ -f fsevents.node ] || npm run prepublishOnly"
+   },
+   "version": "2.0.5"
+  },
+  "2.0.6": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 34285
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.0.6"
+  },
+  "2.0.7": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 34331
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.0.7"
+  },
+  "2.1.0": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 43482
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.1.0"
+  },
+  "2.1.1": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 43057
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.1.1"
+  },
+  "2.1.2": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 44807
+   },
+   "maintainers": [
+    {
+     "name": "bajtos"
+    },
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.1.2"
+  },
+  "2.1.3": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 44861
+   },
+   "maintainers": [
+    {
+     "name": "bnoordhuis"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.1.3"
+  },
+  "2.2.0": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 75099
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.2.0"
+  },
+  "2.2.1": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 75155
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.2.1"
+  },
+  "2.2.2": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 190687
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.2.2"
+  },
+  "2.3.0": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 190710
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.3.0"
+  },
+  "2.3.1": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 190710
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.3.1"
+  },
+  "2.3.2": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 156422
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.3.2"
+  },
+  "2.3.3": {
+   "_npmUser": {
+    "name": "pipobscure"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 173224
+   },
+   "maintainers": [
+    {
+     "name": "paulmillr"
+    },
+    {
+     "name": "pipobscure"
+    }
+   ],
+   "name": "fsevents",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fsevents/fsevents.git"
+   },
+   "scripts": {
+    "install": "node-gyp rebuild"
+   },
+   "version": "2.3.3"
+  }
+ }
+}

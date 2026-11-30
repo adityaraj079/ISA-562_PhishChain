@@ -1,0 +1,1071 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 55,
+ "dist-tags": {
+  "latest": "11.0.0"
+ },
+ "name": "supports-color",
+ "time": {
+  "10.0.0": "2024-12-18T17:55:27.599Z",
+  "10.1.0": "2025-08-03T23:27:06.324Z",
+  "10.2.0": "2025-08-17T07:28:56.534Z",
+  "10.2.1": "2025-09-08T13:13:28.154Z",
+  "10.2.2": "2025-09-08T14:49:55.476Z",
+  "11.0.0": "2026-07-26T15:13:36.815Z",
+  "3.2.2": "2017-01-16T00:19:21.083Z",
+  "3.2.3": "2017-01-16T00:27:52.732Z",
+  "4.0.0": "2017-06-20T19:22:36.244Z",
+  "4.1.0": "2017-06-30T18:57:08.483Z",
+  "4.2.0": "2017-07-07T03:20:42.740Z",
+  "4.2.1": "2017-07-22T11:04:58.322Z",
+  "4.3.0": "2017-08-31T02:40:14.004Z",
+  "4.4.0": "2017-08-31T06:54:37.308Z",
+  "4.5.0": "2017-10-18T05:55:44.764Z",
+  "5.0.0": "2017-10-18T06:05:45.239Z",
+  "5.0.1": "2017-11-28T10:54:57.328Z",
+  "5.1.0": "2017-12-11T19:56:38.670Z",
+  "5.2.0": "2018-02-11T12:51:25.740Z",
+  "5.3.0": "2018-03-02T09:07:59.696Z",
+  "5.4.0": "2018-04-17T03:57:41.760Z",
+  "5.5.0": "2018-08-20T04:37:37.309Z",
+  "6.0.0": "2018-12-21T14:14:26.021Z",
+  "6.1.0": "2019-01-11T07:09:33.987Z",
+  "7.0.0": "2019-06-11T17:45:54.069Z",
+  "7.1.0": "2019-09-27T04:07:02.795Z",
+  "7.2.0": "2020-08-28T11:17:34.870Z",
+  "8.0.0": "2020-11-24T08:32:34.341Z",
+  "8.1.0": "2020-12-14T16:16:19.236Z",
+  "8.1.1": "2021-01-23T09:21:36.393Z",
+  "9.0.0": "2021-04-16T08:15:38.522Z",
+  "9.0.1": "2021-05-29T13:06:03.949Z",
+  "9.0.2": "2021-07-19T14:01:37.227Z",
+  "9.1.0": "2021-11-18T18:04:38.053Z",
+  "9.2.0": "2021-11-26T09:14:21.970Z",
+  "9.2.1": "2021-11-26T09:33:25.398Z",
+  "9.2.2": "2022-03-28T10:44:05.981Z",
+  "9.2.3": "2022-09-07T16:25:35.450Z",
+  "9.3.0": "2022-12-07T12:42:42.978Z",
+  "9.3.1": "2022-12-15T11:29:08.889Z",
+  "9.4.0": "2023-06-28T13:52:12.350Z",
+  "created": "2014-06-14T01:45:57.033Z",
+  "modified": "2026-07-26T15:13:36.955Z"
+ },
+ "versions": {
+  "10.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10617
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "10.0.0"
+  },
+  "10.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10670
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "10.1.0"
+  },
+  "10.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10717
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "10.2.0"
+  },
+  "10.2.2": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10717
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "10.2.2"
+  },
+  "11.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 11618
+   },
+   "maintainers": [
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "11.0.0"
+  },
+  "3.2.2": {
+   "_npmUser": {
+    "name": "qix"
+   },
+   "dependencies": {
+    "has-flag": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "3.2.2"
+  },
+  "3.2.3": {
+   "_npmUser": {
+    "name": "qix"
+   },
+   "dependencies": {
+    "has-flag": "^1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "3.2.3"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dthree"
+    },
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.0.0"
+  },
+  "4.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.1.0"
+  },
+  "4.2.0": {
+   "_npmUser": {
+    "name": "qix"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.2.0"
+  },
+  "4.2.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.2.1"
+  },
+  "4.3.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.3.0"
+  },
+  "4.4.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.4.0"
+  },
+  "4.5.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "4.5.0"
+  },
+  "5.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.0.0"
+  },
+  "5.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.0.1"
+  },
+  "5.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^2.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.1.0"
+  },
+  "5.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 6670
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.2.0"
+  },
+  "5.3.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 6779
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.3.0"
+  },
+  "5.4.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 6693
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.4.0"
+  },
+  "5.5.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 6630
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "5.5.0"
+  },
+  "6.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 7260
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "6.0.0"
+  },
+  "6.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 7462
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "6.1.0"
+  },
+  "7.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 6894
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "7.0.0"
+  },
+  "7.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 7052
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "7.1.0"
+  },
+  "7.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 7035
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "7.2.0"
+  },
+  "8.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 8390
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "8.0.0"
+  },
+  "8.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 8399
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "8.1.0"
+  },
+  "8.1.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 8452
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "8.1.1"
+  },
+  "9.0.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 8815
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.0.0"
+  },
+  "9.0.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 8677
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.0.1"
+  },
+  "9.0.2": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {
+    "has-flag": "^5.0.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 8758
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.0.2"
+  },
+  "9.1.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 10151
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.1.0"
+  },
+  "9.2.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 10253
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.2.0"
+  },
+  "9.2.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10307
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.2.1"
+  },
+  "9.2.2": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10408
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.2.2"
+  },
+  "9.2.3": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10409
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.2.3"
+  },
+  "9.3.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10661
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.3.0"
+  },
+  "9.3.1": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10772
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.3.1"
+  },
+  "9.4.0": {
+   "_npmUser": {
+    "name": "sindresorhus"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 7,
+    "unpackedSize": 10764
+   },
+   "maintainers": [
+    {
+     "name": "qix"
+    },
+    {
+     "name": "sindresorhus"
+    }
+   ],
+   "name": "supports-color",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chalk/supports-color.git"
+   },
+   "scripts": {},
+   "version": "9.4.0"
+  }
+ }
+}

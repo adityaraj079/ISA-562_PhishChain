@@ -1,0 +1,7 @@
+# Extra packages needed only to re-run notebooks/module1.ipynb (offline calibration).
+# The Streamlit app does not need these.
+matplotlib>=3.8
+scipy>=1.11
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29

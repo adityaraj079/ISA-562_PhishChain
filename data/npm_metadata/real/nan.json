@@ -1,0 +1,1037 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 102,
+ "dist-tags": {
+  "latest": "2.30.0"
+ },
+ "name": "nan",
+ "time": {
+  "2.10.0": "2018-03-16T16:11:48.820Z",
+  "2.11.0": "2018-08-25T12:43:45.113Z",
+  "2.11.1": "2018-09-29T08:09:53.621Z",
+  "2.12.0": "2018-12-16T13:14:18.284Z",
+  "2.12.1": "2018-12-18T21:01:39.060Z",
+  "2.13.0": "2019-03-13T22:40:10.625Z",
+  "2.13.1": "2019-03-14T21:55:48.868Z",
+  "2.13.2": "2019-03-24T14:32:19.987Z",
+  "2.14.0": "2019-05-16T19:11:36.198Z",
+  "2.14.1": "2020-04-21T18:59:56.894Z",
+  "2.14.2": "2020-10-13T12:49:54.960Z",
+  "2.15.0": "2021-08-04T16:13:03.440Z",
+  "2.16.0": "2022-05-25T13:05:47.001Z",
+  "2.17.0": "2022-10-10T19:06:05.290Z",
+  "2.18.0": "2023-09-12T12:29:57.733Z",
+  "2.19.0": "2024-03-06T11:49:21.170Z",
+  "2.20.0": "2024-06-12T10:54:17.465Z",
+  "2.21.0": "2024-10-10T10:14:57.115Z",
+  "2.22.0": "2024-10-11T04:44:23.602Z",
+  "2.22.1": "2025-02-21T11:17:16.539Z",
+  "2.22.2": "2025-02-26T16:36:19.218Z",
+  "2.23.0": "2025-07-10T16:46:13.994Z",
+  "2.23.1": "2025-11-05T21:19:31.621Z",
+  "2.24.0": "2025-12-03T13:11:29.513Z",
+  "2.25.0": "2026-01-25T18:25:19.301Z",
+  "2.26.0": "2026-03-17T14:32:29.706Z",
+  "2.26.1": "2026-03-17T20:31:36.873Z",
+  "2.26.2": "2026-03-18T14:28:58.321Z",
+  "2.27.0": "2026-05-12T14:35:36.043Z",
+  "2.28.0": "2026-06-25T13:16:05.546Z",
+  "2.29.0": "2026-09-14T09:58:30.767Z",
+  "2.30.0": "2026-10-18T14:34:42.513Z",
+  "2.5.1": "2017-01-22T22:27:41.920Z",
+  "2.6.0": "2017-04-05T22:37:27.792Z",
+  "2.6.1": "2017-04-06T05:50:18.273Z",
+  "2.6.2": "2017-04-12T20:38:38.470Z",
+  "2.7.0": "2017-08-30T00:42:51.289Z",
+  "2.8.0": "2017-11-15T11:34:24.395Z",
+  "2.9.1": "2018-02-22T17:14:09.800Z",
+  "2.9.2": "2018-02-22T23:34:17.650Z",
+  "created": "2013-08-16T10:54:38.330Z",
+  "modified": "2026-10-18T14:34:42.681Z"
+ },
+ "versions": {
+  "2.10.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 409953
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.10.0"
+  },
+  "2.11.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 412174
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.11.0"
+  },
+  "2.11.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 47,
+    "unpackedSize": 487268
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.11.1"
+  },
+  "2.12.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 414432
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.12.0"
+  },
+  "2.12.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 414999
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.12.1"
+  },
+  "2.13.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 416211
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.13.0"
+  },
+  "2.13.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 416465
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.13.1"
+  },
+  "2.13.2": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 416510
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.13.2"
+  },
+  "2.14.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 417060
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.14.0"
+  },
+  "2.14.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 417637
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.14.1"
+  },
+  "2.14.2": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 417991
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.14.2"
+  },
+  "2.15.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 47,
+    "unpackedSize": 422231
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.15.0"
+  },
+  "2.16.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 47,
+    "unpackedSize": 422414
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.16.0"
+  },
+  "2.17.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 47,
+    "unpackedSize": 423681
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.17.0"
+  },
+  "2.18.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 48,
+    "unpackedSize": 429252
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.18.0"
+  },
+  "2.19.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 48,
+    "unpackedSize": 429494
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.19.0"
+  },
+  "2.20.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 48,
+    "unpackedSize": 430121
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.20.0"
+  },
+  "2.21.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 48,
+    "unpackedSize": 441285
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.21.0"
+  },
+  "2.22.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 140,
+    "unpackedSize": 1142201
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.22.0"
+  },
+  "2.22.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 49,
+    "unpackedSize": 443868
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.22.1"
+  },
+  "2.22.2": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 49,
+    "unpackedSize": 444175
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.22.2"
+  },
+  "2.23.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 445733
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.23.0"
+  },
+  "2.23.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 446680
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.23.1"
+  },
+  "2.24.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 448559
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.24.0"
+  },
+  "2.25.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 452172
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.25.0"
+  },
+  "2.26.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 453012
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.26.0"
+  },
+  "2.26.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 453077
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.26.1"
+  },
+  "2.26.2": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 453821
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.26.2"
+  },
+  "2.27.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 454658
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.27.0"
+  },
+  "2.28.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 456935
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.28.0"
+  },
+  "2.29.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 458856
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.29.0"
+  },
+  "2.30.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 462414
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.30.0"
+  },
+  "2.5.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.5.1"
+  },
+  "2.6.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.6.0"
+  },
+  "2.6.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.6.1"
+  },
+  "2.6.2": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.6.2"
+  },
+  "2.7.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.7.0"
+  },
+  "2.8.0": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.8.0"
+  },
+  "2.9.1": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 404355
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.9.1"
+  },
+  "2.9.2": {
+   "_npmUser": {
+    "name": "kkoopa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 404456
+   },
+   "maintainers": [
+    {
+     "name": "kkoopa"
+    },
+    {
+     "name": "rvagg"
+    }
+   ],
+   "name": "nan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/nan.git"
+   },
+   "scripts": {},
+   "version": "2.9.2"
+  }
+ }
+}

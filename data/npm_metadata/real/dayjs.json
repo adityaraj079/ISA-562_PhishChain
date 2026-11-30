@@ -1,0 +1,944 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:14+00:00",
+ "_total_versions": 136,
+ "dist-tags": {
+  "alpha": "2.0.0-alpha.4",
+  "latest": "1.11.23"
+ },
+ "name": "dayjs",
+ "time": {
+  "1.10.0": "2021-01-03T08:27:32.973Z",
+  "1.10.1": "2021-01-03T13:05:00.604Z",
+  "1.10.2": "2021-01-05T23:55:03.420Z",
+  "1.10.3": "2021-01-09T08:13:40.243Z",
+  "1.10.4": "2021-01-22T10:05:16.755Z",
+  "1.10.5": "2021-05-26T06:56:18.515Z",
+  "1.10.6": "2021-07-06T07:41:30.824Z",
+  "1.10.7": "2021-09-10T09:33:32.812Z",
+  "1.10.8": "2022-02-28T12:50:57.644Z",
+  "1.11.0": "2022-03-14T17:01:26.839Z",
+  "1.11.1": "2022-04-15T03:26:08.699Z",
+  "1.11.10": "2023-09-19T14:07:20.710Z",
+  "1.11.11": "2024-04-28T11:59:08.743Z",
+  "1.11.12": "2024-07-18T12:40:51.167Z",
+  "1.11.13": "2024-08-20T14:59:52.917Z",
+  "1.11.14": "2025-08-27T06:21:05.576Z",
+  "1.11.15": "2025-08-28T04:38:09.672Z",
+  "1.11.16": "2025-08-29T16:26:49.498Z",
+  "1.11.17": "2025-08-29T17:41:05.142Z",
+  "1.11.18": "2025-08-30T03:30:48.541Z",
+  "1.11.19": "2025-10-31T05:07:50.879Z",
+  "1.11.2": "2022-05-06T16:18:59.588Z",
+  "1.11.20": "2026-03-12T11:30:39.315Z",
+  "1.11.21": "2026-05-26T05:46:12.427Z",
+  "1.11.22": "2026-08-16T08:48:52.185Z",
+  "1.11.23": "2026-08-17T11:52:35.217Z",
+  "1.11.3": "2022-06-06T02:55:47.801Z",
+  "1.11.4": "2022-07-19T17:04:22.923Z",
+  "1.11.5": "2022-08-12T12:57:19.792Z",
+  "1.11.6": "2022-10-21T00:48:28.118Z",
+  "1.11.7": "2022-12-06T15:11:37.718Z",
+  "1.11.8": "2023-06-02T12:24:38.210Z",
+  "1.11.9": "2023-07-01T03:14:00.677Z",
+  "1.9.6": "2020-11-10T06:37:50.802Z",
+  "1.9.7": "2020-12-05T14:57:42.065Z",
+  "1.9.8": "2020-12-27T03:47:19.931Z",
+  "2.0.0-alpha.1": "2022-04-29T12:07:48.114Z",
+  "2.0.0-alpha.2": "2022-05-03T15:18:19.011Z",
+  "2.0.0-alpha.3": "2022-09-26T03:05:09.545Z",
+  "2.0.0-alpha.4": "2022-09-26T04:32:21.015Z",
+  "created": "2018-04-10T01:31:28.265Z",
+  "modified": "2026-08-17T11:52:35.546Z"
+ },
+ "versions": {
+  "1.10.0": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 433,
+    "unpackedSize": 578504
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.0"
+  },
+  "1.10.1": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 433,
+    "unpackedSize": 579008
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.1"
+  },
+  "1.10.2": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 433,
+    "unpackedSize": 580252
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.2"
+  },
+  "1.10.3": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 433,
+    "unpackedSize": 582486
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.3"
+  },
+  "1.10.4": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 433,
+    "unpackedSize": 587272
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.4"
+  },
+  "1.10.5": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 433,
+    "unpackedSize": 608994
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.5"
+  },
+  "1.10.6": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 435,
+    "unpackedSize": 615621
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.6"
+  },
+  "1.10.7": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 439,
+    "unpackedSize": 623476
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.7"
+  },
+  "1.10.8": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 439,
+    "unpackedSize": 623729
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.10.8"
+  },
+  "1.11.0": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 441,
+    "unpackedSize": 633639
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.0"
+  },
+  "1.11.1": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 443,
+    "unpackedSize": 642165
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.1"
+  },
+  "1.11.10": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 447,
+    "unpackedSize": 663560
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.10"
+  },
+  "1.11.11": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 447,
+    "unpackedSize": 665770
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.11"
+  },
+  "1.11.12": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 669061
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.12"
+  },
+  "1.11.13": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 670277
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.13"
+  },
+  "1.11.14": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 671064
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.14"
+  },
+  "1.11.15": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 671356
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.15"
+  },
+  "1.11.16": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "semantic-release": "^24.2.7"
+   },
+   "dist": {
+    "fileCount": 452,
+    "unpackedSize": 674642
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.16"
+  },
+  "1.11.17": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "semantic-release": "^24.2.7"
+   },
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 672262
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.17"
+  },
+  "1.11.18": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 672352
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.18"
+  },
+  "1.11.19": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 678966
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.19"
+  },
+  "1.11.2": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 443,
+    "unpackedSize": 642940
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.2"
+  },
+  "1.11.20": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 680073
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.20"
+  },
+  "1.11.21": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 680086
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.21"
+  },
+  "1.11.22": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 680830
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.22"
+  },
+  "1.11.23": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 451,
+    "unpackedSize": 681693
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.23"
+  },
+  "1.11.3": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 443,
+    "unpackedSize": 643524
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.3"
+  },
+  "1.11.4": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 443,
+    "unpackedSize": 647433
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.4"
+  },
+  "1.11.5": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 443,
+    "unpackedSize": 648087
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.5"
+  },
+  "1.11.6": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 447,
+    "unpackedSize": 650665
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.6"
+  },
+  "1.11.7": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 447,
+    "unpackedSize": 651138
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.7"
+  },
+  "1.11.8": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 447,
+    "unpackedSize": 652533
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.8"
+  },
+  "1.11.9": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 447,
+    "unpackedSize": 656635
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.11.9"
+  },
+  "1.9.6": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 429,
+    "unpackedSize": 567359
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.9.6"
+  },
+  "1.9.7": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 429,
+    "unpackedSize": 571665
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.9.7"
+  },
+  "1.9.8": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 429,
+    "unpackedSize": 573244
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "1.9.8"
+  },
+  "2.0.0-alpha.1": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 40,
+    "unpackedSize": 245594
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.1"
+  },
+  "2.0.0-alpha.2": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 231727
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.2"
+  },
+  "2.0.0-alpha.3": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 402,
+    "unpackedSize": 548448
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.3"
+  },
+  "2.0.0-alpha.4": {
+   "_npmUser": {
+    "name": "iamkun"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 583,
+    "unpackedSize": 814880
+   },
+   "maintainers": [
+    {
+     "name": "iamkun"
+    }
+   ],
+   "name": "dayjs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamkun/dayjs.git"
+   },
+   "scripts": {},
+   "version": "2.0.0-alpha.4"
+  }
+ }
+}

@@ -1,0 +1,1213 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 84,
+ "dist-tags": {
+  "alpha": "1.1.1-alpha3",
+  "latest": "22.0.0",
+  "latest-13": "13.1.2",
+  "latest-15": "15.0.3",
+  "latest-5": "5.0.1",
+  "next": "20.2.6"
+ },
+ "name": "yargs-parser",
+ "time": {
+  "13.1.2": "2020-03-13T21:21:02.921Z",
+  "15.0.1": "2020-03-13T20:56:48.713Z",
+  "15.0.2": "2021-06-20T22:52:32.960Z",
+  "15.0.3": "2021-06-20T22:52:56.892Z",
+  "16.0.0": "2019-10-27T02:54:25.234Z",
+  "16.1.0": "2019-11-01T22:41:05.473Z",
+  "17.0.0": "2020-02-10T03:52:11.910Z",
+  "17.0.1": "2020-02-29T21:03:27.629Z",
+  "17.1.0": "2020-03-01T01:35:41.934Z",
+  "18.0.0": "2020-03-02T06:01:50.935Z",
+  "18.1.0": "2020-03-07T19:43:04.413Z",
+  "18.1.1": "2020-03-16T07:19:48.621Z",
+  "18.1.1-beta.0": "2020-03-12T18:20:11.828Z",
+  "18.1.2": "2020-03-26T17:14:28.160Z",
+  "18.1.3": "2020-04-16T20:13:18.388Z",
+  "19.0.0": "2020-08-09T04:16:13.833Z",
+  "19.0.0-beta.0": "2020-07-19T00:00:50.663Z",
+  "19.0.0-beta.1": "2020-07-19T02:18:11.056Z",
+  "19.0.0-beta.2": "2020-08-04T05:24:23.841Z",
+  "19.0.0-beta.3": "2020-08-06T04:16:32.347Z",
+  "19.0.1": "2020-08-09T04:27:39.335Z",
+  "19.0.4": "2020-08-27T05:38:54.838Z",
+  "20.0.0": "2020-09-09T17:53:36.447Z",
+  "20.1.0": "2020-09-20T04:34:07.610Z",
+  "20.2.0": "2020-09-21T02:54:08.617Z",
+  "20.2.1": "2020-10-01T18:23:31.154Z",
+  "20.2.2": "2020-10-14T19:00:24.131Z",
+  "20.2.3": "2020-10-16T15:45:15.708Z",
+  "20.2.4": "2020-11-09T01:50:36.736Z",
+  "20.2.5": "2021-02-13T20:13:14.829Z",
+  "20.2.6": "2021-02-22T02:46:50.058Z",
+  "20.2.7": "2021-03-10T19:33:49.831Z",
+  "20.2.9": "2021-06-20T23:54:31.941Z",
+  "21.0.0": "2021-11-16T02:49:04.176Z",
+  "21.0.1": "2022-02-27T15:10:34.404Z",
+  "21.1.0": "2022-08-03T19:24:40.722Z",
+  "21.1.1": "2022-08-04T21:13:43.411Z",
+  "22.0.0": "2025-05-26T20:12:00.864Z",
+  "5.0.0-security.0": "2020-05-22T00:32:09.868Z",
+  "5.0.1": "2021-03-10T19:21:02.408Z",
+  "created": "2016-01-23T21:12:29.644Z",
+  "modified": "2026-10-31T05:24:18.801Z"
+ },
+ "versions": {
+  "13.1.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 57117
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "13.1.2"
+  },
+  "15.0.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 62153
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "15.0.1"
+  },
+  "15.0.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 62563
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "15.0.2"
+  },
+  "15.0.3": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 62866
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "15.0.3"
+  },
+  "16.0.0": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 63013
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "16.0.0"
+  },
+  "16.1.0": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 63609
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "16.1.0"
+  },
+  "17.0.0": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 66789
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "17.0.0"
+  },
+  "17.0.1": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 67157
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "17.0.1"
+  },
+  "17.1.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 67949
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "17.1.0"
+  },
+  "18.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 68857
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "18.0.0"
+  },
+  "18.1.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 69197
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "18.1.0"
+  },
+  "18.1.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 70119
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "18.1.1"
+  },
+  "18.1.1-beta.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 69667
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "18.1.1-beta.0"
+  },
+  "18.1.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 70943
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "18.1.2"
+  },
+  "18.1.3": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^5.0.0",
+    "decamelize": "^1.2.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 71482
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "18.1.3"
+  },
+  "19.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 137778
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.0"
+  },
+  "19.0.0-beta.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^6.0.0",
+    "decamelize": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 89788
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.0-beta.0"
+  },
+  "19.0.0-beta.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^6.0.0",
+    "decamelize": "^4.0.0"
+   },
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 89790
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.0-beta.1"
+  },
+  "19.0.0-beta.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 133834
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.0-beta.2"
+  },
+  "19.0.0-beta.3": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 134970
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.0-beta.3"
+  },
+  "19.0.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 138033
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.1"
+  },
+  "19.0.4": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 130387
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "19.0.4"
+  },
+  "20.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 116381
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.0.0"
+  },
+  "20.1.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 117551
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.1.0"
+  },
+  "20.2.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 118382
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.0"
+  },
+  "20.2.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 118702
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.1"
+  },
+  "20.2.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 119070
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.2"
+  },
+  "20.2.3": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 119466
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.3"
+  },
+  "20.2.4": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 119753
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.4"
+  },
+  "20.2.5": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 120389
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.5"
+  },
+  "20.2.6": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 121058
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.6"
+  },
+  "20.2.7": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 121546
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.7"
+  },
+  "20.2.9": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 124417
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "20.2.9"
+  },
+  "21.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 126036
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "21.0.0"
+  },
+  "21.0.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 126343
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "21.0.1"
+  },
+  "21.1.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 134475
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "21.1.0"
+  },
+  "21.1.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 11,
+    "unpackedSize": 128470
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "21.1.1"
+  },
+  "22.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 10,
+    "unpackedSize": 85628
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "22.0.0"
+  },
+  "5.0.0-security.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^3.0.0",
+    "object.assign": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 38215
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "5.0.0-security.0"
+  },
+  "5.0.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "camelcase": "^3.0.0",
+    "object.assign": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 38524
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "nexdrew"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs-parser",
+   "repository": {
+    "url": "git+ssh://git@github.com/yargs/yargs-parser.git"
+   },
+   "scripts": {},
+   "version": "5.0.1"
+  }
+ }
+}
