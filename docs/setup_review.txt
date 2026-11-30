@@ -1,0 +1,86 @@
+RansomChain scaffold completion review — 2026-11-29
+
+Historical snapshot recorded before the subsequent user-authorized GitHub commit
+and push. The Git review status below describes that earlier point in time.
+
+Scope
+Completed and verified the existing Cursor scaffold. No detection algorithms,
+training, calibration, experimental data, or measured research results added.
+No existing external research documents changed.
+
+Verification
+Python 3.11.11; Streamlit 1.67.0.
+17 pytest checks passed, including all five navigation sections, absent modules,
+missing/invalid config artifacts, invalid evaluation JSON, invalid risk scores,
+and preventing detector calls before endpoint/correlation input wiring exists.
+pip check: no broken requirements. Python compilation succeeded.
+Streamlit started on 127.0.0.1:8501; /_stcore/health returned ok.
+Navigation was tested with Streamlit AppTest; visual browser QA was not performed.
+
+Changes made after Cursor
+README.md: corrected Cloud Python selection and upload memory description;
+  clarified restart behavior, remaining integration work, and Git review.
+requirements.txt: raised Streamlit floor to 1.54 for stretch-width API usage.
+dashboard/components.py: validated finite numeric scores in the 0–100 range.
+dashboard/pages/package_scanner.py: rejected invalid returned scores in UI.
+dashboard/pages/endpoint_analysis.py: clarified server-side upload storage;
+  prevented ready modules from being invoked with absent event inputs.
+dashboard/pages/incident_investigation.py: kept correlation pending until real
+  inputs are wired instead of invoking a module with null context.
+docs/module_contracts.md: clarified pending inputs and scenario ID contract.
+docs/repository_structure.md: corrected runtime.txt description.
+tests/test_pages.py, tests/test_registry.py: added five regression checks.
+docs/setup_review.txt: this completion and manual review record.
+
+Remaining integration requirements
+Module owners must supply modules/supply_chain_detector.py (Sampreeth),
+modules/behavior_detector.py (Archana), modules/correlation_engine.py (Chaitra),
+and corresponding artifacts/module1_config.json through module3_config.json.
+Aditya must wire package versions, endpoint inventory and validated log parsing,
+complete endpoint result rendering, shared assessment state, installation records,
+and correlation results. Module 3 receives G1–G5 IDs rather than display labels.
+Offline evaluation outputs require an agreed schema and verified provenance.
+Current files provide placeholders; they do not constitute working detectors.
+
+Git review
+The provided directory had no .git metadata. The specified GitHub remote
+advertised no refs. Initialized feature/streamlit-dashboard and configured origin
+as https://github.com/adityaraj079/ISA-562_PhishChain.git.
+All scaffold files remain untracked. No files staged, committed, pushed or merged.
+A normal git diff is empty because there is no baseline commit.
+Review all files using git status --short --untracked-files=all and the complete
+new-file patch at /tmp/ransomchain-scaffold-review.patch.
+Changes relative to Cursor's supplied files: /tmp/ransomchain-completion.patch.
+These /tmp review snapshots are temporary and are not repository deliverables.
+
+Complete scaffold file inventory (all new to Git)
+.gitignore
+.streamlit/config.toml
+README.md
+app.py
+artifacts/.gitkeep
+dashboard/__init__.py
+dashboard/components.py
+dashboard/pages/__init__.py
+dashboard/pages/endpoint_analysis.py
+dashboard/pages/incident_investigation.py
+dashboard/pages/overview.py
+dashboard/pages/package_scanner.py
+dashboard/pages/research.py
+dashboard/theme.py
+data/endpoint_logs/.gitkeep
+data/installation_logs/.gitkeep
+data/npm_metadata/.gitkeep
+demo/.gitkeep
+docs/module_contracts.md
+docs/repository_structure.md
+docs/setup_review.txt
+modules/__init__.py
+modules/registry.py
+notebooks/.gitkeep
+pytest.ini
+requirements.txt
+results/.gitkeep
+runtime.txt
+tests/test_pages.py
+tests/test_registry.py
