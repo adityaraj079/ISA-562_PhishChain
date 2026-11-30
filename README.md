@@ -32,7 +32,7 @@ The app uses paths relative to the repository root. Start it from that root so S
 
 ## Streamlit Community Cloud
 
-1. Open [Streamlit Community Cloud](https://share.streamlit.io/) and choose **Create app**. Deploy the `feature/streamlit-dashboard` branch directly; merging into `main` is not required.
+1. Open [Streamlit Community Cloud](https://share.streamlit.io/) and choose **Create app**. Select the `main` branch for deployment.
 2. In [Streamlit Community Cloud](https://share.streamlit.io/), create an app from `https://github.com/adityaraj079/ISA-562_PhishChain`.
 3. Set the main file path to `app.py`.
 4. Dependencies are read from `requirements.txt`. Under **Advanced settings → Python version**, select **3.11**. `runtime.txt` is only a project runtime note; it does not select Cloud's interpreter. See the [official deployment instructions](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
@@ -79,7 +79,7 @@ The tests check module discovery without the detector files, and they open each 
 - Connect package-version discovery, endpoint inventory and validated log parsing, then render the complete endpoint output.
 - Pass package and endpoint results plus installation records to correlation; render its timeline, evidence, and assessment. Scenario labels alone are not inputs sufficient for an assessment.
 - Agree on the offline evaluation schema and export actual measurements. The UI cannot establish the provenance of an evaluation file.
-- The initial scaffold is maintained on `feature/streamlit-dashboard`. Review subsequent changes with `git status --short` and `git diff` before committing. Deployment can track this branch directly.
+- The scaffold is maintained on `main`. Review subsequent changes with `git status --short` and `git diff` before committing. Deployment can track this branch directly.
 
 ## Course constraints
 
