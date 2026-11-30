@@ -1,0 +1,39 @@
+{
+    "window_minutes": 3,
+    "features": [
+        "file_read",
+        "file_write",
+        "file_create",
+        "file_rename"
+    ],
+    "baseline": {
+        "file_read": {
+            "mean": 9.37707182320442,
+            "std": 4.024829471103026
+        },
+        "file_write": {
+            "mean": 7.458563535911602,
+            "std": 2.690014552624142
+        },
+        "file_create": {
+            "mean": 4.3411602209944755,
+            "std": 2.3292990490805447
+        },
+        "file_rename": {
+            "mean": 3.0138121546961325,
+            "std": 3.138980347005038
+        }
+    },
+    "random_seed": 42,
+    "data_source": "synthetic",
+    "status": "evaluated_synthetic_prototype",
+    "weights": {
+        "file_read": 0.1,
+        "file_write": 0.35,
+        "file_create": 0.15,
+        "file_rename": 0.4
+    },
+    "threshold": 50.08,
+    "calibration_endpoints": 14,
+    "evaluation_endpoints": 6
+}
