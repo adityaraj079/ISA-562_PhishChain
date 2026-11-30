@@ -1,0 +1,1085 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 30,
+ "dist-tags": {
+  "latest": "1.12.1"
+ },
+ "name": "morgan",
+ "time": {
+  "1.0.0": "2014-02-08T19:19:24.247Z",
+  "1.0.1": "2014-05-05T02:24:08.112Z",
+  "1.1.0": "2014-05-19T02:58:09.506Z",
+  "1.1.1": "2014-05-21T00:37:33.859Z",
+  "1.10.0": "2020-03-20T18:00:13.316Z",
+  "1.10.1": "2025-07-17T16:14:26.192Z",
+  "1.11.0": "2026-06-02T18:59:44.089Z",
+  "1.12.0": "2026-08-28T06:33:38.276Z",
+  "1.12.1": "2026-09-11T08:57:42.376Z",
+  "1.2.0": "2014-07-20T04:43:26.387Z",
+  "1.2.1": "2014-07-26T20:36:30.481Z",
+  "1.2.2": "2014-07-27T19:27:37.659Z",
+  "1.2.3": "2014-08-17T03:02:44.575Z",
+  "1.3.0": "2014-09-02T04:40:10.622Z",
+  "1.3.1": "2014-09-14T16:45:45.169Z",
+  "1.3.2": "2014-09-28T03:41:37.865Z",
+  "1.4.0": "2014-10-17T01:28:49.389Z",
+  "1.4.1": "2014-10-23T03:07:40.290Z",
+  "1.5.0": "2014-11-07T06:13:59.487Z",
+  "1.5.1": "2014-12-31T19:23:19.367Z",
+  "1.5.2": "2015-03-15T20:10:36.552Z",
+  "1.5.3": "2015-05-11T06:43:31.370Z",
+  "1.6.0": "2015-06-13T06:17:35.005Z",
+  "1.6.1": "2015-07-04T03:04:11.234Z",
+  "1.7.0": "2016-02-19T05:00:03.572Z",
+  "1.8.0": "2017-02-05T00:47:54.712Z",
+  "1.8.1": "2017-02-11T01:48:30.165Z",
+  "1.8.2": "2017-05-24T02:01:41.057Z",
+  "1.9.0": "2017-09-27T02:39:05.095Z",
+  "1.9.1": "2018-09-11T01:12:35.037Z",
+  "created": "2014-02-08T19:19:24.247Z",
+  "modified": "2026-09-11T08:57:42.817Z"
+ },
+ "versions": {
+  "1.0.0": {
+   "_npmUser": {
+    "name": "jongleberry"
+   },
+   "dependencies": {
+    "bytes": "~0.2.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "jongleberry"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.0.0"
+  },
+  "1.0.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "bytes": "0.3.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.0.1"
+  },
+  "1.1.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "bytes": "1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.1.0"
+  },
+  "1.1.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "bytes": "1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.1.1"
+  },
+  "1.10.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.1",
+    "debug": "2.6.9",
+    "depd": "~2.0.0",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.2"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 29706
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.10.0"
+  },
+  "1.10.1": {
+   "_npmUser": {
+    "name": "ulisesgascon"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.1",
+    "debug": "2.6.9",
+    "depd": "~2.0.0",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.1.0"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 30593
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "ulisesgascon"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.10.1"
+  },
+  "1.11.0": {
+   "_npmUser": {
+    "name": "ulisesgascon"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.1",
+    "debug": "2.6.9",
+    "depd": "~2.0.0",
+    "on-finished": "~2.4.1",
+    "on-headers": "~1.1.0"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 25921
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jonchurch"
+    },
+    {
+     "name": "ulisesgascon"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.11.0"
+  },
+  "1.12.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.1",
+    "debug": "2.6.9",
+    "depd": "~2.0.0",
+    "on-finished": "~2.4.1",
+    "on-headers": "~1.1.0"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 27741
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jonchurch"
+    },
+    {
+     "name": "ulisesgascon"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.12.0"
+  },
+  "1.12.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.1",
+    "debug": "2.6.9",
+    "depd": "~2.0.0",
+    "on-finished": "~2.4.1",
+    "on-headers": "~1.1.0"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 27776
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "jonchurch"
+    },
+    {
+     "name": "ulisesgascon"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.12.1"
+  },
+  "1.2.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "bytes": "1.0.0",
+    "depd": "0.4.2",
+    "finished": "~1.2.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.2.0"
+  },
+  "1.2.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "bytes": "1.0.0",
+    "depd": "0.4.3",
+    "finished": "~1.2.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.2.1"
+  },
+  "1.2.2": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "bytes": "1.0.0",
+    "depd": "0.4.4",
+    "finished": "~1.2.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.2.2"
+  },
+  "1.2.3": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "bytes": "1.0.0",
+    "depd": "0.4.4",
+    "on-finished": "2.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.2.3"
+  },
+  "1.3.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "bytes": "1.0.0",
+    "depd": "0.4.4",
+    "on-finished": "2.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.3.0"
+  },
+  "1.3.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "depd": "0.4.5",
+    "on-finished": "2.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.3.1"
+  },
+  "1.3.2": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "depd": "0.4.5",
+    "on-finished": "2.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.3.2"
+  },
+  "1.4.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "debug": "~2.1.0",
+    "depd": "~1.0.0",
+    "on-finished": "2.1.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.4.0"
+  },
+  "1.4.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "debug": "~2.1.0",
+    "depd": "~1.0.0",
+    "on-finished": "2.1.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.4.1"
+  },
+  "1.5.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "debug": "~2.1.0",
+    "depd": "~1.0.0",
+    "on-finished": "2.1.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.5.0"
+  },
+  "1.5.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "debug": "~2.1.1",
+    "depd": "~1.0.0",
+    "on-finished": "~2.2.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.5.1"
+  },
+  "1.5.2": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "1.0.0",
+    "debug": "~2.1.3",
+    "depd": "~1.0.0",
+    "on-finished": "~2.2.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "shtylman"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.5.2"
+  },
+  "1.5.3": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.0.1",
+    "debug": "~2.2.0",
+    "depd": "~1.0.1",
+    "on-finished": "~2.2.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.5.3"
+  },
+  "1.6.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.0.2",
+    "debug": "~2.2.0",
+    "depd": "~1.0.1",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.6.0"
+  },
+  "1.6.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.0.3",
+    "debug": "~2.2.0",
+    "depd": "~1.0.1",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.6.1"
+  },
+  "1.7.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.0.3",
+    "debug": "~2.2.0",
+    "depd": "~1.1.0",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "dougwilson"
+    },
+    {
+     "name": "fishrock123"
+    },
+    {
+     "name": "jongleberry"
+    },
+    {
+     "name": "mscdex"
+    },
+    {
+     "name": "tjholowaychuk"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/expressjs/morgan"
+   },
+   "scripts": {},
+   "version": "1.7.0"
+  },
+  "1.8.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.1.0",
+    "debug": "2.6.0",
+    "depd": "~1.1.0",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.8.0"
+  },
+  "1.8.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.1.0",
+    "debug": "2.6.1",
+    "depd": "~1.1.0",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.8.1"
+  },
+  "1.8.2": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~1.1.0",
+    "debug": "2.6.8",
+    "depd": "~1.1.0",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.8.2"
+  },
+  "1.9.0": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.0",
+    "debug": "2.6.9",
+    "depd": "~1.1.1",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.9.0"
+  },
+  "1.9.1": {
+   "_npmUser": {
+    "name": "dougwilson"
+   },
+   "dependencies": {
+    "basic-auth": "~2.0.0",
+    "debug": "2.6.9",
+    "depd": "~1.1.2",
+    "on-finished": "~2.3.0",
+    "on-headers": "~1.0.1"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 28659
+   },
+   "maintainers": [
+    {
+     "name": "dougwilson"
+    }
+   ],
+   "name": "morgan",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/expressjs/morgan.git"
+   },
+   "scripts": {},
+   "version": "1.9.1"
+  }
+ }
+}

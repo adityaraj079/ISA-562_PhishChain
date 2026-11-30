@@ -1,0 +1,966 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:14+00:00",
+ "_total_versions": 60,
+ "dist-tags": {
+  "bleeding": "0.4.0-pre3",
+  "latest": "0.7.3",
+  "next": "1.0.0-beta.1"
+ },
+ "name": "iconv-lite",
+ "time": {
+  "0.4.1": "2014-06-12T04:58:44.366Z",
+  "0.4.10": "2015-05-27T06:18:34.272Z",
+  "0.4.11": "2015-07-03T21:29:49.475Z",
+  "0.4.12": "2015-09-26T21:17:50.923Z",
+  "0.4.13": "2015-10-02T04:10:55.543Z",
+  "0.4.14": "2016-11-21T05:54:48.478Z",
+  "0.4.15": "2016-11-21T19:02:59.113Z",
+  "0.4.16": "2017-04-22T22:48:59.698Z",
+  "0.4.17": "2017-05-01T05:10:12.243Z",
+  "0.4.18": "2017-06-13T15:20:12.238Z",
+  "0.4.19": "2017-09-10T03:56:41.914Z",
+  "0.4.2": "2014-06-12T23:55:05.316Z",
+  "0.4.20": "2018-04-07T04:02:35.444Z",
+  "0.4.21": "2018-04-07T04:31:13.009Z",
+  "0.4.22": "2018-05-05T23:37:31.575Z",
+  "0.4.23": "2018-05-07T22:22:24.294Z",
+  "0.4.24": "2018-08-22T20:23:12.162Z",
+  "0.4.3": "2014-06-15T04:57:36.477Z",
+  "0.4.4": "2014-07-17T04:53:40.014Z",
+  "0.4.5": "2014-11-20T10:38:59.501Z",
+  "0.4.6": "2015-01-12T14:46:50.603Z",
+  "0.4.7": "2015-02-06T07:41:29.590Z",
+  "0.4.8": "2015-04-14T17:46:59.824Z",
+  "0.4.9": "2015-05-24T12:47:29.122Z",
+  "0.5.0": "2019-06-26T22:29:48.857Z",
+  "0.5.1": "2020-01-18T07:51:52.746Z",
+  "0.5.2": "2020-06-08T08:29:58.934Z",
+  "0.6.0": "2020-06-08T09:01:03.203Z",
+  "0.6.1": "2020-06-28T06:09:17.204Z",
+  "0.6.2": "2020-07-08T05:24:56.196Z",
+  "0.6.3": "2021-05-24T03:00:17.928Z",
+  "0.7.0": "2025-08-20T16:48:57.506Z",
+  "0.7.1": "2025-12-11T15:40:32.691Z",
+  "0.7.2": "2026-01-08T16:49:11.167Z",
+  "0.7.3": "2026-07-03T17:53:11.119Z",
+  "1.0.0-alpha.1": "2026-01-08T17:00:51.520Z",
+  "1.0.0-alpha.2": "2026-07-03T19:24:31.955Z",
+  "1.0.0-alpha.3": "2026-10-25T23:42:38.284Z",
+  "1.0.0-alpha.4": "2026-11-02T16:52:16.875Z",
+  "1.0.0-beta.1": "2026-11-08T05:29:53.599Z",
+  "created": "2011-11-09T17:51:01.242Z",
+  "modified": "2026-11-08T05:29:53.794Z"
+ },
+ "versions": {
+  "0.4.1": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.1"
+  },
+  "0.4.10": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.10"
+  },
+  "0.4.11": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.11"
+  },
+  "0.4.12": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.12"
+  },
+  "0.4.13": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.13"
+  },
+  "0.4.14": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.14"
+  },
+  "0.4.15": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.15"
+  },
+  "0.4.16": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.16"
+  },
+  "0.4.17": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.17"
+  },
+  "0.4.18": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.18"
+  },
+  "0.4.19": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.19"
+  },
+  "0.4.2": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.2"
+  },
+  "0.4.20": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 335838
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.20"
+  },
+  "0.4.21": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": "^2.1.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 335343
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.21"
+  },
+  "0.4.22": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 335550
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.22"
+  },
+  "0.4.23": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 335778
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.23"
+  },
+  "0.4.24": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 335941
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.24"
+  },
+  "0.4.3": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.3"
+  },
+  "0.4.4": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.4"
+  },
+  "0.4.5": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.5"
+  },
+  "0.4.6": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.6"
+  },
+  "0.4.7": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.7"
+  },
+  "0.4.8": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.8"
+  },
+  "0.4.9": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.4.9"
+  },
+  "0.5.0": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 346031
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.5.0"
+  },
+  "0.5.1": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 346613
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.5.1"
+  },
+  "0.5.2": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 347266
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.5.2"
+  },
+  "0.6.0": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 341230
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.6.0"
+  },
+  "0.6.1": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 342323
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.6.1"
+  },
+  "0.6.2": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 343859
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.6.2"
+  },
+  "0.6.3": {
+   "_npmUser": {
+    "name": "ashtuchkin"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 33,
+    "unpackedSize": 348518
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/ashtuchkin/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.6.3"
+  },
+  "0.7.0": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 341556
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.7.0"
+  },
+  "0.7.1": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 28,
+    "unpackedSize": 351228
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.7.1"
+  },
+  "0.7.2": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 343635
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.7.2"
+  },
+  "0.7.3": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {
+    "safer-buffer": ">= 2.1.2 < 3.0.0"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 344185
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "0.7.3"
+  },
+  "1.0.0-alpha.1": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 31,
+    "unpackedSize": 356805
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "1.0.0-alpha.1"
+  },
+  "1.0.0-alpha.2": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 32,
+    "unpackedSize": 382070
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "1.0.0-alpha.2"
+  },
+  "1.0.0-alpha.3": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 36,
+    "unpackedSize": 393834
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "1.0.0-alpha.3"
+  },
+  "1.0.0-alpha.4": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 44,
+    "unpackedSize": 424822
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "1.0.0-alpha.4"
+  },
+  "1.0.0-beta.1": {
+   "_npmUser": {
+    "name": "bsebas"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 77,
+    "unpackedSize": 466290
+   },
+   "maintainers": [
+    {
+     "name": "ashtuchkin"
+    },
+    {
+     "name": "bsebas"
+    },
+    {
+     "name": "wesleytodd"
+    }
+   ],
+   "name": "iconv-lite",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pillarjs/iconv-lite.git"
+   },
+   "scripts": {},
+   "version": "1.0.0-beta.1"
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "name": "ransomchain-test-benign-utils",
+ "dist-tags": {
+  "latest": "1.2.0"
+ },
+ "time": {
+  "1.0.0": "2024-01-10T12:00:00.000Z",
+  "1.0.1": "2024-02-02T12:00:00.000Z",
+  "1.1.0": "2024-04-15T12:00:00.000Z",
+  "1.2.0": "2024-07-01T12:00:00.000Z"
+ },
+ "versions": {
+  "1.0.0": {
+   "name": "ransomchain-test-benign-utils",
+   "version": "1.0.0",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {},
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-benign-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-maintainer"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-maintainer"
+   },
+   "dist": {
+    "unpackedSize": 4200,
+    "fileCount": 4
+   }
+  },
+  "1.0.1": {
+   "name": "ransomchain-test-benign-utils",
+   "version": "1.0.1",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {},
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-benign-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-maintainer"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-maintainer"
+   },
+   "dist": {
+    "unpackedSize": 4310,
+    "fileCount": 4
+   }
+  },
+  "1.1.0": {
+   "name": "ransomchain-test-benign-utils",
+   "version": "1.1.0",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {
+    "ms": "^2.1.3"
+   },
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-benign-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-maintainer"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-maintainer"
+   },
+   "dist": {
+    "unpackedSize": 4900,
+    "fileCount": 5
+   }
+  },
+  "1.2.0": {
+   "name": "ransomchain-test-benign-utils",
+   "version": "1.2.0",
+   "description": "Harmless RansomChain test fixture. Not published to npm.",
+   "main": "index.js",
+   "license": "MIT",
+   "scripts": {
+    "test": "node index.js"
+   },
+   "dependencies": {
+    "ms": "^2.1.3"
+   },
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-benign-utils.git"
+   },
+   "maintainers": [
+    {
+     "name": "rc-test-maintainer"
+    }
+   ],
+   "_npmUser": {
+    "name": "rc-test-maintainer"
+   },
+   "dist": {
+    "unpackedSize": 5100,
+    "fileCount": 5
+   }
+  }
+ },
+ "_provenance": "simulated harmless test fixture"
+}

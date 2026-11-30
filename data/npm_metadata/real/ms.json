@@ -1,0 +1,2362 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 32,
+ "dist-tags": {
+  "beta": "3.0.0-beta.2",
+  "canary": "3.0.0-canary.202508261828",
+  "latest": "2.1.3",
+  "nightly": "4.0.0-nightly.202508271359"
+ },
+ "name": "ms",
+ "time": {
+  "0.1.0": "2011-12-21T19:38:26.538Z",
+  "0.2.0": "2012-09-03T20:33:06.093Z",
+  "0.3.0": "2012-09-07T20:36:45.931Z",
+  "0.4.0": "2012-10-22T17:01:26.046Z",
+  "0.5.0": "2012-11-10T00:39:49.944Z",
+  "0.5.1": "2013-02-24T20:27:27.010Z",
+  "0.6.0": "2013-03-15T15:26:35.127Z",
+  "0.6.1": "2013-05-10T15:38:08.059Z",
+  "0.6.2": "2013-12-05T15:57:45.292Z",
+  "0.7.0": "2014-11-24T07:59:08.195Z",
+  "0.7.1": "2015-04-20T23:38:57.957Z",
+  "0.7.2": "2016-10-25T08:16:49.773Z",
+  "0.7.3": "2017-03-08T21:59:28.048Z",
+  "1.0.0": "2017-03-19T21:43:15.128Z",
+  "2.0.0": "2017-05-16T12:26:06.610Z",
+  "2.1.0": "2017-11-30T16:54:16.315Z",
+  "2.1.1": "2017-11-30T18:30:16.876Z",
+  "2.1.2": "2019-06-06T17:31:55.859Z",
+  "2.1.3": "2020-12-08T13:54:35.223Z",
+  "3.0.0-beta.0": "2021-08-20T14:54:07.095Z",
+  "3.0.0-beta.1": "2021-08-20T15:29:19.828Z",
+  "3.0.0-beta.2": "2021-08-25T16:55:32.842Z",
+  "3.0.0-canary.0": "2021-09-15T13:29:00.734Z",
+  "3.0.0-canary.1": "2021-09-15T15:40:43.956Z",
+  "3.0.0-canary.202508252028": "2025-08-25T20:28:46.460Z",
+  "3.0.0-canary.202508252038": "2025-08-25T20:38:35.506Z",
+  "3.0.0-canary.202508261539": "2025-08-26T15:39:38.959Z",
+  "3.0.0-canary.202508261745": "2025-08-26T17:45:38.383Z",
+  "3.0.0-canary.202508261828": "2025-08-26T18:28:57.034Z",
+  "4.0.0-nightly.202508270145": "2025-08-27T01:45:30.567Z",
+  "4.0.0-nightly.202508271358": "2025-08-27T13:58:29.891Z",
+  "4.0.0-nightly.202508271359": "2025-08-27T14:00:01.232Z",
+  "created": "2011-12-21T19:38:08.664Z",
+  "modified": "2025-09-08T19:56:54.242Z"
+ },
+ "versions": {
+  "0.1.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.1.0"
+  },
+  "0.2.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.2.0"
+  },
+  "0.3.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.3.0"
+  },
+  "0.4.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.4.0"
+  },
+  "0.5.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.5.0"
+  },
+  "0.5.1": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.5.1"
+  },
+  "0.6.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.6.0"
+  },
+  "0.6.1": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": null,
+   "scripts": {},
+   "version": "0.6.1"
+  },
+  "0.6.2": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/guille/ms.js.git"
+   },
+   "scripts": {},
+   "version": "0.6.2"
+  },
+  "0.7.0": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/guille/ms.js.git"
+   },
+   "scripts": {},
+   "version": "0.7.0"
+  },
+  "0.7.1": {
+   "_npmUser": {
+    "name": "rauchg"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/guille/ms.js.git"
+   },
+   "scripts": {},
+   "version": "0.7.1"
+  },
+  "0.7.2": {
+   "_npmUser": {
+    "name": "leo"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "leo"
+    },
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "0.7.2"
+  },
+  "0.7.3": {
+   "_npmUser": {
+    "name": "leo"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "leo"
+    },
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "0.7.3"
+  },
+  "1.0.0": {
+   "_npmUser": {
+    "name": "leo"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "leo"
+    },
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "1.0.0"
+  },
+  "2.0.0": {
+   "_npmUser": {
+    "name": "leo"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "leo"
+    },
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "2.0.0"
+  },
+  "2.1.0": {
+   "_npmUser": {
+    "name": "leo"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "leo"
+    },
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "2.1.0"
+  },
+  "2.1.1": {
+   "_npmUser": {
+    "name": "leo"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "leo"
+    },
+    {
+     "name": "rauchg"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "2.1.1"
+  },
+  "2.1.2": {
+   "_npmUser": {
+    "name": "styfle"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 6842
+   },
+   "maintainers": [
+    {
+     "name": "alexaltea"
+    },
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arunoda"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "b3nnyl"
+    },
+    {
+     "name": "caarlos0"
+    },
+    {
+     "name": "codetheory"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "fivepointseven"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hharnisc"
+    },
+    {
+     "name": "huvik"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "juancampa"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "manovotny"
+    },
+    {
+     "name": "marcosnils"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "olliv"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "sarupbanskota"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "sophearak"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeit/ms.git"
+   },
+   "scripts": {},
+   "version": "2.1.2"
+  },
+  "2.1.3": {
+   "_npmUser": {
+    "name": "styfle"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 6721
+   },
+   "maintainers": [
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "chibicode"
+    },
+    {
+     "name": "cleishm"
+    },
+    {
+     "name": "codetheory"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "developit"
+    },
+    {
+     "name": "elsigh"
+    },
+    {
+     "name": "gielcobben"
+    },
+    {
+     "name": "gmonaco"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hankvercel"
+    },
+    {
+     "name": "housseindjirdeh"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "jaredpalmer"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "jkrems"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "juancampa"
+    },
+    {
+     "name": "keanulee"
+    },
+    {
+     "name": "kikobeats"
+    },
+    {
+     "name": "leerobinson"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nazarenooviedo"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "okbel"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "prateekbh"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "samsisle"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "spanicker"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "2.1.3"
+  },
+  "3.0.0-beta.0": {
+   "_npmUser": {
+    "name": "mrmckeb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 13619
+   },
+   "maintainers": [
+    {
+     "name": "aboodman"
+    },
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arv"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "aspctub"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "catsaremlg"
+    },
+    {
+     "name": "chibicode"
+    },
+    {
+     "name": "chriswdmr"
+    },
+    {
+     "name": "cl3arglass"
+    },
+    {
+     "name": "cmvnk"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "creationix"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "dbredvick"
+    },
+    {
+     "name": "delba"
+    },
+    {
+     "name": "developit"
+    },
+    {
+     "name": "elsigh"
+    },
+    {
+     "name": "ernestd"
+    },
+    {
+     "name": "gielcobben"
+    },
+    {
+     "name": "gkaragkiaouris"
+    },
+    {
+     "name": "gmonaco"
+    },
+    {
+     "name": "gsandhu"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hankvercel"
+    },
+    {
+     "name": "housseindjirdeh"
+    },
+    {
+     "name": "huozhi"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "ismaelrumzan"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "jaredpalmer"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "jhoch"
+    },
+    {
+     "name": "jkrems"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "julianbenegas"
+    },
+    {
+     "name": "keanulee"
+    },
+    {
+     "name": "kikobeats"
+    },
+    {
+     "name": "ktcarter"
+    },
+    {
+     "name": "kuvos"
+    },
+    {
+     "name": "leerobinson"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "mitchellwright"
+    },
+    {
+     "name": "mrmckeb"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nazarenooviedo"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "okbel"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "padmaia"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "prateekbh"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "raunofreiberg"
+    },
+    {
+     "name": "redacted-vercel"
+    },
+    {
+     "name": "rizbizkits"
+    },
+    {
+     "name": "samsisle"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "sokra"
+    },
+    {
+     "name": "spanicker"
+    },
+    {
+     "name": "steventey"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-beta.0"
+  },
+  "3.0.0-beta.1": {
+   "_npmUser": {
+    "name": "mrmckeb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 14348
+   },
+   "maintainers": [
+    {
+     "name": "aboodman"
+    },
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arv"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "aspctub"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "catsaremlg"
+    },
+    {
+     "name": "chibicode"
+    },
+    {
+     "name": "chriswdmr"
+    },
+    {
+     "name": "cl3arglass"
+    },
+    {
+     "name": "cmvnk"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "creationix"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "dbredvick"
+    },
+    {
+     "name": "delba"
+    },
+    {
+     "name": "developit"
+    },
+    {
+     "name": "elsigh"
+    },
+    {
+     "name": "ernestd"
+    },
+    {
+     "name": "gielcobben"
+    },
+    {
+     "name": "gkaragkiaouris"
+    },
+    {
+     "name": "gmonaco"
+    },
+    {
+     "name": "gsandhu"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hankvercel"
+    },
+    {
+     "name": "housseindjirdeh"
+    },
+    {
+     "name": "huozhi"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "ismaelrumzan"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "jaredpalmer"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "jhoch"
+    },
+    {
+     "name": "jkrems"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "julianbenegas"
+    },
+    {
+     "name": "keanulee"
+    },
+    {
+     "name": "kikobeats"
+    },
+    {
+     "name": "ktcarter"
+    },
+    {
+     "name": "kuvos"
+    },
+    {
+     "name": "leerobinson"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "mitchellwright"
+    },
+    {
+     "name": "mrmckeb"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nazarenooviedo"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "okbel"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "padmaia"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "prateekbh"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "raunofreiberg"
+    },
+    {
+     "name": "redacted-vercel"
+    },
+    {
+     "name": "rizbizkits"
+    },
+    {
+     "name": "samsisle"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "sokra"
+    },
+    {
+     "name": "spanicker"
+    },
+    {
+     "name": "steventey"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-beta.1"
+  },
+  "3.0.0-beta.2": {
+   "_npmUser": {
+    "name": "mrmckeb"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 14286
+   },
+   "maintainers": [
+    {
+     "name": "aboodman"
+    },
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arv"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "catsaremlg"
+    },
+    {
+     "name": "chibicode"
+    },
+    {
+     "name": "chriswdmr"
+    },
+    {
+     "name": "cl3arglass"
+    },
+    {
+     "name": "cmvnk"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "creationix"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "dbredvick"
+    },
+    {
+     "name": "delba"
+    },
+    {
+     "name": "developit"
+    },
+    {
+     "name": "dglsparsons"
+    },
+    {
+     "name": "elsigh"
+    },
+    {
+     "name": "ernestd"
+    },
+    {
+     "name": "geovanisouza92"
+    },
+    {
+     "name": "gielcobben"
+    },
+    {
+     "name": "gkaragkiaouris"
+    },
+    {
+     "name": "gmonaco"
+    },
+    {
+     "name": "gsandhu"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hankvercel"
+    },
+    {
+     "name": "housseindjirdeh"
+    },
+    {
+     "name": "huozhi"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "ismaelrumzan"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "jaredpalmer"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "jhoch"
+    },
+    {
+     "name": "jkrems"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "julianbenegas"
+    },
+    {
+     "name": "keanulee"
+    },
+    {
+     "name": "kikobeats"
+    },
+    {
+     "name": "ktcarter"
+    },
+    {
+     "name": "kuvos"
+    },
+    {
+     "name": "leerobinson"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "mitchellwright"
+    },
+    {
+     "name": "mrmckeb"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nazarenooviedo"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "okbel"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "padmaia"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "prateekbh"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "raunofreiberg"
+    },
+    {
+     "name": "redacted-vercel"
+    },
+    {
+     "name": "rizbizkits"
+    },
+    {
+     "name": "samsisle"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "sokra"
+    },
+    {
+     "name": "spanicker"
+    },
+    {
+     "name": "steventey"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-beta.2"
+  },
+  "3.0.0-canary.0": {
+   "_npmUser": {
+    "name": "leerobinson"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 3,
+    "unpackedSize": 6502
+   },
+   "maintainers": [
+    {
+     "name": "aboodman"
+    },
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arv"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "catsaremlg"
+    },
+    {
+     "name": "chibicode"
+    },
+    {
+     "name": "chriswdmr"
+    },
+    {
+     "name": "cl3arglass"
+    },
+    {
+     "name": "cmvnk"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "creationix"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "dbredvick"
+    },
+    {
+     "name": "delba"
+    },
+    {
+     "name": "developit"
+    },
+    {
+     "name": "dglsparsons"
+    },
+    {
+     "name": "elsigh"
+    },
+    {
+     "name": "ernestd"
+    },
+    {
+     "name": "geovanisouza92"
+    },
+    {
+     "name": "gielcobben"
+    },
+    {
+     "name": "gkaragkiaouris"
+    },
+    {
+     "name": "gmonaco"
+    },
+    {
+     "name": "gsandhu"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hankvercel"
+    },
+    {
+     "name": "housseindjirdeh"
+    },
+    {
+     "name": "huozhi"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "ismaelrumzan"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "jaredpalmer"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "jhoch"
+    },
+    {
+     "name": "jkrems"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "julianbenegas"
+    },
+    {
+     "name": "keanulee"
+    },
+    {
+     "name": "kikobeats"
+    },
+    {
+     "name": "ktcarter"
+    },
+    {
+     "name": "kuvos"
+    },
+    {
+     "name": "leerobinson"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lostinpatterns"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "mitchellwright"
+    },
+    {
+     "name": "mrmckeb"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nazarenooviedo"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "okbel"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "padmaia"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "prateekbh"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "raunofreiberg"
+    },
+    {
+     "name": "redacted-vercel"
+    },
+    {
+     "name": "rizbizkits"
+    },
+    {
+     "name": "samsisle"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "sokra"
+    },
+    {
+     "name": "spanicker"
+    },
+    {
+     "name": "steventey"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.0"
+  },
+  "3.0.0-canary.1": {
+   "_npmUser": {
+    "name": "leerobinson"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 14294
+   },
+   "maintainers": [
+    {
+     "name": "aboodman"
+    },
+    {
+     "name": "anatrajkovska"
+    },
+    {
+     "name": "andybitz"
+    },
+    {
+     "name": "arv"
+    },
+    {
+     "name": "arzafran"
+    },
+    {
+     "name": "atcastle"
+    },
+    {
+     "name": "catsaremlg"
+    },
+    {
+     "name": "chibicode"
+    },
+    {
+     "name": "chriswdmr"
+    },
+    {
+     "name": "cl3arglass"
+    },
+    {
+     "name": "cmvnk"
+    },
+    {
+     "name": "coetry"
+    },
+    {
+     "name": "creationix"
+    },
+    {
+     "name": "dav-is"
+    },
+    {
+     "name": "dbredvick"
+    },
+    {
+     "name": "delba"
+    },
+    {
+     "name": "developit"
+    },
+    {
+     "name": "dglsparsons"
+    },
+    {
+     "name": "elsigh"
+    },
+    {
+     "name": "ernestd"
+    },
+    {
+     "name": "geovanisouza92"
+    },
+    {
+     "name": "gielcobben"
+    },
+    {
+     "name": "gkaragkiaouris"
+    },
+    {
+     "name": "gmonaco"
+    },
+    {
+     "name": "gsandhu"
+    },
+    {
+     "name": "guybedford"
+    },
+    {
+     "name": "hankvercel"
+    },
+    {
+     "name": "housseindjirdeh"
+    },
+    {
+     "name": "huozhi"
+    },
+    {
+     "name": "iamevilrabbit"
+    },
+    {
+     "name": "igorklopov"
+    },
+    {
+     "name": "ijjk"
+    },
+    {
+     "name": "ismaelrumzan"
+    },
+    {
+     "name": "janicklas-ralph"
+    },
+    {
+     "name": "jaredpalmer"
+    },
+    {
+     "name": "javivelasco"
+    },
+    {
+     "name": "jhoch"
+    },
+    {
+     "name": "jkrems"
+    },
+    {
+     "name": "joecohens"
+    },
+    {
+     "name": "julianbenegas"
+    },
+    {
+     "name": "keanulee"
+    },
+    {
+     "name": "kikobeats"
+    },
+    {
+     "name": "ktcarter"
+    },
+    {
+     "name": "kuvos"
+    },
+    {
+     "name": "leerobinson"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "lfades"
+    },
+    {
+     "name": "lostinpatterns"
+    },
+    {
+     "name": "lucleray"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "mfix22"
+    },
+    {
+     "name": "mglagola"
+    },
+    {
+     "name": "mitchellwright"
+    },
+    {
+     "name": "mrmckeb"
+    },
+    {
+     "name": "msweeneydev"
+    },
+    {
+     "name": "nazarenooviedo"
+    },
+    {
+     "name": "nkzawa"
+    },
+    {
+     "name": "okbel"
+    },
+    {
+     "name": "paco"
+    },
+    {
+     "name": "padmaia"
+    },
+    {
+     "name": "paulogdm"
+    },
+    {
+     "name": "prateekbh"
+    },
+    {
+     "name": "quietshu"
+    },
+    {
+     "name": "rabaut"
+    },
+    {
+     "name": "ragojose"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "raunofreiberg"
+    },
+    {
+     "name": "redacted-vercel"
+    },
+    {
+     "name": "rizbizkits"
+    },
+    {
+     "name": "samsisle"
+    },
+    {
+     "name": "skllcrn"
+    },
+    {
+     "name": "sokra"
+    },
+    {
+     "name": "spanicker"
+    },
+    {
+     "name": "steventey"
+    },
+    {
+     "name": "styfle"
+    },
+    {
+     "name": "timer"
+    },
+    {
+     "name": "timneutkens"
+    },
+    {
+     "name": "tootallnate"
+    },
+    {
+     "name": "umegaya"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "williamli"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.1"
+  },
+  "3.0.0-canary.202508252028": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34210
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.202508252028"
+  },
+  "3.0.0-canary.202508252038": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34210
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.202508252038"
+  },
+  "3.0.0-canary.202508261539": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34317
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.202508261539"
+  },
+  "3.0.0-canary.202508261745": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34317
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.202508261745"
+  },
+  "3.0.0-canary.202508261828": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34524
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-canary.202508261828"
+  },
+  "4.0.0-nightly.202508270145": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34525
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "4.0.0-nightly.202508270145"
+  },
+  "4.0.0-nightly.202508271358": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 9,
+    "unpackedSize": 34318
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "4.0.0-nightly.202508271358"
+  },
+  "4.0.0-nightly.202508271359": {
+   "_npmUser": {
+    "name": "vercel-release-bot"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 14671
+   },
+   "maintainers": [
+    {
+     "name": "bkonkle"
+    },
+    {
+     "name": "leo"
+    },
+    {
+     "name": "matheuss"
+    },
+    {
+     "name": "matt.straka"
+    },
+    {
+     "name": "nick.tracey"
+    },
+    {
+     "name": "rauchg"
+    },
+    {
+     "name": "vercel-release-bot"
+    },
+    {
+     "name": "zeit-bot"
+    }
+   ],
+   "name": "ms",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vercel/ms.git"
+   },
+   "scripts": {},
+   "version": "4.0.0-nightly.202508271359"
+  }
+ }
+}

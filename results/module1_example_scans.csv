@@ -1,0 +1,10 @@
+package,version,risk_score,risk_level,top_indicators,source,latency_ms
+ransomchain-test-benign-utils,1.2.0,17.64,low,"dormancy, size_change",local harmless test fixture (simulated metadata),0.8
+ransomchain-test-buildtool,2.1.0,22.46,low,"dormancy, install_script_present, size_change",local harmless test fixture (simulated metadata),0.3
+ransomchain-test-hijacked-utils,1.0.2,15.25,low,"dormancy, size_change",local harmless test fixture (simulated metadata),0.2
+ransomchain-test-hijacked-utils,1.0.3,60.68,high,"dormancy, install_script_added, size_change",local harmless test fixture (simulated metadata),0.2
+left-pad,1.3.0,19.52,low,dormancy,npm public registry (real metadata),44.8
+is-odd,3.0.1,3.24,low,"dormancy, size_change",npm public registry (real metadata),66.0
+leftpad,0.0.1,23.55,low,dormancy,npm public registry (real metadata),42.0
+express,4.21.2,28.69,low,"dormancy, new_publisher, new_dependencies","npm public registry (real metadata, cached)",1.6
+nopackage-xyz-ransomchain,,,,,Package 'nopackage-xyz-ransomchain' was not found on the npm registry.,38.7

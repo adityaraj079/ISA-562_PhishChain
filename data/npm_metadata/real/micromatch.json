@@ -1,0 +1,1586 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 69,
+ "dist-tags": {
+  "latest": "4.0.8"
+ },
+ "name": "micromatch",
+ "time": {
+  "2.1.6": "2015-04-14T21:06:50.733Z",
+  "2.2.0": "2015-07-24T08:42:17.058Z",
+  "2.3.0": "2015-11-09T05:38:34.744Z",
+  "2.3.1": "2015-11-10T02:02:58.579Z",
+  "2.3.10": "2016-06-21T21:13:15.140Z",
+  "2.3.11": "2016-07-15T17:15:32.430Z",
+  "2.3.2": "2015-11-10T04:33:31.801Z",
+  "2.3.3": "2015-11-25T21:13:24.810Z",
+  "2.3.4": "2015-12-06T20:33:21.660Z",
+  "2.3.5": "2015-12-06T22:24:58.008Z",
+  "2.3.6": "2015-12-19T22:49:45.905Z",
+  "2.3.7": "2015-12-19T22:56:23.928Z",
+  "2.3.8": "2016-04-22T21:45:52.692Z",
+  "2.3.9": "2016-06-21T20:36:31.732Z",
+  "3.0.0": "2017-05-29T06:11:07.207Z",
+  "3.0.1": "2017-05-29T06:19:19.742Z",
+  "3.0.2": "2017-05-31T12:02:05.271Z",
+  "3.0.3": "2017-06-02T09:02:00.857Z",
+  "3.0.4": "2017-07-11T19:04:51.243Z",
+  "3.0.5": "2017-09-08T02:19:51.428Z",
+  "3.1.0": "2017-09-11T05:39:04.252Z",
+  "3.1.1": "2017-10-21T00:39:01.284Z",
+  "3.1.10": "2018-03-22T19:44:49.213Z",
+  "3.1.2": "2017-10-21T01:41:36.491Z",
+  "3.1.3": "2017-10-21T01:53:19.815Z",
+  "3.1.4": "2017-10-30T08:19:54.431Z",
+  "3.1.5": "2018-01-08T05:03:10.674Z",
+  "3.1.6": "2018-02-18T18:42:08.701Z",
+  "3.1.7": "2018-02-20T19:47:48.948Z",
+  "3.1.8": "2018-02-20T20:10:03.294Z",
+  "3.1.9": "2018-02-24T07:56:12.525Z",
+  "4.0.0": "2019-04-10T12:52:36.474Z",
+  "4.0.1": "2019-04-10T16:27:13.748Z",
+  "4.0.2": "2019-04-20T15:44:17.473Z",
+  "4.0.3": "2021-04-09T18:36:22.117Z",
+  "4.0.4": "2021-04-10T11:38:38.918Z",
+  "4.0.5": "2022-03-24T19:31:47.722Z",
+  "4.0.6": "2024-05-21T09:15:39.179Z",
+  "4.0.7": "2024-05-22T04:33:49.109Z",
+  "4.0.8": "2024-08-23T16:31:18.748Z",
+  "created": "2014-11-25T08:34:18.841Z",
+  "modified": "2024-09-18T05:25:40.049Z"
+ },
+ "versions": {
+  "2.1.6": {
+   "_npmUser": {
+    "name": "doowb"
+   },
+   "dependencies": {
+    "arr-diff": "^1.0.1",
+    "braces": "^1.8.0",
+    "debug": "^2.1.3",
+    "expand-brackets": "^0.1.1",
+    "filename-regex": "^2.0.0",
+    "is-glob": "^1.1.3",
+    "kind-of": "^1.1.0",
+    "object.omit": "^0.2.1",
+    "parse-glob": "^3.0.0",
+    "regex-cache": "^0.4.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.1.6"
+  },
+  "2.2.0": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^1.0.1",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.0",
+    "expand-brackets": "^0.1.1",
+    "extglob": "^0.3.0",
+    "filename-regex": "^2.0.0",
+    "is-glob": "^1.1.3",
+    "kind-of": "^1.1.0",
+    "object.omit": "^1.1.0",
+    "parse-glob": "^3.0.1",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.2.0"
+  },
+  "2.3.0": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^1.1.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.1",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^2.0.1",
+    "lazy-cache": "^0.2.3",
+    "normalize-path": "^2.0.0",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.0"
+  },
+  "2.3.1": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^1.1.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.1",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^2.0.1",
+    "lazy-cache": "^0.2.3",
+    "normalize-path": "^2.0.0",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.1"
+  },
+  "2.3.10": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.2",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.2",
+    "normalize-path": "^2.0.1",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.10"
+  },
+  "2.3.11": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.2",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.2",
+    "normalize-path": "^2.0.1",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.11"
+  },
+  "2.3.2": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^1.1.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.1",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^2.0.1",
+    "lazy-cache": "^0.2.3",
+    "normalize-path": "^2.0.0",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.2"
+  },
+  "2.3.3": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^1.1.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.1",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^2.0.1",
+    "lazy-cache": "^0.2.3",
+    "normalize-path": "^2.0.0",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.3"
+  },
+  "2.3.4": {
+   "_npmUser": {
+    "name": "es128"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.1",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^2.0.1",
+    "lazy-cache": "^0.2.3",
+    "normalize-path": "^2.0.0",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.4"
+  },
+  "2.3.5": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.1",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.2",
+    "lazy-cache": "^0.2.3",
+    "normalize-path": "^2.0.0",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.5"
+  },
+  "2.3.6": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.2",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.2",
+    "lazy-cache": "^1.0.0",
+    "normalize-path": "^2.0.1",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.6"
+  },
+  "2.3.7": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.2",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.2",
+    "normalize-path": "^2.0.1",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.7"
+  },
+  "2.3.8": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^2.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.2",
+    "expand-brackets": "^0.1.4",
+    "extglob": "^0.3.1",
+    "filename-regex": "^2.0.0",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.2",
+    "normalize-path": "^2.0.1",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.8"
+  },
+  "2.3.9": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^3.0.0",
+    "array-unique": "^0.2.1",
+    "braces": "^1.8.4",
+    "expand-brackets": "^0.1.5",
+    "extglob": "^0.3.2",
+    "is-extglob": "^1.0.0",
+    "is-glob": "^2.0.1",
+    "kind-of": "^3.0.3",
+    "normalize-path": "^2.0.1",
+    "object.omit": "^2.0.0",
+    "parse-glob": "^3.0.4",
+    "regex-cache": "^0.4.3"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jonschlinkert/micromatch.git"
+   },
+   "scripts": {},
+   "version": "2.3.9"
+  },
+  "3.0.0": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^3.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.0.3",
+    "define-property": "^0.2.5",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^1.1.0",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^3.1.0",
+    "nanomatch": "^1.1.1",
+    "object.pick": "^1.2.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.0.0"
+  },
+  "3.0.1": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^3.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.0.3",
+    "define-property": "^0.2.5",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^1.1.0",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^3.1.0",
+    "nanomatch": "^1.1.1",
+    "object.pick": "^1.2.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.0.1"
+  },
+  "3.0.2": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^3.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.0.3",
+    "define-property": "^0.2.5",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^1.1.0",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^3.1.0",
+    "nanomatch": "^1.1.1",
+    "object.pick": "^1.2.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.0.2"
+  },
+  "3.0.3": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.2.2",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^1.1.0",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^4.0.0",
+    "nanomatch": "^1.2.0",
+    "object.pick": "^1.2.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.0.3"
+  },
+  "3.0.4": {
+   "_npmUser": {
+    "name": "doowb"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.2.2",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^1.1.0",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^4.0.0",
+    "nanomatch": "^1.2.0",
+    "object.pick": "^1.2.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.0.4"
+  },
+  "3.0.5": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.2.2",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.0",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^5.0.2",
+    "nanomatch": "^1.2.1",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.0.5"
+  },
+  "3.1.0": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.2.2",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.2",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^5.0.2",
+    "nanomatch": "^1.2.1",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.0"
+  },
+  "3.1.1": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.0",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.2",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.0",
+    "nanomatch": "^1.2.4",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.1"
+  },
+  "3.1.10": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.1",
+    "define-property": "^2.0.2",
+    "extend-shallow": "^3.0.2",
+    "extglob": "^2.0.4",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.2",
+    "nanomatch": "^1.2.9",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.2"
+   },
+   "dist": {
+    "fileCount": 10,
+    "unpackedSize": 84811
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.10"
+  },
+  "3.1.2": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.0",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.2",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.0",
+    "nanomatch": "^1.2.4",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.2"
+  },
+  "3.1.3": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.0",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.2",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.0",
+    "nanomatch": "^1.2.5",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.3"
+  },
+  "3.1.4": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.0",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.2",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.0",
+    "nanomatch": "^1.2.5",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.4"
+  },
+  "3.1.5": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.0",
+    "define-property": "^1.0.0",
+    "extend-shallow": "^2.0.1",
+    "extglob": "^2.0.2",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.0",
+    "nanomatch": "^1.2.5",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.5"
+  },
+  "3.1.6": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.1",
+    "define-property": "^2.0.2",
+    "extend-shallow": "^3.0.2",
+    "extglob": "^2.0.4",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.2",
+    "nanomatch": "^1.2.9",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {
+    "fileCount": 10,
+    "unpackedSize": 84778
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.6"
+  },
+  "3.1.7": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.1",
+    "define-property": "^2.0.2",
+    "extend-shallow": "^3.0.2",
+    "extglob": "^2.0.4",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.2",
+    "nanomatch": "^1.2.9",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {
+    "fileCount": 10,
+    "unpackedSize": 84866
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.7"
+  },
+  "3.1.8": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.1",
+    "define-property": "^2.0.2",
+    "extend-shallow": "^3.0.2",
+    "extglob": "^2.0.4",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.2",
+    "nanomatch": "^1.2.9",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {
+    "fileCount": 10,
+    "unpackedSize": 84866
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.8"
+  },
+  "3.1.9": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "arr-diff": "^4.0.0",
+    "array-unique": "^0.3.2",
+    "braces": "^2.3.1",
+    "define-property": "^2.0.2",
+    "extend-shallow": "^3.0.2",
+    "extglob": "^2.0.4",
+    "fragment-cache": "^0.2.1",
+    "kind-of": "^6.0.2",
+    "nanomatch": "^1.2.9",
+    "object.pick": "^1.3.0",
+    "regex-not": "^1.0.0",
+    "snapdragon": "^0.8.1",
+    "to-regex": "^3.0.1"
+   },
+   "dist": {
+    "fileCount": 10,
+    "unpackedSize": 84810
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "3.1.9"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "braces": "^3.0.1",
+    "picomatch": "^2.0.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 60867
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.0"
+  },
+  "4.0.1": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "braces": "^3.0.1",
+    "picomatch": "^2.0.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 60935
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.1"
+  },
+  "4.0.2": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "braces": "^3.0.1",
+    "picomatch": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 61091
+   },
+   "maintainers": [
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.2"
+  },
+  "4.0.3": {
+   "_npmUser": {
+    "name": "danez"
+   },
+   "dependencies": {
+    "braces": "^3.0.1",
+    "picomatch": "^2.2.1"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 61070
+   },
+   "maintainers": [
+    {
+     "name": "danez"
+    },
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.3"
+  },
+  "4.0.4": {
+   "_npmUser": {
+    "name": "danez"
+   },
+   "dependencies": {
+    "braces": "^3.0.1",
+    "picomatch": "^2.2.3"
+   },
+   "dist": {
+    "fileCount": 5,
+    "unpackedSize": 61526
+   },
+   "maintainers": [
+    {
+     "name": "danez"
+    },
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.4"
+  },
+  "4.0.5": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "braces": "^3.0.2",
+    "picomatch": "^2.3.1"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 55947
+   },
+   "maintainers": [
+    {
+     "name": "danez"
+    },
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.5"
+  },
+  "4.0.6": {
+   "_npmUser": {
+    "name": "jonschlinkert"
+   },
+   "dependencies": {
+    "braces": "^3.0.3",
+    "picomatch": "^4.0.2"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 57044
+   },
+   "maintainers": [
+    {
+     "name": "danez"
+    },
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    },
+    {
+     "name": "paulmillr"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.6"
+  },
+  "4.0.7": {
+   "_npmUser": {
+    "name": "paulmillr"
+   },
+   "dependencies": {
+    "braces": "^3.0.3",
+    "picomatch": "^2.3.1"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 56265
+   },
+   "maintainers": [
+    {
+     "name": "danez"
+    },
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    },
+    {
+     "name": "paulmillr"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.7"
+  },
+  "4.0.8": {
+   "_npmUser": {
+    "name": "doowb"
+   },
+   "dependencies": {
+    "braces": "^3.0.3",
+    "picomatch": "^2.3.1"
+   },
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 56599
+   },
+   "maintainers": [
+    {
+     "name": "danez"
+    },
+    {
+     "name": "doowb"
+    },
+    {
+     "name": "es128"
+    },
+    {
+     "name": "jonschlinkert"
+    },
+    {
+     "name": "paulmillr"
+    }
+   ],
+   "name": "micromatch",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/micromatch/micromatch.git"
+   },
+   "scripts": {},
+   "version": "4.0.8"
+  }
+ }
+}

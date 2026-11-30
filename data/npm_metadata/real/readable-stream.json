@@ -1,0 +1,1600 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 106,
+ "dist-tags": {
+  "1.1": "1.1.13",
+  "backport-1.1.x": "1.1.14",
+  "latest": "4.8.0",
+  "legacy-2": "2.3.7",
+  "legacy-3": "3.6.2",
+  "legacy=2": "2.3.8",
+  "next": "3.0.0-rc.3",
+  "streams2": "1.0.34"
+ },
+ "name": "readable-stream",
+ "time": {
+  "0.1.1": "2013-01-11T23:30:36.295Z",
+  "2.3.1": "2017-06-21T14:07:19.168Z",
+  "2.3.2": "2017-06-22T13:48:21.729Z",
+  "2.3.3": "2017-06-29T14:17:53.575Z",
+  "2.3.4": "2018-02-09T21:31:33.563Z",
+  "2.3.5": "2018-03-03T16:22:07.230Z",
+  "2.3.6": "2018-04-04T15:40:14.204Z",
+  "2.3.7": "2020-01-05T17:13:39.106Z",
+  "2.3.8": "2023-02-23T10:04:06.163Z",
+  "3.0.0": "2018-08-10T16:22:04.975Z",
+  "3.0.0-rc.1": "2018-07-09T10:08:23.296Z",
+  "3.0.0-rc.2": "2018-07-10T15:19:31.730Z",
+  "3.0.0-rc.3": "2018-08-06T12:32:29.762Z",
+  "3.0.1": "2018-08-13T10:28:05.235Z",
+  "3.0.2": "2018-08-20T08:15:38.545Z",
+  "3.0.3": "2018-09-10T17:27:30.880Z",
+  "3.0.4": "2018-10-01T19:11:59.861Z",
+  "3.0.5": "2018-10-02T14:10:34.720Z",
+  "3.0.6": "2018-10-02T20:43:31.048Z",
+  "3.1.0": "2018-12-16T12:26:17.545Z",
+  "3.1.1": "2018-12-23T14:43:27.073Z",
+  "3.2.0": "2019-02-28T18:17:18.903Z",
+  "3.3.0": "2019-04-01T07:11:42.350Z",
+  "3.4.0": "2019-05-28T05:57:22.671Z",
+  "3.5.0": "2020-01-17T16:58:02.847Z",
+  "3.6.0": "2020-02-13T19:42:05.463Z",
+  "3.6.1": "2023-02-23T10:06:55.482Z",
+  "3.6.2": "2023-03-10T09:02:34.449Z",
+  "4.0.0": "2022-06-14T21:46:35.420Z",
+  "4.1.0": "2022-07-11T08:48:45.926Z",
+  "4.2.0": "2022-09-23T10:14:08.151Z",
+  "4.3.0": "2023-01-01T22:50:08.191Z",
+  "4.4.0": "2023-05-08T16:15:54.251Z",
+  "4.4.1": "2023-06-29T08:47:02.331Z",
+  "4.4.2": "2023-07-03T12:58:37.772Z",
+  "4.5.0": "2023-12-18T10:27:57.694Z",
+  "4.5.1": "2023-12-18T15:54:16.879Z",
+  "4.5.2": "2023-12-27T22:00:47.039Z",
+  "4.6.0": "2024-12-19T08:19:29.544Z",
+  "4.7.0": "2025-01-07T09:15:38.877Z",
+  "4.8.0": "2026-10-08T08:21:05.681Z",
+  "created": "2012-07-27T04:46:57.281Z",
+  "modified": "2026-10-08T08:21:06.231Z"
+ },
+ "versions": {
+  "2.3.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~1.0.6",
+    "safe-buffer": "~5.1.0",
+    "string_decoder": "~1.0.0",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.1"
+  },
+  "2.3.2": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~1.0.6",
+    "safe-buffer": "~5.1.0",
+    "string_decoder": "~1.0.0",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.2"
+  },
+  "2.3.3": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~1.0.6",
+    "safe-buffer": "~5.1.1",
+    "string_decoder": "~1.0.3",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.3"
+  },
+  "2.3.4": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~2.0.0",
+    "safe-buffer": "~5.1.1",
+    "string_decoder": "~1.0.3",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 87478
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.4"
+  },
+  "2.3.5": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~2.0.0",
+    "safe-buffer": "~5.1.1",
+    "string_decoder": "~1.0.3",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 87474
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.5"
+  },
+  "2.3.6": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~2.0.0",
+    "safe-buffer": "~5.1.1",
+    "string_decoder": "~1.1.1",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 87961
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.6"
+  },
+  "2.3.7": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~2.0.0",
+    "safe-buffer": "~5.1.1",
+    "string_decoder": "~1.1.1",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 87719
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.7"
+  },
+  "2.3.8": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "core-util-is": "~1.0.0",
+    "inherits": "~2.0.3",
+    "isarray": "~1.0.0",
+    "process-nextick-args": "~2.0.0",
+    "safe-buffer": "~5.1.1",
+    "string_decoder": "~1.1.1",
+    "util-deprecate": "~1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 88115
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "2.3.8"
+  },
+  "3.0.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "process-nextick-args": "^2.0.0",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 109806
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.0"
+  },
+  "3.0.0-rc.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "process-nextick-args": "^2.0.0",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 113364
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-rc.1"
+  },
+  "3.0.0-rc.2": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "process-nextick-args": "^2.0.0",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 110599
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-rc.2"
+  },
+  "3.0.0-rc.3": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "process-nextick-args": "^2.0.0",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 27,
+    "unpackedSize": 110683
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.0-rc.3"
+  },
+  "3.0.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 113619
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.1"
+  },
+  "3.0.2": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 113563
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.2"
+  },
+  "3.0.3": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 113827
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.3"
+  },
+  "3.0.4": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 113889
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.4"
+  },
+  "3.0.5": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 113942
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.5"
+  },
+  "3.0.6": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 26,
+    "unpackedSize": 113934
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.0.6"
+  },
+  "3.1.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 374716
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.1.0"
+  },
+  "3.1.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 24,
+    "unpackedSize": 372564
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.1.1"
+  },
+  "3.2.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 112689
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.2.0"
+  },
+  "3.3.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 114643
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.3.0"
+  },
+  "3.4.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 23,
+    "unpackedSize": 114796
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.4.0"
+  },
+  "3.5.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 25,
+    "unpackedSize": 121158
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.5.0"
+  },
+  "3.6.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 25,
+    "unpackedSize": 122295
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    },
+    {
+     "name": "rvagg"
+    },
+    {
+     "name": "tootallnate"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.6.0"
+  },
+  "3.6.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 25,
+    "unpackedSize": 120956
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.6.1"
+  },
+  "3.6.2": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "inherits": "^2.0.3",
+    "string_decoder": "^1.1.1",
+    "util-deprecate": "^1.0.1"
+   },
+   "dist": {
+    "fileCount": 25,
+    "unpackedSize": 123971
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "3.6.2"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 193244
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.0.0"
+  },
+  "4.1.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 193288
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.1.0"
+  },
+  "4.2.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 199986
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.2.0"
+  },
+  "4.3.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 198901
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.3.0"
+  },
+  "4.4.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 210127
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.4.0"
+  },
+  "4.4.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 210221
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.4.1"
+  },
+  "4.4.2": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 210253
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.4.2"
+  },
+  "4.5.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 217248
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.5.0"
+  },
+  "4.5.1": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 217256
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.5.1"
+  },
+  "4.5.2": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 217255
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.5.2"
+  },
+  "4.6.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 34,
+    "unpackedSize": 217255
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.6.0"
+  },
+  "4.7.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 35,
+    "unpackedSize": 217898
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.7.0"
+  },
+  "4.8.0": {
+   "_npmUser": {
+    "name": "matteo.collina"
+   },
+   "dependencies": {
+    "abort-controller": "^3.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0",
+    "process": "^0.11.10",
+    "string_decoder": "^1.3.0"
+   },
+   "dist": {
+    "fileCount": 36,
+    "unpackedSize": 218700
+   },
+   "maintainers": [
+    {
+     "name": "cwmma"
+    },
+    {
+     "name": "matteo.collina"
+    },
+    {
+     "name": "nodejs-foundation"
+    }
+   ],
+   "name": "readable-stream",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodejs/readable-stream.git"
+   },
+   "scripts": {},
+   "version": "4.8.0"
+  }
+ }
+}

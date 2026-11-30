@@ -1,0 +1,1414 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 263,
+ "dist-tags": {
+  "debug": "2.0.14-alpha.1",
+  "debug-1268": "1.15.2-alpha.2",
+  "dev": "0.0.0-development",
+  "latest": "3.1.14"
+ },
+ "name": "nodemon",
+ "time": {
+  "0.0.0-development": "2024-09-03T08:18:40.368Z",
+  "0.6.10a": "2012-02-27T12:31:06.646Z",
+  "1.3.4": "2015-01-28T15:12:07.061Z",
+  "2.0.10": "2021-07-08T14:48:53.194Z",
+  "2.0.10-alpha.2": "2021-07-07T10:40:28.804Z",
+  "2.0.11": "2021-07-09T16:20:52.948Z",
+  "2.0.11-alpha.1": "2021-07-09T10:00:13.183Z",
+  "2.0.12": "2021-07-10T15:04:20.048Z",
+  "2.0.12-alpha.1": "2021-07-10T14:49:37.667Z",
+  "2.0.12-alpha.2": "2021-07-10T14:53:13.975Z",
+  "2.0.12-alpha.3": "2021-07-10T14:59:24.899Z",
+  "2.0.13": "2021-09-23T20:38:45.968Z",
+  "2.0.13-alpha.1": "2021-07-27T10:25:08.681Z",
+  "2.0.14": "2021-10-19T14:30:20.361Z",
+  "2.0.14-alpha.1": "2021-10-18T10:47:50.113Z",
+  "2.0.15": "2021-11-09T17:57:21.045Z",
+  "2.0.16": "2022-04-29T10:09:23.199Z",
+  "2.0.17": "2022-06-23T14:22:57.572Z",
+  "2.0.18": "2022-06-23T15:29:06.239Z",
+  "2.0.19": "2022-07-05T16:23:47.546Z",
+  "2.0.20": "2022-09-16T12:12:08.941Z",
+  "2.0.21": "2023-03-02T16:52:56.343Z",
+  "2.0.22": "2023-03-22T19:53:09.771Z",
+  "3.0.0": "2023-07-08T18:44:44.870Z",
+  "3.0.1": "2023-07-09T08:45:14.215Z",
+  "3.0.2": "2023-12-01T18:49:25.680Z",
+  "3.0.3": "2024-01-16T20:43:38.545Z",
+  "3.1.0": "2024-02-22T20:10:40.252Z",
+  "3.1.1": "2024-05-25T09:49:25.537Z",
+  "3.1.10": "2025-04-23T09:21:44.154Z",
+  "3.1.11": "2025-11-11T16:13:19.272Z",
+  "3.1.12": "2026-02-19T22:29:13.482Z",
+  "3.1.13": "2026-02-19T22:50:05.851Z",
+  "3.1.14": "2026-02-20T23:05:18.913Z",
+  "3.1.2": "2024-05-29T08:09:03.848Z",
+  "3.1.3": "2024-06-03T16:33:13.114Z",
+  "3.1.4": "2024-06-20T08:07:14.579Z",
+  "3.1.5": "2024-09-17T16:54:36.813Z",
+  "3.1.6": "2024-09-19T10:43:12.211Z",
+  "3.1.7": "2024-09-20T17:08:34.169Z",
+  "3.1.8": "2024-12-13T11:43:53.735Z",
+  "3.1.9": "2024-12-13T11:49:00.595Z",
+  "created": "2011-02-03T17:03:46.217Z",
+  "modified": "2026-03-06T07:15:53.624Z"
+ },
+ "versions": {
+  "0.0.0-development": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 43,
+    "unpackedSize": 222554
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "0.0.0-development"
+  },
+  "2.0.10": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 44,
+    "unpackedSize": 194251
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.10"
+  },
+  "2.0.10-alpha.2": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 194050
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.10-alpha.2"
+  },
+  "2.0.11": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 44,
+    "unpackedSize": 194279
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.11"
+  },
+  "2.0.11-alpha.1": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 194506
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.11-alpha.1"
+  },
+  "2.0.12": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 44,
+    "unpackedSize": 194936
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.12"
+  },
+  "2.0.12-alpha.1": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 195057
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.12-alpha.1"
+  },
+  "2.0.12-alpha.2": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 195057
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.12-alpha.2"
+  },
+  "2.0.12-alpha.3": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 195149
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.12-alpha.3"
+  },
+  "2.0.13": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^5.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 196671
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.13"
+  },
+  "2.0.13-alpha.1": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^4.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 195405
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.13-alpha.1"
+  },
+  "2.0.14": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^5.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 197150
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.14"
+  },
+  "2.0.14-alpha.1": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.2.2",
+    "debug": "^3.2.6",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.7",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.3",
+    "update-notifier": "^5.1.0"
+   },
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 197358
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.14-alpha.1"
+  },
+  "2.0.15": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5",
+    "update-notifier": "^5.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 196523
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.15"
+  },
+  "2.0.16": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5",
+    "update-notifier": "^5.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 196521
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.16"
+  },
+  "2.0.17": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5",
+    "update-notifier": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 197150
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.17"
+  },
+  "2.0.18": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5",
+    "update-notifier": "^5.1.0"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 197150
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.18"
+  },
+  "2.0.19": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.0.4",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "simple-update-notifier": "^1.0.7",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 45,
+    "unpackedSize": 197155
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {
+    "postinstall": "node bin/postinstall || exit 0"
+   },
+   "version": "2.0.19"
+  },
+  "2.0.20": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "simple-update-notifier": "^1.0.7",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 39,
+    "unpackedSize": 202577
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "2.0.20"
+  },
+  "2.0.21": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "simple-update-notifier": "^1.0.7",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 39,
+    "unpackedSize": 207260
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "2.0.21"
+  },
+  "2.0.22": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^5.7.1",
+    "simple-update-notifier": "^1.0.7",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 39,
+    "unpackedSize": 206427
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "2.0.22"
+  },
+  "3.0.0": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 40,
+    "unpackedSize": 208910
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.0.0"
+  },
+  "3.0.1": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^3.2.7",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 40,
+    "unpackedSize": 208957
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.0.1"
+  },
+  "3.0.2": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 40,
+    "unpackedSize": 211058
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.0.2"
+  },
+  "3.0.3": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 40,
+    "unpackedSize": 215235
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.0.3"
+  },
+  "3.1.0": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 40,
+    "unpackedSize": 220214
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.0"
+  },
+  "3.1.1": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 225384
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.1"
+  },
+  "3.1.10": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 218878
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.10"
+  },
+  "3.1.11": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 218571
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.11"
+  },
+  "3.1.12": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^10.2.1",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 219279
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.12"
+  },
+  "3.1.13": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^10.2.1",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 219205
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.13"
+  },
+  "3.1.14": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^10.2.1",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 219252
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.14"
+  },
+  "3.1.2": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 223958
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.2"
+  },
+  "3.1.3": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 223982
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.3"
+  },
+  "3.1.4": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 220671
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.4"
+  },
+  "3.1.5": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 223680
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.5"
+  },
+  "3.1.6": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 224317
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.6"
+  },
+  "3.1.7": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 224311
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.7"
+  },
+  "3.1.8": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 220252
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.8"
+  },
+  "3.1.9": {
+   "_npmUser": {
+    "name": "remy"
+   },
+   "dependencies": {
+    "chokidar": "^3.5.2",
+    "debug": "^4",
+    "ignore-by-default": "^1.0.1",
+    "minimatch": "^3.1.2",
+    "pstree.remy": "^1.1.8",
+    "semver": "^7.5.3",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "touch": "^3.1.0",
+    "undefsafe": "^2.0.5"
+   },
+   "dist": {
+    "fileCount": 42,
+    "unpackedSize": 220421
+   },
+   "maintainers": [
+    {
+     "name": "remy"
+    }
+   ],
+   "name": "nodemon",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/remy/nodemon.git"
+   },
+   "scripts": {},
+   "version": "3.1.9"
+  }
+ }
+}

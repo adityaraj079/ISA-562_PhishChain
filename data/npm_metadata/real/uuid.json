@@ -1,0 +1,1163 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 56,
+ "dist-tags": {
+  "latest": "14.0.3",
+  "legacy-11": "11.1.1",
+  "legacy-12": "12.0.1",
+  "legacy-13": "13.0.2"
+ },
+ "name": "uuid",
+ "time": {
+  "10.0.0": "2024-06-09T13:42:04.366Z",
+  "11.0.0": "2024-10-27T14:35:13.696Z",
+  "11.0.0-0": "2024-09-05T21:08:26.805Z",
+  "11.0.1": "2024-10-27T21:40:24.728Z",
+  "11.0.2": "2024-10-28T17:27:12.069Z",
+  "11.0.3": "2024-11-10T21:25:54.278Z",
+  "11.0.4": "2025-01-05T15:16:52.451Z",
+  "11.0.5": "2025-01-09T22:40:18.873Z",
+  "11.1.0": "2025-02-19T18:16:11.602Z",
+  "11.1.1": "2026-04-29T15:17:24.795Z",
+  "12.0.0": "2025-09-05T17:25:34.532Z",
+  "12.0.1": "2026-04-29T12:54:38.598Z",
+  "13.0.0": "2025-09-08T18:43:39.868Z",
+  "13.0.1": "2026-04-29T12:44:23.872Z",
+  "13.0.2": "2026-05-04T13:37:27.339Z",
+  "14.0.0": "2026-04-19T15:15:42.302Z",
+  "14.0.1": "2026-06-20T11:56:02.499Z",
+  "14.0.2": "2026-08-18T18:21:56.060Z",
+  "14.0.3": "2026-10-10T00:30:19.423Z",
+  "3.3.3": "2019-08-19T13:26:25.072Z",
+  "3.4.0": "2020-01-16T21:05:38.628Z",
+  "7.0.0": "2020-02-24T13:23:46.712Z",
+  "7.0.0-beta.0": "2020-02-17T11:25:25.965Z",
+  "7.0.1": "2020-02-25T20:26:35.800Z",
+  "7.0.2": "2020-03-04T12:49:00.666Z",
+  "7.0.2-beta.0": "2020-03-02T20:31:08.402Z",
+  "7.0.3": "2020-03-31T19:41:24.836Z",
+  "8.0.0": "2020-04-29T20:42:26.823Z",
+  "8.0.0-beta.0": "2020-04-29T20:21:52.783Z",
+  "8.1.0": "2020-05-20T18:52:38.248Z",
+  "8.2.0": "2020-06-23T20:56:14.285Z",
+  "8.2.0-beta.0": "2020-06-23T07:38:42.240Z",
+  "8.3.0": "2020-07-27T19:01:36.217Z",
+  "8.3.0-beta.0": "2020-07-22T22:28:57.880Z",
+  "8.3.1": "2020-10-04T15:46:46.276Z",
+  "8.3.2": "2020-12-08T20:38:36.233Z",
+  "8.3.2-beta.0": "2020-11-21T13:10:15.605Z",
+  "9.0.0": "2022-09-05T20:03:54.869Z",
+  "9.0.0-beta.0": "2022-08-05T10:12:36.295Z",
+  "9.0.1": "2023-09-12T08:56:35.205Z",
+  "created": "2011-03-31T08:12:51.801Z",
+  "modified": "2026-10-10T00:30:19.822Z"
+ },
+ "versions": {
+  "10.0.0": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 96,
+    "unpackedSize": 168173
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "10.0.0"
+  },
+  "11.0.0": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 281,
+    "unpackedSize": 667676
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.0"
+  },
+  "11.0.0-0": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 281,
+    "unpackedSize": 650868
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.0-0"
+  },
+  "11.0.1": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 281,
+    "unpackedSize": 650767
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.1"
+  },
+  "11.0.2": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 280,
+    "unpackedSize": 650519
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.2"
+  },
+  "11.0.3": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 280,
+    "unpackedSize": 293890
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.3"
+  },
+  "11.0.4": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 190,
+    "unpackedSize": 131611
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.4"
+  },
+  "11.0.5": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 190,
+    "unpackedSize": 131959
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.0.5"
+  },
+  "11.1.0": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 190,
+    "unpackedSize": 132894
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.1.0"
+  },
+  "11.1.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 190,
+    "unpackedSize": 134222
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "11.1.1"
+  },
+  "12.0.0": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 73,
+    "unpackedSize": 66917
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "12.0.0"
+  },
+  "12.0.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 73,
+    "unpackedSize": 67581
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "12.0.1"
+  },
+  "13.0.0": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 73,
+    "unpackedSize": 66680
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "13.0.0"
+  },
+  "13.0.1": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 73,
+    "unpackedSize": 67344
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "13.0.1"
+  },
+  "13.0.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 73,
+    "unpackedSize": 67344
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "13.0.2"
+  },
+  "14.0.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 70,
+    "unpackedSize": 70265
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "14.0.0"
+  },
+  "14.0.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 70,
+    "unpackedSize": 65672
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "14.0.1"
+  },
+  "14.0.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 70,
+    "unpackedSize": 65685
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "14.0.2"
+  },
+  "14.0.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 70,
+    "unpackedSize": 65739
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "14.0.3"
+  },
+  "3.3.3": {
+   "_npmUser": {
+    "name": "broofa"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 34683
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kelektiv/node-uuid.git"
+   },
+   "scripts": {},
+   "version": "3.3.3"
+  },
+  "3.4.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 19,
+    "unpackedSize": 34269
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "3.4.0"
+  },
+  "7.0.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 36,
+    "unpackedSize": 72408
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "7.0.0"
+  },
+  "7.0.0-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 36,
+    "unpackedSize": 68693
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "7.0.0-beta.0"
+  },
+  "7.0.1": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 49,
+    "unpackedSize": 91125
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "7.0.1"
+  },
+  "7.0.2": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 49,
+    "unpackedSize": 92084
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "7.0.2"
+  },
+  "7.0.2-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 49,
+    "unpackedSize": 91761
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "7.0.2-beta.0"
+  },
+  "7.0.3": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 92933
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "7.0.3"
+  },
+  "8.0.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 92955
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.0.0"
+  },
+  "8.0.0-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 91304
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.0.0-beta.0"
+  },
+  "8.1.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 95154
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.1.0"
+  },
+  "8.2.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 97285
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.2.0"
+  },
+  "8.2.0-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 46,
+    "unpackedSize": 95945
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.2.0-beta.0"
+  },
+  "8.3.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 66,
+    "unpackedSize": 112959
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.3.0"
+  },
+  "8.3.0-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 66,
+    "unpackedSize": 112220
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.3.0-beta.0"
+  },
+  "8.3.1": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 66,
+    "unpackedSize": 114950
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.3.1"
+  },
+  "8.3.2": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 66,
+    "unpackedSize": 116098
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.3.2"
+  },
+  "8.3.2-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 66,
+    "unpackedSize": 115267
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    },
+    {
+     "name": "defunctzombie"
+    },
+    {
+     "name": "vvo"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "8.3.2-beta.0"
+  },
+  "9.0.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 76,
+    "unpackedSize": 122687
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "9.0.0"
+  },
+  "9.0.0-beta.0": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 76,
+    "unpackedSize": 119295
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "9.0.0-beta.0"
+  },
+  "9.0.1": {
+   "_npmUser": {
+    "name": "ctavan"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 76,
+    "unpackedSize": 123288
+   },
+   "maintainers": [
+    {
+     "name": "broofa"
+    },
+    {
+     "name": "ctavan"
+    }
+   ],
+   "name": "uuid",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uuidjs/uuid.git"
+   },
+   "scripts": {},
+   "version": "9.0.1"
+  }
+ }
+}

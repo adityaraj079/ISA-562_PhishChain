@@ -1,0 +1,1391 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 268,
+ "dist-tags": {
+  "browser": "18.0.0-browser.2",
+  "latest": "18.2.0",
+  "latest-11": "11.1.1",
+  "latest-13": "13.3.2",
+  "latest-14": "14.2.3",
+  "latest-16": "16.2.2",
+  "latest-17": "17.7.3",
+  "latest-7": "7.1.2",
+  "next": "19.0.0-alpha.0",
+  "next-14": "14.2.1",
+  "next-15": "15.5.0-candidate.0",
+  "next-16": "16.2.2-candidate.0",
+  "next-17": "17.7.3-candidate.0"
+ },
+ "name": "yargs",
+ "time": {
+  "16.2.2": "2026-06-19T01:52:16.361Z",
+  "16.2.2-candidate.0": "2026-06-15T22:10:49.827Z",
+  "17.0.0": "2021-05-02T19:02:58.536Z",
+  "17.0.1": "2021-05-03T23:57:22.380Z",
+  "17.0.2-candidate": "2021-07-10T14:28:12.628Z",
+  "17.0.2-candidate.1": "2021-07-15T14:16:52.694Z",
+  "17.1.0": "2021-08-04T22:02:15.823Z",
+  "17.1.0-candidate.0": "2021-07-15T14:18:05.892Z",
+  "17.1.1": "2021-08-13T21:08:58.125Z",
+  "17.1.1-candidate.0": "2021-08-13T01:09:01.119Z",
+  "17.2.0": "2021-09-23T01:49:20.876Z",
+  "17.2.1": "2021-09-25T21:19:23.457Z",
+  "17.3.0": "2021-11-30T19:00:21.299Z",
+  "17.3.1": "2021-12-23T22:42:12.236Z",
+  "17.4.0": "2022-03-19T16:07:01.818Z",
+  "17.4.1": "2022-04-09T23:15:16.482Z",
+  "17.5.0": "2022-05-11T22:01:17.564Z",
+  "17.5.1": "2022-05-16T02:14:16.603Z",
+  "17.6.0": "2022-10-01T01:33:06.693Z",
+  "17.6.1": "2022-11-02T16:24:56.993Z",
+  "17.6.2": "2022-11-03T16:30:07.660Z",
+  "17.7.0": "2023-02-16T16:42:21.263Z",
+  "17.7.1": "2023-02-21T15:44:58.643Z",
+  "17.7.2": "2023-04-27T19:59:02.861Z",
+  "17.7.3": "2026-06-19T02:08:41.275Z",
+  "17.7.3-candidate.0": "2026-06-12T03:13:19.285Z",
+  "18.0.0": "2025-05-27T14:27:19.495Z",
+  "18.0.0-browser.0": "2025-04-10T03:24:09.596Z",
+  "18.0.0-browser.1": "2025-04-11T18:31:28.065Z",
+  "18.0.0-browser.2": "2025-04-11T18:40:28.016Z",
+  "18.0.0-candidate.1": "2025-04-09T19:57:09.412Z",
+  "18.0.0-candidate.2": "2025-04-10T01:39:53.081Z",
+  "18.0.0-candidate.3": "2025-04-11T19:35:10.577Z",
+  "18.0.0-candidate.4": "2025-04-16T13:42:12.002Z",
+  "18.0.0-candidate.5": "2025-04-23T20:34:57.297Z",
+  "18.0.0-candidate.6": "2025-04-24T20:40:23.842Z",
+  "18.0.0-candidate.7": "2025-04-25T20:46:21.418Z",
+  "18.1.0": "2026-07-26T04:07:48.666Z",
+  "18.2.0": "2026-09-20T22:34:11.798Z",
+  "19.0.0-alpha.0": "2026-11-28T22:18:41.998Z",
+  "created": "2013-11-23T09:34:05.069Z",
+  "modified": "2026-11-28T22:18:42.265Z"
+ },
+ "versions": {
+  "16.2.2": {
+   "_npmUser": {
+    "name": "shadowspawn"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 286426
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "16.2.2"
+  },
+  "16.2.2-candidate.0": {
+   "_npmUser": {
+    "name": "shadowspawn"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 286438
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "16.2.2-candidate.0"
+  },
+  "17.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 273064
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.0.0"
+  },
+  "17.0.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 273125
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.0.1"
+  },
+  "17.0.2-candidate": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 283672
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.0.2-candidate"
+  },
+  "17.0.2-candidate.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 284201
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.0.2-candidate.1"
+  },
+  "17.1.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 286277
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.1.0"
+  },
+  "17.1.0-candidate.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 284201
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.1.0-candidate.0"
+  },
+  "17.1.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 286821
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.1.1"
+  },
+  "17.1.1-candidate.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 286501
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.1.1-candidate.0"
+  },
+  "17.2.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 60,
+    "unpackedSize": 296268
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.2.0"
+  },
+  "17.2.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^20.2.2"
+   },
+   "dist": {
+    "fileCount": 60,
+    "unpackedSize": 296645
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.2.1"
+  },
+  "17.3.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 280786
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.3.0"
+  },
+  "17.3.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 280783
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.3.1"
+  },
+  "17.4.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 283221
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.4.0"
+  },
+  "17.4.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 284791
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.4.1"
+  },
+  "17.5.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 285059
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.5.0"
+  },
+  "17.5.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^7.0.2",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 60,
+    "unpackedSize": 287602
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.5.1"
+  },
+  "17.6.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 61,
+    "unpackedSize": 290103
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.6.0"
+  },
+  "17.6.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.0.0"
+   },
+   "dist": {
+    "fileCount": 61,
+    "unpackedSize": 290101
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.6.1"
+  },
+  "17.6.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 61,
+    "unpackedSize": 290101
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.6.2"
+  },
+  "17.7.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 62,
+    "unpackedSize": 292166
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.7.0"
+  },
+  "17.7.1": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 62,
+    "unpackedSize": 292404
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.7.1"
+  },
+  "17.7.2": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 62,
+    "unpackedSize": 292421
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.7.2"
+  },
+  "17.7.3": {
+   "_npmUser": {
+    "name": "shadowspawn"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 63,
+    "unpackedSize": 317460
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.7.3"
+  },
+  "17.7.3-candidate.0": {
+   "_npmUser": {
+    "name": "shadowspawn"
+   },
+   "dependencies": {
+    "cliui": "^8.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "require-directory": "^2.1.1",
+    "string-width": "^4.2.3",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 63,
+    "unpackedSize": 292448
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "17.7.3-candidate.0"
+  },
+  "18.0.0": {
+   "_npmUser": {
+    "name": "oss-bot"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^22.0.0"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 231436
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0"
+  },
+  "18.0.0-browser.0": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230958
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-browser.0"
+  },
+  "18.0.0-browser.1": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 231007
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-browser.1"
+  },
+  "18.0.0-browser.2": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230920
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-browser.2"
+  },
+  "18.0.0-candidate.1": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230724
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.1"
+  },
+  "18.0.0-candidate.2": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230919
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.2"
+  },
+  "18.0.0-candidate.3": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230922
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.3"
+  },
+  "18.0.0-candidate.4": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230898
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.4"
+  },
+  "18.0.0-candidate.5": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 231018
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.5"
+  },
+  "18.0.0-candidate.6": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 230750
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.6"
+  },
+  "18.0.0-candidate.7": {
+   "_npmUser": {
+    "name": "bcoe"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^7.2.0",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^21.1.1"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 231297
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.0.0-candidate.7"
+  },
+  "18.1.0": {
+   "_npmUser": {
+    "name": "shadowspawn"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^8.2.1",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^22.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 235413
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.1.0"
+  },
+  "18.2.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^8.2.1",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^22.0.0"
+   },
+   "dist": {
+    "fileCount": 59,
+    "unpackedSize": 236734
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "oss-bot"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "18.2.0"
+  },
+  "19.0.0-alpha.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {
+    "cliui": "^9.0.1",
+    "escalade": "^3.1.1",
+    "get-caller-file": "^2.0.5",
+    "string-width": "^8.2.1",
+    "y18n": "^5.0.5",
+    "yargs-parser": "^22.0.0"
+   },
+   "dist": {
+    "fileCount": 58,
+    "unpackedSize": 237110
+   },
+   "maintainers": [
+    {
+     "name": "bcoe"
+    },
+    {
+     "name": "shadowspawn"
+    }
+   ],
+   "name": "yargs",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yargs/yargs.git"
+   },
+   "scripts": {},
+   "version": "19.0.0-alpha.0"
+  }
+ }
+}

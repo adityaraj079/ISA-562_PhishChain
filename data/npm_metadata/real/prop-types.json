@@ -1,0 +1,864 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 24,
+ "dist-tags": {
+  "dev": "15.5.0-alpha.0",
+  "latest": "15.8.1",
+  "next": "15.5.7-alpha.1"
+ },
+ "name": "prop-types",
+ "time": {
+  "0.1.0": "2015-02-20T02:05:31.673Z",
+  "0.2.0": "2016-01-24T15:36:29.906Z",
+  "15.5.0": "2017-04-06T20:44:46.548Z",
+  "15.5.0-alpha.0": "2017-04-04T21:03:44.792Z",
+  "15.5.1": "2017-04-07T22:29:53.339Z",
+  "15.5.10": "2017-05-12T14:50:03.282Z",
+  "15.5.2": "2017-04-08T00:44:57.148Z",
+  "15.5.3": "2017-04-08T01:32:34.439Z",
+  "15.5.4": "2017-04-08T03:21:34.037Z",
+  "15.5.5": "2017-04-09T15:41:50.578Z",
+  "15.5.6": "2017-04-09T15:48:45.053Z",
+  "15.5.7": "2017-04-11T18:57:32.134Z",
+  "15.5.7-alpha": "2017-04-11T16:58:53.269Z",
+  "15.5.7-alpha.1": "2017-04-11T18:36:09.153Z",
+  "15.5.8": "2017-04-12T16:10:41.925Z",
+  "15.5.9": "2017-05-09T23:27:34.720Z",
+  "15.6.0": "2017-09-25T23:44:46.308Z",
+  "15.6.1": "2018-02-26T22:51:44.761Z",
+  "15.6.2": "2018-06-19T15:54:20.726Z",
+  "15.7.0": "2019-02-10T22:56:42.105Z",
+  "15.7.1": "2019-02-11T03:56:39.615Z",
+  "15.7.2": "2019-02-13T20:11:48.275Z",
+  "15.8.0": "2021-12-22T22:09:10.161Z",
+  "15.8.1": "2022-01-05T00:08:33.458Z",
+  "created": "2015-02-20T02:05:31.673Z",
+  "modified": "2023-08-24T18:09:31.990Z"
+ },
+ "versions": {
+  "0.1.0": {
+   "_npmUser": {
+    "name": "theron"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/aackerman/PropTypes.git"
+   },
+   "scripts": {},
+   "version": "0.1.0"
+  },
+  "0.2.0": {
+   "_npmUser": {
+    "name": "theron"
+   },
+   "dependencies": {
+    "invariant": "^2.2.0"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aackerman/PropTypes.git"
+   },
+   "scripts": {},
+   "version": "0.2.0"
+  },
+  "15.5.0": {
+   "_npmUser": {
+    "name": "acdlite"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/react.git"
+   },
+   "scripts": {},
+   "version": "15.5.0"
+  },
+  "15.5.0-alpha.0": {
+   "_npmUser": {
+    "name": "acdlite"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/react.git"
+   },
+   "scripts": {},
+   "version": "15.5.0-alpha.0"
+  },
+  "15.5.1": {
+   "_npmUser": {
+    "name": "acdlite"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/react.git"
+   },
+   "scripts": {},
+   "version": "15.5.1"
+  },
+  "15.5.10": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9",
+    "loose-envify": "^1.3.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "gaearon"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.10"
+  },
+  "15.5.2": {
+   "_npmUser": {
+    "name": "acdlite"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/react.git"
+   },
+   "scripts": {},
+   "version": "15.5.2"
+  },
+  "15.5.3": {
+   "_npmUser": {
+    "name": "acdlite"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/react.git"
+   },
+   "scripts": {},
+   "version": "15.5.3"
+  },
+  "15.5.4": {
+   "_npmUser": {
+    "name": "acdlite"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "theron"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.4"
+  },
+  "15.5.5": {
+   "_npmUser": {
+    "name": "brianvaughn"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "flarnie"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sebmarkbage"
+    },
+    {
+     "name": "spicyj"
+    },
+    {
+     "name": "theron"
+    },
+    {
+     "name": "tomocchino"
+    },
+    {
+     "name": "trueadm"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.5"
+  },
+  "15.5.6": {
+   "_npmUser": {
+    "name": "brianvaughn"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "flarnie"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sebmarkbage"
+    },
+    {
+     "name": "spicyj"
+    },
+    {
+     "name": "theron"
+    },
+    {
+     "name": "tomocchino"
+    },
+    {
+     "name": "trueadm"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.6"
+  },
+  "15.5.7": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "flarnie"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sebmarkbage"
+    },
+    {
+     "name": "spicyj"
+    },
+    {
+     "name": "theron"
+    },
+    {
+     "name": "tomocchino"
+    },
+    {
+     "name": "trueadm"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.7"
+  },
+  "15.5.7-alpha": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "flarnie"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sebmarkbage"
+    },
+    {
+     "name": "spicyj"
+    },
+    {
+     "name": "theron"
+    },
+    {
+     "name": "tomocchino"
+    },
+    {
+     "name": "trueadm"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.7-alpha"
+  },
+  "15.5.7-alpha.1": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "flarnie"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sebmarkbage"
+    },
+    {
+     "name": "spicyj"
+    },
+    {
+     "name": "theron"
+    },
+    {
+     "name": "tomocchino"
+    },
+    {
+     "name": "trueadm"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.7-alpha.1"
+  },
+  "15.5.8": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "flarnie"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sebmarkbage"
+    },
+    {
+     "name": "spicyj"
+    },
+    {
+     "name": "theron"
+    },
+    {
+     "name": "tomocchino"
+    },
+    {
+     "name": "trueadm"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.8"
+  },
+  "15.5.9": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.9",
+    "loose-envify": "^1.3.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "gaearon"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.5.9"
+  },
+  "15.6.0": {
+   "_npmUser": {
+    "name": "sophiebits"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.16",
+    "loose-envify": "^1.3.1",
+    "object-assign": "^4.1.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reactjs/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.6.0"
+  },
+  "15.6.1": {
+   "_npmUser": {
+    "name": "aweary"
+   },
+   "dependencies": {
+    "fbjs": "^0.8.16",
+    "loose-envify": "^1.3.1",
+    "object-assign": "^4.1.1"
+   },
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 79410
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "aweary"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.6.1"
+  },
+  "15.6.2": {
+   "_npmUser": {
+    "name": "gaearon"
+   },
+   "dependencies": {
+    "loose-envify": "^1.3.1",
+    "object-assign": "^4.1.1"
+   },
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 76276
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "aweary"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.6.2"
+  },
+  "15.7.0": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "object-assign": "^4.1.1",
+    "react-is": "^16.8.1"
+   },
+   "dist": {
+    "fileCount": 14,
+    "unpackedSize": 96907
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "aweary"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.7.0"
+  },
+  "15.7.1": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "object-assign": "^4.1.1",
+    "react-is": "^16.8.1"
+   },
+   "dist": {
+    "fileCount": 14,
+    "unpackedSize": 97085
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "aweary"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.7.1"
+  },
+  "15.7.2": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "loose-envify": "^1.4.0",
+    "object-assign": "^4.1.1",
+    "react-is": "^16.8.1"
+   },
+   "dist": {
+    "fileCount": 14,
+    "unpackedSize": 97691
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "aweary"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.7.2"
+  },
+  "15.8.0": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "loose-envify": "^1.4.0",
+    "object-assign": "^4.1.1",
+    "react-is": "^16.13.1"
+   },
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 94525
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.8.0"
+  },
+  "15.8.1": {
+   "_npmUser": {
+    "name": "ljharb"
+   },
+   "dependencies": {
+    "loose-envify": "^1.4.0",
+    "object-assign": "^4.1.1",
+    "react-is": "^16.13.1"
+   },
+   "dist": {
+    "fileCount": 12,
+    "unpackedSize": 94537
+   },
+   "maintainers": [
+    {
+     "name": "acdlite"
+    },
+    {
+     "name": "brianvaughn"
+    },
+    {
+     "name": "fb"
+    },
+    {
+     "name": "gaearon"
+    },
+    {
+     "name": "ljharb"
+    },
+    {
+     "name": "sophiebits"
+    }
+   ],
+   "name": "prop-types",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/prop-types.git"
+   },
+   "scripts": {},
+   "version": "15.8.1"
+  }
+ }
+}

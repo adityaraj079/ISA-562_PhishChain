@@ -1,0 +1,1464 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 122,
+ "dist-tags": {
+  "latest": "7.8.6",
+  "latest-6": "6.3.2",
+  "legacy": "5.7.3"
+ },
+ "name": "semver",
+ "time": {
+  "5.7.2": "2023-07-10T19:57:47.111Z",
+  "5.7.3": "2026-11-02T19:47:44.122Z",
+  "6.3.1": "2023-07-10T22:38:41.428Z",
+  "6.3.2": "2026-11-02T19:47:36.521Z",
+  "7.1.3": "2020-02-11T21:54:05.273Z",
+  "7.2.0": "2020-04-06T23:36:09.707Z",
+  "7.2.1": "2020-04-06T23:37:44.278Z",
+  "7.2.2": "2020-04-10T16:01:16.989Z",
+  "7.2.3": "2020-04-13T18:31:33.110Z",
+  "7.3.0": "2020-04-14T01:08:44.962Z",
+  "7.3.1": "2020-04-14T16:56:08.021Z",
+  "7.3.2": "2020-04-14T17:43:28.451Z",
+  "7.3.3": "2020-12-01T19:30:05.865Z",
+  "7.3.4": "2020-12-01T20:15:13.977Z",
+  "7.3.5": "2021-03-23T01:37:52.803Z",
+  "7.3.6": "2022-04-06T16:35:25.625Z",
+  "7.3.7": "2022-04-12T17:26:24.970Z",
+  "7.3.8": "2022-10-04T19:40:47.960Z",
+  "7.4.0": "2023-04-10T21:57:46.268Z",
+  "7.5.0": "2023-04-17T17:22:56.540Z",
+  "7.5.1": "2023-05-12T16:39:41.720Z",
+  "7.5.2": "2023-06-15T20:26:11.975Z",
+  "7.5.3": "2023-06-22T21:53:19.774Z",
+  "7.5.4": "2023-07-07T21:10:32.589Z",
+  "7.6.0": "2024-02-05T17:06:51.520Z",
+  "7.6.1": "2024-05-07T16:02:28.840Z",
+  "7.6.2": "2024-05-09T16:02:50.012Z",
+  "7.6.3": "2024-07-16T22:27:19.119Z",
+  "7.7.0": "2025-01-29T17:14:41.608Z",
+  "7.7.1": "2025-02-03T21:46:12.515Z",
+  "7.7.2": "2025-05-12T17:02:28.372Z",
+  "7.7.3": "2025-10-07T18:00:51.643Z",
+  "7.7.4": "2026-02-05T17:23:11.131Z",
+  "7.8.0": "2026-05-08T20:31:22.678Z",
+  "7.8.1": "2026-05-21T18:28:15.649Z",
+  "7.8.2": "2026-06-04T15:21:18.269Z",
+  "7.8.3": "2026-06-08T15:31:41.168Z",
+  "7.8.4": "2026-06-09T23:50:03.612Z",
+  "7.8.5": "2026-06-19T18:32:48.972Z",
+  "7.8.6": "2026-11-02T17:05:43.359Z",
+  "created": "2011-02-12T00:20:25.690Z",
+  "modified": "2026-11-02T19:47:44.481Z"
+ },
+ "versions": {
+  "5.7.2": {
+   "_npmUser": {
+    "name": "lukekarrys"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 63315
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "5.7.2"
+  },
+  "5.7.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 69149
+   },
+   "maintainers": [
+    {
+     "name": "martinrrm"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "5.7.3"
+  },
+  "6.3.1": {
+   "_npmUser": {
+    "name": "lukekarrys"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 68343
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "6.3.1"
+  },
+  "6.3.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 6,
+    "unpackedSize": 74173
+   },
+   "maintainers": [
+    {
+     "name": "martinrrm"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "6.3.2"
+  },
+  "7.1.3": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 49,
+    "unpackedSize": 75465
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "ahmadnassri"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "mikemimik"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.1.3"
+  },
+  "7.2.0": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 97872
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.2.0"
+  },
+  "7.2.1": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 77432
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.2.1"
+  },
+  "7.2.2": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 77918
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.2.2"
+  },
+  "7.2.3": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 50,
+    "unpackedSize": 78161
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.2.3"
+  },
+  "7.3.0": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 83770
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.0"
+  },
+  "7.3.1": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 83792
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.1"
+  },
+  "7.3.2": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 83835
+   },
+   "maintainers": [
+    {
+     "name": "adam_baldwin"
+    },
+    {
+     "name": "claudiahdz"
+    },
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.2"
+  },
+  "7.3.3": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {
+    "lru-cache": "^4.1.5"
+   },
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 85928
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.3"
+  },
+  "7.3.4": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 85928
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.4"
+  },
+  "7.3.5": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 88244
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.5"
+  },
+  "7.3.6": {
+   "_npmUser": {
+    "name": "lukekarrys"
+   },
+   "dependencies": {
+    "lru-cache": "^7.4.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 87319
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.6"
+  },
+  "7.3.7": {
+   "_npmUser": {
+    "name": "lukekarrys"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 87418
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.7"
+  },
+  "7.3.8": {
+   "_npmUser": {
+    "name": "gar"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 88204
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.3.8"
+  },
+  "7.4.0": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 90078
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.4.0"
+  },
+  "7.5.0": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 91367
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.5.0"
+  },
+  "7.5.1": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 91379
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.5.1"
+  },
+  "7.5.2": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 92605
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.5.2"
+  },
+  "7.5.3": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 93390
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.5.3"
+  },
+  "7.5.4": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 93401
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.5.4"
+  },
+  "7.6.0": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {
+    "lru-cache": "^6.0.0"
+   },
+   "dist": {
+    "fileCount": 51,
+    "unpackedSize": 94244
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.6.0"
+  },
+  "7.6.1": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 95504
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.6.1"
+  },
+  "7.6.2": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 95424
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.6.2"
+  },
+  "7.6.3": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 95824
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.6.3"
+  },
+  "7.7.0": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 96558
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.7.0"
+  },
+  "7.7.1": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 96674
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.7.1"
+  },
+  "7.7.2": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 97420
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.7.2"
+  },
+  "7.7.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 97743
+   },
+   "maintainers": [
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.7.3"
+  },
+  "7.7.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 52,
+    "unpackedSize": 97799
+   },
+   "maintainers": [
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.7.4"
+  },
+  "7.8.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 53,
+    "unpackedSize": 100030
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.0"
+  },
+  "7.8.1": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 53,
+    "unpackedSize": 100214
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.1"
+  },
+  "7.8.2": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 53,
+    "unpackedSize": 100625
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.2"
+  },
+  "7.8.3": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 53,
+    "unpackedSize": 100617
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.3"
+  },
+  "7.8.4": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 53,
+    "unpackedSize": 100778
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.4"
+  },
+  "7.8.5": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 53,
+    "unpackedSize": 101065
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.5"
+  },
+  "7.8.6": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 54,
+    "unpackedSize": 118657
+   },
+   "maintainers": [
+    {
+     "name": "martinrrm"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "semver",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/node-semver.git"
+   },
+   "scripts": {},
+   "version": "7.8.6"
+  }
+ }
+}

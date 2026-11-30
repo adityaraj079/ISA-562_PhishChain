@@ -1,0 +1,16 @@
+{
+  "name": "ransomchain-test-buildtool",
+  "version": "2.1.0",
+  "description": "Harmless RansomChain test fixture. Not published to npm.",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "test": "node index.js",
+    "install": "node -e \"console.log('RansomChain harmless test hook - no action taken')\""
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/ransomchain-test-buildtool.git"
+  }
+}

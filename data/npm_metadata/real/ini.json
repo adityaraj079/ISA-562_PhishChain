@@ -1,0 +1,781 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:14+00:00",
+ "_total_versions": 29,
+ "dist-tags": {
+  "latest": "7.0.0"
+ },
+ "name": "ini",
+ "time": {
+  "1.0.0": "2011-08-07T07:05:12.514Z",
+  "1.0.1": "2011-09-13T17:03:01.369Z",
+  "1.0.2": "2012-01-07T22:46:24.188Z",
+  "1.0.3": "2012-08-13T18:38:27.785Z",
+  "1.0.4": "2012-08-14T23:12:24.868Z",
+  "1.0.5": "2012-10-04T17:34:10.486Z",
+  "1.1.0": "2013-01-23T01:57:20.617Z",
+  "1.2.0": "2014-05-13T00:37:51.844Z",
+  "1.2.1": "2014-05-23T05:52:36.003Z",
+  "1.3.0": "2014-09-16T07:06:18.088Z",
+  "1.3.1": "2014-11-25T10:34:41.287Z",
+  "1.3.2": "2014-11-25T10:39:06.761Z",
+  "1.3.3": "2015-02-11T00:01:32.150Z",
+  "1.3.4": "2015-06-06T16:47:03.941Z",
+  "1.3.5": "2017-11-21T22:17:14.391Z",
+  "1.3.6": "2020-12-08T23:45:49.209Z",
+  "1.3.7": "2020-12-09T23:16:06.664Z",
+  "1.3.8": "2020-12-11T19:57:57.208Z",
+  "2.0.0": "2020-12-11T23:07:02.892Z",
+  "3.0.0": "2022-04-05T17:11:17.789Z",
+  "3.0.1": "2022-08-22T17:22:43.830Z",
+  "4.0.0": "2023-03-21T19:00:13.031Z",
+  "4.1.0": "2023-04-13T17:45:05.058Z",
+  "4.1.1": "2023-05-16T17:58:46.240Z",
+  "4.1.2": "2024-03-04T18:00:44.409Z",
+  "4.1.3": "2024-05-22T15:59:34.831Z",
+  "5.0.0": "2024-09-04T21:50:18.492Z",
+  "6.0.0": "2025-10-22T15:24:55.354Z",
+  "7.0.0": "2026-05-08T18:36:26.841Z",
+  "created": "2011-08-07T07:05:10.072Z",
+  "modified": "2026-09-09T20:10:54.191Z"
+ },
+ "versions": {
+  "1.0.0": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.0.0"
+  },
+  "1.0.1": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.0.1"
+  },
+  "1.0.2": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.0.2"
+  },
+  "1.0.3": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.0.3"
+  },
+  "1.0.4": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.0.4"
+  },
+  "1.0.5": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.0.5"
+  },
+  "1.1.0": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.1.0"
+  },
+  "1.2.0": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.2.0"
+  },
+  "1.2.1": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.2.1"
+  },
+  "1.3.0": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.0"
+  },
+  "1.3.1": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.1"
+  },
+  "1.3.2": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.2"
+  },
+  "1.3.3": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.3"
+  },
+  "1.3.4": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.4"
+  },
+  "1.3.5": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.5"
+  },
+  "1.3.6": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9152
+   },
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.6"
+  },
+  "1.3.7": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9389
+   },
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.7"
+  },
+  "1.3.8": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9304
+   },
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "1.3.8"
+  },
+  "2.0.0": {
+   "_npmUser": {
+    "name": "isaacs"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9474
+   },
+   "maintainers": [
+    {
+     "name": "isaacs"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/isaacs/ini.git"
+   },
+   "scripts": {},
+   "version": "2.0.0"
+  },
+  "3.0.0": {
+   "_npmUser": {
+    "name": "gar"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9889
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "ruyadorno"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "3.0.0"
+  },
+  "3.0.1": {
+   "_npmUser": {
+    "name": "gar"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9913
+   },
+   "maintainers": [
+    {
+     "name": "darcyclarke"
+    },
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "3.0.1"
+  },
+  "4.0.0": {
+   "_npmUser": {
+    "name": "gar"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 9879
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "4.0.0"
+  },
+  "4.1.0": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12533
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "4.1.0"
+  },
+  "4.1.1": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12660
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "nlf"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "4.1.1"
+  },
+  "4.1.2": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12096
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "isaacs"
+    },
+    {
+     "name": "lukekarrys"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "4.1.2"
+  },
+  "4.1.3": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12132
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "4.1.3"
+  },
+  "5.0.0": {
+   "_npmUser": {
+    "name": "npm-cli-ops"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12130
+   },
+   "maintainers": [
+    {
+     "name": "fritzy"
+    },
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "5.0.0"
+  },
+  "6.0.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12130
+   },
+   "maintainers": [
+    {
+     "name": "gar"
+    },
+    {
+     "name": "hashtagchris"
+    },
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "6.0.0"
+  },
+  "7.0.0": {
+   "_npmUser": {
+    "name": "github actions"
+   },
+   "dependencies": {},
+   "dist": {
+    "fileCount": 4,
+    "unpackedSize": 12140
+   },
+   "maintainers": [
+    {
+     "name": "npm-cli-ops"
+    },
+    {
+     "name": "owlstronaut"
+    },
+    {
+     "name": "reggi"
+    },
+    {
+     "name": "saquibkhan"
+    }
+   ],
+   "name": "ini",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/npm/ini.git"
+   },
+   "scripts": {},
+   "version": "7.0.0"
+  }
+ }
+}

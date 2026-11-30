@@ -1,0 +1,715 @@
+{
+ "_provenance": "real public npm registry metadata (trimmed)",
+ "_retrieved_at": "2026-11-30T07:09:15+00:00",
+ "_total_versions": 29,
+ "dist-tags": {
+  "latest": "2.0.2"
+ },
+ "name": "coa",
+ "time": {
+  "0.0.1": "2011-07-19T22:07:51.027Z",
+  "0.0.2": "2011-07-19T23:51:51.957Z",
+  "0.0.4": "2011-08-27T23:44:12.888Z",
+  "0.0.5": "2011-08-31T00:11:29.480Z",
+  "0.0.6": "2011-09-17T20:48:40.969Z",
+  "0.1.0": "2011-09-27T10:21:53.565Z",
+  "0.1.1": "2011-09-29T21:43:35.652Z",
+  "0.2.0": "2011-10-28T14:54:20.863Z",
+  "0.2.1": "2011-11-09T15:25:27.265Z",
+  "0.3.0": "2011-11-11T15:25:26.639Z",
+  "0.3.1": "2011-11-11T19:29:48.758Z",
+  "0.3.2": "2011-12-21T19:53:25.943Z",
+  "0.3.3": "2012-01-31T11:01:17.275Z",
+  "0.3.4": "2012-02-12T18:45:44.093Z",
+  "0.3.5": "2012-06-12T20:43:30.784Z",
+  "0.3.6": "2012-10-03T21:24:18.783Z",
+  "0.3.7": "2012-10-19T22:20:24.948Z",
+  "0.3.8": "2012-11-07T13:07:57.643Z",
+  "0.3.9": "2012-12-02T23:09:02.686Z",
+  "0.4.0": "2013-07-10T13:46:55.407Z",
+  "0.4.1": "2014-05-27T08:56:35.578Z",
+  "1.0.0": "2015-02-17T09:49:35.830Z",
+  "1.0.1": "2015-03-30T10:53:56.038Z",
+  "1.0.2": "2017-05-23T11:17:52.640Z",
+  "1.0.3": "2017-06-10T20:08:41.410Z",
+  "1.0.4": "2017-07-07T20:24:38.249Z",
+  "2.0.0": "2017-07-07T20:26:42.901Z",
+  "2.0.1": "2018-01-10T20:45:24.906Z",
+  "2.0.2": "2018-12-11T01:33:27.419Z",
+  "2.0.3": "2021-11-04T13:02:34.339Z",
+  "2.0.4": "2021-11-04T13:46:55.274Z",
+  "2.1.1": "2021-11-04T13:47:53.715Z",
+  "2.1.3": "2021-11-04T13:02:53.478Z",
+  "3.0.1": "2021-11-04T13:48:07.353Z",
+  "3.1.3": "2021-11-04T13:03:01.361Z",
+  "created": "2011-07-19T22:07:50.546Z",
+  "modified": "2022-06-13T06:24:05.720Z"
+ },
+ "versions": {
+  "0.0.1": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": null,
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.0.1"
+  },
+  "0.0.2": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": null,
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.0.2"
+  },
+  "0.0.4": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.0.4"
+  },
+  "0.0.5": {
+   "_npmUser": null,
+   "dependencies": {},
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.0.5"
+  },
+  "0.0.6": {
+   "_npmUser": null,
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.0.6"
+  },
+  "0.1.0": {
+   "_npmUser": null,
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.1.0"
+  },
+  "0.1.1": {
+   "_npmUser": null,
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.1.1"
+  },
+  "0.2.0": {
+   "_npmUser": {
+    "name": "veged"
+   },
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.2.0"
+  },
+  "0.2.1": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.2.1"
+  },
+  "0.3.0": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.0"
+  },
+  "0.3.1": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.1"
+  },
+  "0.3.2": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.2"
+  },
+  "0.3.3": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": ">=0.7.1"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.3"
+  },
+  "0.3.4": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.7.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.4"
+  },
+  "0.3.5": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.7.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.5"
+  },
+  "0.3.6": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.8.8"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.6"
+  },
+  "0.3.7": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.8.8"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.7"
+  },
+  "0.3.8": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.8.10"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.8"
+  },
+  "0.3.9": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.8.10"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.3.9"
+  },
+  "0.4.0": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.9.6"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.4.0"
+  },
+  "0.4.1": {
+   "_npmUser": {
+    "name": "arikon"
+   },
+   "dependencies": {
+    "q": "~0.9.6"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "0.4.1"
+  },
+  "1.0.0": {
+   "_npmUser": {
+    "name": "veged"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "1.0.0"
+  },
+  "1.0.1": {
+   "_npmUser": {
+    "name": "veged"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "1.0.1"
+  },
+  "1.0.2": {
+   "_npmUser": {
+    "name": "qfox"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "qfox"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "1.0.2"
+  },
+  "1.0.3": {
+   "_npmUser": {
+    "name": "qfox"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "qfox"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "1.0.3"
+  },
+  "1.0.4": {
+   "_npmUser": {
+    "name": "qfox"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "qfox"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "1.0.4"
+  },
+  "2.0.0": {
+   "_npmUser": {
+    "name": "qfox"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "qfox"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "2.0.0"
+  },
+  "2.0.1": {
+   "_npmUser": {
+    "name": "qfox"
+   },
+   "dependencies": {
+    "q": "^1.1.2"
+   },
+   "dist": {},
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "qfox"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "2.0.1"
+  },
+  "2.0.2": {
+   "_npmUser": {
+    "name": "qfox"
+   },
+   "dependencies": {
+    "@types/q": "^1.5.1",
+    "chalk": "^2.4.1",
+    "q": "^1.1.2"
+   },
+   "dist": {
+    "fileCount": 15,
+    "unpackedSize": 72481
+   },
+   "maintainers": [
+    {
+     "name": "arikon"
+    },
+    {
+     "name": "qfox"
+    },
+    {
+     "name": "veged"
+    }
+   ],
+   "name": "coa",
+   "repository": {
+    "type": "git",
+    "url": "git://github.com/veged/coa.git"
+   },
+   "scripts": {},
+   "version": "2.0.2"
+  }
+ }
+}
