@@ -120,25 +120,63 @@ def test_invalid_scores_are_not_presented_as_findings():
 
 
 def test_ready_modules_wait_for_input_integration(tmp_path, monkeypatch):
-    import sys
     import types
     from modules import registry
 
-    monkeypatch.setattr(registry, "ARTIFACTS_DIR", tmp_path)
-    for spec, page in zip(registry.MODULE_SPECS[1:], ("Endpoint Analysis", "Incident Investigation")):
-        fake = types.ModuleType(spec.import_name)
+    spec = next(
+        s for s in registry.MODULE_SPECS
+        if s.key == "module3"
+    )
 
-        def unexpected_call(**kwargs):
-            raise AssertionError("Must not assess absent research inputs")
+    fake = types.ModuleType(spec.import_name)
 
-        setattr(fake, spec.entrypoint, unexpected_call)
-        monkeypatch.setitem(sys.modules, spec.import_name, fake)
-        (tmp_path / spec.config_filename).write_text("{}", encoding="utf-8")
-        at = _open(page)
-        at.button[0].click().run()
-        assert not at.exception
-        assert "Input integration pending" in _text(at)
-        assert "AssertionError" not in _text(at)
+    def unexpected_call(**kwargs):
+        raise AssertionError("Must not assess absent research inputs")
+
+    setattr(fake, spec.entrypoint, unexpected_call)
+    monkeypatch.setitem(sys.modules, spec.import_name, fake)
+
+    (tmp_path / spec.config_filename).write_text(
+        "{}", encoding="utf-8"
+    )
+
+    at = _open("Incident Investigation")
+    at.button[0].click().run()
+
+    assert not at.exception
+    assert "Input integration pending" in _text(at)
+    assert "AssertionError" not in _text(at)
+
+
+def test_endpoint_rejects_incomplete_configuration(tmp_path, monkeypatch):
+    import types
+    from modules import registry
+
+    spec = next(
+        s for s in registry.MODULE_SPECS
+        if s.key == "module2"
+    )
+
+    fake = types.ModuleType(spec.import_name)
+    calls = []
+
+    def unexpected_call(**kwargs):
+        calls.append(kwargs)
+        raise AssertionError("Invalid configuration")
+
+    setattr(fake, spec.entrypoint, unexpected_call)
+    monkeypatch.setitem(sys.modules, spec.import_name, fake)
+
+    (tmp_path / spec.config_filename).write_text(
+        "{}", encoding="utf-8"
+    )
+
+    at = _open("Endpoint Analysis")
+    at.button[0].click().run()
+
+    assert not at.exception
+    assert at.error
+    assert not calls
 
 
 def test_invalid_evaluation_artifact_keeps_placeholder_layout(tmp_path, monkeypatch):

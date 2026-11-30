@@ -1,0 +1,28 @@
+{
+    "module": "Module 2 - Behavioral Detector",
+    "data_source": "synthetic",
+    "total_endpoints": 20,
+    "calibration_endpoints": 14,
+    "evaluation_endpoints": 6,
+    "threshold": 50.08,
+    "metrics": {
+        "accuracy": 0.8333333333333334,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "false_positive_rate": 0.25
+    },
+    "confusion_matrix": {
+        "true_positive": 2,
+        "true_negative": 3,
+        "false_positive": 1,
+        "false_negative": 0
+    },
+    "limitations": [
+        "Synthetic telemetry only",
+        "Small evaluation dataset",
+        "Manually selected feature weights",
+        "No real-world ransomware validation",
+        "Grouped cross-validation not performed"
+    ]
+}

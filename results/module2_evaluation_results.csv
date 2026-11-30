@@ -1,0 +1,7 @@
+endpoint_id,risk_score,total_events,windows_analyzed,scenario,ground_truth,prediction,classification
+HOST-004,43.46,500,63,normal_office,0,0,Benign
+HOST-008,37.12,500,61,software_development,0,0,Benign
+HOST-012,43.4,500,60,legitimate_backup,0,0,Benign
+HOST-016,50.5,500,62,bulk_file_operations,0,1,Suspicious
+HOST-019,52.51,500,61,simulated_suspicious,1,1,Suspicious
+HOST-020,51.36,500,62,simulated_suspicious,1,1,Suspicious

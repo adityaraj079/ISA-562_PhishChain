@@ -1,0 +1,15 @@
+endpoint_id,risk_score,total_events,windows_analyzed,scenario,ground_truth,prediction,classification
+HOST-001,40.61,500,61,normal_office,0,0,Benign
+HOST-002,40.61,500,62,normal_office,0,0,Benign
+HOST-003,43.45,500,61,normal_office,0,0,Benign
+HOST-005,36.5,500,59,software_development,0,0,Benign
+HOST-006,36.71,500,60,software_development,0,0,Benign
+HOST-007,34.72,500,61,software_development,0,0,Benign
+HOST-009,43.33,500,62,legitimate_backup,0,0,Benign
+HOST-010,40.72,500,59,legitimate_backup,0,0,Benign
+HOST-011,46.04,500,57,legitimate_backup,0,0,Benign
+HOST-013,47.29,500,58,bulk_file_operations,0,0,Benign
+HOST-014,48.81,500,62,bulk_file_operations,0,0,Benign
+HOST-015,49.42,500,62,bulk_file_operations,0,0,Benign
+HOST-017,50.73,500,64,simulated_suspicious,1,1,Suspicious
+HOST-018,52.54,500,58,simulated_suspicious,1,1,Suspicious
