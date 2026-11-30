@@ -1,6 +1,8 @@
-# Module contracts
+# Dashboard integration assumptions and module contracts
 
-These contracts describe the future Python modules. The functions are not implemented in this repository. The dashboard loads a module only when the file, the callable, and a calibrated JSON config are all present. Until then every page reports **Module not integrated** and continues to run.
+The Markdown files in `prompts/` are the authoritative development specifications. They fix ownership, module/config filenames, notebooks, and responsibilities, but do not define callable signatures or serialized dataset schemas. The signatures and field names below describe the existing dashboard adapter assumptions, pending teammate agreement; they are not new requirements imposed on teammate implementations. See [integration_review.md](integration_review.md) for discrepancies and the manual integration checklist.
+
+No teammate implementation is assumed complete. These notes describe the future Python modules. The functions are not implemented in this repository. The dashboard loads a module only when the file, the callable, and a calibrated JSON config are all present. Until then every page reports **Module not integrated** and continues to run.
 
 Training and parameter calibration stay offline. The Streamlit process only reads the finished config and calls the function.
 
@@ -12,12 +14,12 @@ Training and parameter calibration stay offline. The Streamlit process only read
 
 Streamlit, integration, and deployment remain with Aditya (`app.py` and `dashboard/`).
 
-## Shared rules
+## Current adapter assumptions (pending review)
 
 - Each config artifact is a JSON object produced offline. The dashboard does not tune it.
 - Callables accept `config` as a keyword argument containing that object.
 - Return values are dictionaries. The dashboard displays returned fields and does not replace missing fields with sample scores.
-- Package metadata may be real public metadata. Endpoint logs, installation records, and alerts used for experiments must be labeled simulated or authorized research data. The scaffold does not collect either from the operator's machine.
+- Package metadata may be real public metadata. Module 2 endpoint activity must be harmless synthetic telemetry; Module 3 installation records must be synthetic. Keep their provenance distinct from real public npm metadata. The scaffold does not collect either from the operator's machine.
 - A module must not install npm packages, scan a private host, or execute ransomware.
 
 ## Module 1 — `assess_package`
@@ -53,8 +55,8 @@ def assess_endpoint(endpoint_id: str | None, events: object | None, config: dict
 
 Conceptual input:
 
-- `endpoint_id`: host label from an authorized dataset.
-- `events`: tabular log supplied by the operator or by a research fixture. Expected columns are timestamp, event type, path, and process.
+- `endpoint_id`: host label from a synthetic endpoint dataset; agree with Chaitra on the shared identifier.
+- `events`: synthetic tabular log. Current display columns (timestamp, event type, path, process) are illustrative, not a validated input schema. Host identity, timestamp format/timezone, event vocabulary, and serialization remain to be agreed by Archana and Chaitra.
 - `config`: contents of `artifacts/module2_config.json`.
 
 Conceptual output:
@@ -83,7 +85,7 @@ def correlate(
 
 Conceptual input:
 
-- `scenario`: one of the planned groups `G1` through `G5`.
+- `scenario`: proposed UI fixture-selection context (`G1` through `G5`), not an input from which the detector may infer a result. Review whether it belongs in the runtime callable at all; ground truth must remain separate from inference evidence.
 - `package_result`: the dictionary returned by Module 1, when available.
 - `endpoint_result`: the dictionary returned by Module 2, when available.
 - `installation_records`: rows with timestamp, package, version, endpoint, and source.
@@ -101,7 +103,7 @@ Conceptual output:
 
 Planned scenario groups, used as labels rather than as findings:
 
-The incident action remains pending even when Module 3 is present until package and endpoint results and installation records are connected. Pass the group identifier (`G1`–`G5`), not the complete display label, when wiring this call.
+The incident action remains pending even when Module 3 is present until package and endpoint results and installation records are connected. Do not wire scenario labels or ground truth as a shortcut to an assessment. If the owners agree to retain fixture-selection context, use the group identifier (`G1`–`G5`) rather than the complete display label. Correlation must use actual package/version/host/timestamp evidence.
 
 - G1: Linked supply-chain threat
 - G2: Suspicious package only
@@ -111,7 +113,7 @@ The incident action remains pending even when Module 3 is present until package 
 
 ## Offline evaluation artifact
 
-`results/evaluation_summary.json` is optional. When it is absent, the Research and Performance page shows **Not measured**. When a teammate exports it, the page can display these fields if they exist:
+`results/evaluation_summary.json` is the existing dashboard's optional export convention, not a filename required by Chaitra's prompt. Its schema needs manual agreement or an adapter to the independently produced evaluation outputs. When it is absent, the Research and Performance page shows **Not measured**. When a teammate exports it, the page can display these fields if they exist:
 
 - `precision`, `recall`, `f1`, `false_positive_rate`
 - `confusion_matrices`
@@ -120,3 +122,5 @@ The incident action remains pending even when Module 3 is present until package 
 - `memory_mb`
 
 The dashboard does not calculate those fields.
+
+Module 3 owns comparative evaluation and performance visualization outputs, including standalone-versus-combined results. Grouped cross-validation, training-only parameter selection, and held-out scenario separation are reviewed offline; the dashboard must not infer that these requirements were met merely because an artifact loads.

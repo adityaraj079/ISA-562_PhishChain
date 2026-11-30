@@ -19,6 +19,7 @@ def render() -> None:
         "Package Scanner",
         "Reserved workspace for npm supply-chain risk assessment.",
     )
+    st.caption("Suspicious metadata is a risk signal, not definitive proof of malware.")
     status = inspect_module(_SPEC)
     module_status_panel(status)
 

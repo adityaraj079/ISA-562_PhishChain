@@ -10,7 +10,9 @@ from modules import registry
 from modules.registry import NOT_INTEGRATED, call_module, inspect_module
 
 
-def test_missing_modules_are_not_integrated():
+def test_missing_modules_are_not_integrated(tmp_path, monkeypatch):
+    monkeypatch.setattr(registry, "ARTIFACTS_DIR", tmp_path)
+    monkeypatch.setattr(registry, "_import_module", lambda name: (None, None))
     snapshot = [inspect_module(spec) for spec in registry.MODULE_SPECS]
     assert [item.spec.key for item in snapshot] == ["module1", "module2", "module3"]
     for item in snapshot:
@@ -20,7 +22,8 @@ def test_missing_modules_are_not_integrated():
         assert item.config_present is False
 
 
-def test_missing_module_call_does_not_raise():
+def test_missing_module_call_does_not_raise(monkeypatch):
+    monkeypatch.setattr(registry, "_import_module", lambda name: (None, None))
     result = call_module(
         registry.MODULE_SPECS[0],
         package_name="example-package",

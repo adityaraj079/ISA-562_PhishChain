@@ -12,7 +12,7 @@ RansomChain is a course prototype for ISA 562 at George Mason University. This r
 
 Streamlit integration and deployment: Aditya.
 
-The detectors, calibrated configs, datasets, and measured results are not in this scaffold. Pages reserve space for them and stay usable while they are missing. Input and output contracts are documented in [docs/module_contracts.md](docs/module_contracts.md). The directory map is in [docs/repository_structure.md](docs/repository_structure.md).
+The detectors, calibrated configs, datasets, and measured results are not in this scaffold. Pages reserve space for them and stay usable while they are missing. The [teammate prompts](prompts/) are the development specifications. Provisional dashboard adapter assumptions are documented in [docs/module_contracts.md](docs/module_contracts.md), with unresolved decisions in [docs/integration_review.md](docs/integration_review.md). The directory map is in [docs/repository_structure.md](docs/repository_structure.md).
 
 The target runtime is Python 3.11. No FastAPI service, frontend framework, container platform, or external database is required.
 
@@ -50,18 +50,18 @@ Keep future credentials out of Git:
 - Shell variables such as a future registry token can be exported before `streamlit run`. Read them with `os.environ` inside the module that needs them.
 - Do not commit `.env` files, tokens, private logs, or calibrated configs if those configs contain secrets.
 
-`browser.gatherUsageStats` is disabled in the Streamlit config. The app does not read files from the operator's machine unless a log is uploaded. Uploaded files are sent to the Streamlit server and held in session memory; this scaffold does not save them to disk. On Community Cloud, that server is remote. Upload only simulated or authorized research logs.
+`browser.gatherUsageStats` is disabled in the Streamlit config. The app does not read files from the operator's machine unless a log is uploaded. Uploaded files are sent to the Streamlit server and held in session memory; this scaffold does not save them to disk. On Community Cloud, that server is remote. Upload only harmless synthetic endpoint telemetry, as required by Module 2's prompt.
 
 ## Integrating a module
 
-1. Add the module file named in the table above. Implement the callable documented in `docs/module_contracts.md`.
+1. Read the owner's existing prompt in `prompts/`. The owner independently implements the module on their assigned branch. During manual PR review, compare their documented interface with the provisional adapter assumptions in `docs/module_contracts.md`; adapt the dashboard to the agreed interface rather than requiring a competing implementation.
 2. Add the matching JSON object under `artifacts/`:
    - `artifacts/module1_config.json`
    - `artifacts/module2_config.json`
    - `artifacts/module3_config.json`
 3. Produce that JSON with the offline training or calibration workflow. Do not train inside the Streamlit process.
 4. Restart the app after adding or editing Python modules. `modules/registry.py` imports the callable and reads the config. If either is missing or invalid, the page shows **Module not integrated** instead of raising an exception. Package scanning has a preliminary call path; endpoint and incident actions remain placeholders until their inputs and result renderers are connected.
-5. Export measured evaluation output to `results/evaluation_summary.json` only after a real offline run. Until that file exists, Research and Performance shows **Not measured**.
+5. Agree with Chaitra on evaluation output formats. `results/evaluation_summary.json` is a provisional dashboard convention, not a teammate deliverable mandated by the prompts. Only load results after a real offline run. Until that file exists, Research and Performance shows **Not measured**.
 
 Illustrative interface text is not a research result. Simulated logs, if added later, need an explicit simulated-data label and must stay separate from real package metadata.
 
@@ -84,3 +84,13 @@ The tests check module discovery without the detector files, and they open each 
 ## Course constraints
 
 This prototype must not install npm packages, collect private device data, or create or run ransomware. It also must not present placeholder values as measured precision, recall, F1, false-positive rate, timing, or memory.
+
+## Teammate PR integration
+
+| Owner | Assigned branch | PR target |
+| --- | --- | --- |
+| Sampreeth | `feature/module1-supply-chain` | `main` |
+| Archana | `feature/module2-behavior` | `main` |
+| Chaitra | `feature/module3-correlation` | `main` |
+
+Each owner synchronizes with `main`, completes and approves their independent work, verifies their notebook/module/artifacts, and submits a PR. Review the [integration checklist](docs/integration_review.md) before manually merging. Do not merge teammate PRs automatically. A merge into `main` triggers the existing Streamlit deployment only if it tracks `main` and automatic redeployment is configured; this task has not inspected or changed those settings.

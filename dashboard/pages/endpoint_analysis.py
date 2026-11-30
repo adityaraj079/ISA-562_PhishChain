@@ -26,8 +26,9 @@ def render() -> None:
     page_intro(
         "Module 2 · Archana",
         "Endpoint Analysis",
-        "Reserved workspace for ransomware behavior analysis of authorized logs.",
+        "Reserved workspace for ransomware behavior analysis of harmless synthetic telemetry.",
     )
+    st.caption("Synthetic telemetry only. Upload formats are preview options; the teammate-owned event schema is pending integration.")
     status = inspect_module(_SPEC)
     module_status_panel(status)
 
@@ -35,12 +36,12 @@ def render() -> None:
         "Endpoint or host",
         ["No endpoint inventory is loaded"],
         disabled=True,
-        help="Host selection will be supplied by an authorized dataset, not from this device.",
+        help="Host selection will be supplied by a synthetic dataset, not from this device.",
     )
     upload = st.file_uploader(
         "Endpoint log upload",
         type=["csv", "json", "log", "txt"],
-        help="Uploads are sent to the Streamlit server and held in session memory, not saved to disk. Use only simulated or authorized research logs.",
+        help="Uploads are sent to the Streamlit server and held in session memory, not saved to disk. Use only harmless synthetic telemetry; real device logs are outside this study.",
     )
     analyze = st.button("Analyze endpoint", type="primary")
 
@@ -78,7 +79,7 @@ def render() -> None:
     with right:
         st.subheader("Endpoint event table")
         empty_table(
-            ["Timestamp", "Event type", "Path", "Process"],
+            ["Timestamp", "Host", "Event type", "Path", "Process"],
             "No endpoint events are loaded. Uploaded files are not converted into findings.",
         )
 
@@ -102,4 +103,4 @@ def _preview_upload(upload) -> None:
         st.caption(f"Preview unavailable ({type(exc).__name__}). The file was not analyzed.")
         return
     st.dataframe(frame, width="stretch", hide_index=True)
-    st.caption("Preview only. These rows are the uploaded file, not simulated or assessed events.")
+    st.caption("Preview only. These rows are the uploaded file, not verified synthetic data or assessed findings.")

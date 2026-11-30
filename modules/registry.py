@@ -49,6 +49,8 @@ class ModuleResult:
     payload: dict[str, Any] | None = None
 
 
+# Paths and owners follow prompts/. Entrypoints are provisional dashboard
+# assumptions: reconcile here during manual PR review (docs/integration_review.md).
 MODULE_SPECS: tuple[ModuleSpec, ...] = (
     ModuleSpec(
         key="module1",
@@ -66,7 +68,7 @@ MODULE_SPECS: tuple[ModuleSpec, ...] = (
         import_name="modules.behavior_detector",
         entrypoint="assess_endpoint",
         config_filename="module2_config.json",
-        responsibility="Score endpoint behavior from authorized event logs.",
+        responsibility="Score endpoint behavior from harmless synthetic telemetry.",
     ),
     ModuleSpec(
         key="module3",

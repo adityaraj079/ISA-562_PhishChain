@@ -51,6 +51,7 @@ def render() -> None:
 
     scenario = st.selectbox("Scenario", list(SCENARIOS), help="Labels of the planned study groups.")
     st.caption(SCENARIOS[scenario])
+    st.caption("Scenario labels select planned study groups only. Correlation must use package, version, host, and timestamp evidence, not predetermined scenario results.")
     correlate_clicked = st.button("Run correlation", type="primary")
     if correlate_clicked and inspect_module(spec_by_key("module3")).ready:
         st.info("Input integration pending. Connect package and endpoint results and installation records before running correlation. Selecting a scenario does not produce an assessment.")
@@ -68,7 +69,7 @@ def render() -> None:
     st.subheader("Installation records")
     empty_table(
         ["Timestamp", "Package", "Version", "Endpoint", "Source"],
-        "No installation records are loaded. This is not a history from the local machine.",
+        "No synthetic installation records are loaded. This is not a history from the local machine.",
     )
 
     left, right = st.columns(2)

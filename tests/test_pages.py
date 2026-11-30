@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sys
+
+import pytest
 
 from streamlit.testing.v1 import AppTest
 
@@ -15,6 +18,21 @@ PAGES = [
     "Incident Investigation",
     "Research and Performance",
 ]
+
+
+@pytest.fixture(autouse=True)
+def isolated_integrations(tmp_path, monkeypatch):
+    """Keep scaffold tests independent of future teammate modules and artifacts."""
+    from modules import registry
+    from dashboard.pages import research
+
+    for spec in registry.MODULE_SPECS:
+        monkeypatch.delitem(sys.modules, spec.import_name, raising=False)
+    monkeypatch.setattr(registry, "ARTIFACTS_DIR", tmp_path)
+    monkeypatch.setattr(
+        registry, "_import_module", lambda name: (sys.modules.get(name), None)
+    )
+    monkeypatch.setattr(research, "SUMMARY_PATH", tmp_path / "evaluation_summary.json")
 
 
 def _text(at: AppTest) -> str:
