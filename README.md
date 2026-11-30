@@ -12,7 +12,7 @@ RansomChain is a course prototype for ISA 562 at George Mason University. This r
 
 Streamlit integration and deployment: Aditya.
 
-The detectors, calibrated configs, datasets, and measured results are not in this scaffold. Pages reserve space for them and stay usable while they are missing. The [teammate prompts](prompts/) are the development specifications. Provisional dashboard adapter assumptions are documented in [docs/module_contracts.md](docs/module_contracts.md), with unresolved decisions in [docs/integration_review.md](docs/integration_review.md). The directory map is in [docs/repository_structure.md](docs/repository_structure.md).
+Modules 1 and 2 are integrated with their teammate-supplied configs, datasets, and offline evaluation artifacts. Module 3 remains pending. See [the integration record](docs/module12_integration.md) for runtime behavior, validation, and known limitations. The [teammate prompts](prompts/) are the development specifications. Module interfaces and the remaining provisional Module 3 assumptions are documented in [docs/module_contracts.md](docs/module_contracts.md), with unresolved decisions in [docs/integration_review.md](docs/integration_review.md). The directory map is in [docs/repository_structure.md](docs/repository_structure.md).
 
 The target runtime is Python 3.11. No FastAPI service, frontend framework, container platform, or external database is required.
 
@@ -60,8 +60,8 @@ Keep future credentials out of Git:
    - `artifacts/module2_config.json`
    - `artifacts/module3_config.json`
 3. Produce that JSON with the offline training or calibration workflow. Do not train inside the Streamlit process.
-4. Restart the app after adding or editing Python modules. `modules/registry.py` imports the callable and reads the config. If either is missing or invalid, the page shows **Module not integrated** instead of raising an exception. Package scanning has a preliminary call path; endpoint and incident actions remain placeholders until their inputs and result renderers are connected.
-5. Agree with Chaitra on evaluation output formats. `results/evaluation_summary.json` is a provisional dashboard convention, not a teammate deliverable mandated by the prompts. Only load results after a real offline run. Until that file exists, Research and Performance shows **Not measured**.
+4. Restart the app after adding or editing Python modules. `modules/registry.py` imports the callable and reads the config. If either is missing or invalid, the page shows **Module not integrated** instead of raising an exception. Package scanning and endpoint analysis are connected. Incident correlation remains pending Module 3 and installation data.
+5. Modules 1 and 2 retain their original evaluation artifacts and have separate Research and Performance views. Agree with Chaitra on combined evaluation output formats. `results/evaluation_summary.json` is a provisional dashboard convention, not a teammate deliverable mandated by the prompts. Only load results after a real offline run. Until that file exists, Research and Performance shows **Not measured**.
 
 Illustrative interface text is not a research result. Simulated logs, if added later, need an explicit simulated-data label and must stay separate from real package metadata.
 
@@ -71,12 +71,12 @@ Illustrative interface text is not a research result. Simulated logs, if added l
 pytest
 ```
 
-The tests check module discovery without the detector files, and they open each navigation section.
+The tests cover missing integrations, all navigation sections, both teammate detectors, package version selection, endpoint dataset validation and persistence, evaluation views, and reproduction of all six saved endpoint evaluation scores.
 
 ## Remaining integration work
 
-- Module owners supply the three detector callables and offline calibrated JSON artifacts described in `docs/module_contracts.md`.
-- Connect package-version discovery, endpoint inventory and validated log parsing, then render the complete endpoint output.
+- Module 3 still needs its independently implemented callable, config, synthetic installation records, and reviewed joins. Modules 1 and 2 are wired to their actual contracts.
+- Resolve Module 2's returned status/config mismatch and grouped cross-validation limitation with its owner before making broader research claims.
 - Pass package and endpoint results plus installation records to correlation; render its timeline, evidence, and assessment. Scenario labels alone are not inputs sufficient for an assessment.
 - Agree on the offline evaluation schema and export actual measurements. The UI cannot establish the provenance of an evaluation file.
 - The scaffold is maintained on `main`. Review subsequent changes with `git status --short` and `git diff` before committing. Deployment can track this branch directly.
@@ -94,3 +94,10 @@ This prototype must not install npm packages, collect private device data, or cr
 | Chaitra | `feature/module3-correlation` | `main` |
 
 Each owner synchronizes with `main`, completes and approves their independent work, verifies their notebook/module/artifacts, and submits a PR. Review the [integration checklist](docs/integration_review.md) before manually merging. Do not merge teammate PRs automatically. A merge into `main` triggers the existing Streamlit deployment only if it tracks `main` and automatic redeployment is configured; this task has not inspected or changed those settings.
+
+## Using the integrated pages
+
+- **Package Scanner:** enter `ransomchain-test-hijacked-utils` for an offline simulated example, scan Latest, then choose a returned version and scan again. Other package names use public npm metadata, with local snapshot fallback.
+- **Endpoint Analysis:** choose the synthetic evaluation or calibration split and a host, then analyze. Alternatively upload a synthetic CSV/JSON matching [the Module 2 schema](docs/module2_schema.md).
+- **Overview:** session assessment counts and independent flagged results; no automatic host monitoring.
+- **Research and Performance:** choose Module 1 or Module 2 to view owner-provided offline results and limitations. The combined view remains pending.

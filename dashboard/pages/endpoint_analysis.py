@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 from pathlib import Path
@@ -13,10 +14,12 @@ from dashboard.components import (
     module_status_panel,
     page_intro,
     spec_by_key,
+    risk_score_value,
 )
 
 from modules.registry import inspect_module, call_module
 from modules import registry
+from dashboard.state import remember
 
 
 _SPEC = spec_by_key("module2")
@@ -24,10 +27,6 @@ _SPEC = spec_by_key("module2")
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 DATA_DIR = PROJECT_ROOT / "data" / "endpoint_logs"
-
-CONFIG_PATH = (
-    PROJECT_ROOT / "artifacts" / "module2_config.json"
-)
 
 MAX_UPLOAD_BYTES = 1_000_000
 
@@ -40,23 +39,11 @@ REQUIRED_COLUMNS = {
 }
 
 
-def load_sample_events():
-
-    files = [
-        DATA_DIR / "module2_calibration_events.csv",
-        DATA_DIR / "module2_evaluation_events.csv",
-    ]
-
-    frames = [
-        pd.read_csv(path)
-        for path in files
-        if path.is_file()
-    ]
-
-    if not frames:
-        return pd.DataFrame()
-
-    return pd.concat(frames, ignore_index=True)
+def load_sample_events(split="evaluation"):
+    if split not in ("calibration", "evaluation"):
+        raise ValueError("Unknown dataset split.")
+    path = DATA_DIR / f"module2_{split}_events.csv"
+    return pd.read_csv(path) if path.is_file() else pd.DataFrame()
 
 
 def validate_events(frame):
@@ -71,6 +58,8 @@ def validate_events(frame):
             f"Missing required columns: {sorted(missing)}"
         )
 
+    if len(frame) > 100_000:
+        raise ValueError("Dataset exceeds the 100,000-event dashboard limit.")
     frame = frame.copy()
 
     if frame[list(REQUIRED_COLUMNS)].isna().any().any():
@@ -85,7 +74,17 @@ def validate_events(frame):
     if frame["timestamp"].isna().any():
         raise ValueError("Dataset contains invalid timestamps.")
 
-    return frame.sort_values("timestamp")
+    for column in REQUIRED_COLUMNS - {"timestamp"}:
+        if not frame[column].map(lambda value: isinstance(value, str) and bool(value.strip())).all():
+            raise ValueError(f"{column} must contain nonempty strings.")
+    allowed_events = {"file_read", "file_write", "file_create", "file_rename"}
+    if not frame["event_type"].isin(allowed_events).all():
+        raise ValueError("Unsupported event_type. Use file_read, file_write, file_create, or file_rename.")
+    spans = frame.groupby("endpoint_id")["timestamp"].agg(["min", "max"])
+    if ((spans["max"] - spans["min"]) > pd.Timedelta(days=31)).any():
+        raise ValueError("Each host must cover at most 31 days per dashboard analysis.")
+    # Strip labels and other evaluation-only columns before inference.
+    return frame[["timestamp", "endpoint_id", "event_type", "path", "process"]].sort_values("timestamp")
 
 
 def render() -> None:
@@ -117,14 +116,18 @@ def render() -> None:
 
         if source == "Built-in synthetic dataset":
 
-            events = load_sample_events()
+            split = st.selectbox("Dataset split", ["evaluation", "calibration"], index=["evaluation", "calibration"].index(st.session_state.get("endpoint_split", "evaluation")))
+            st.session_state["endpoint_split"] = split
+            st.caption("Harmless synthetic telemetry. Calibration and held-out evaluation records are kept separate; this page does not recalibrate the detector.")
+            events = load_sample_events(split)
+            source_label = f"Built-in synthetic {split} dataset"
 
         else:
 
             upload = st.file_uploader(
                 "Endpoint log upload",
                 type=["csv", "json"],
-                help="Upload harmless synthetic telemetry only."
+                help="Upload harmless synthetic telemetry only. Files are held in Streamlit server memory, not saved to disk."
             )
 
             if upload is None:
@@ -142,6 +145,7 @@ def render() -> None:
             if not confirmed:
                 return
 
+            source_label = f"User-confirmed synthetic upload: {upload.name}"
             raw = upload.getvalue()
 
             if upload.name.lower().endswith(".csv"):
@@ -169,8 +173,10 @@ def render() -> None:
 
     endpoint_id = st.selectbox(
         "Endpoint or host",
-        hosts
+        hosts,
+        index=hosts.index(st.session_state.get("selected_endpoint")) if st.session_state.get("selected_endpoint") in hosts else 0,
     )
+    st.session_state["selected_endpoint"] = endpoint_id
 
     with st.expander("Dataset preview"):
 
@@ -185,46 +191,44 @@ def render() -> None:
         type="primary"
     )
 
-    if not analyze:
-        st.info("Select an endpoint and click Analyze endpoint.")
-        return
-
-    if not status.ready:
-        st.warning(status.user_message)
-        return
-
-    try:
-
-        with open(
-            registry.ARTIFACTS_DIR / _SPEC.config_filename,
-            "r"
-        ) as f:
-            config = json.load(f)
-
-        threshold = float(config["threshold"])
-
-        with st.spinner("Analyzing endpoint behavior..."):
-
-            module_result = call_module(
-                _SPEC,
-                endpoint_id=endpoint_id,
-                events=events
-            )
-
-        if not module_result.ok:
-            st.error(module_result.message)
+    fingerprint = hashlib.sha256(events.to_csv(index=False).encode()).hexdigest()
+    context = (source_label, endpoint_id, fingerprint)
+    if analyze:
+        if not status.ready:
+            st.warning(status.user_message)
+            return
+        st.session_state.pop("endpoint_assessment", None)
+        try:
+            config = json.loads((registry.ARTIFACTS_DIR / _SPEC.config_filename).read_text(encoding="utf-8"))
+            threshold = config["threshold"]
+            if risk_score_value(threshold) == "—":
+                raise ValueError("Threshold must be a finite number from 0 to 100.")
+            with st.spinner("Analyzing endpoint behavior..."):
+                module_result = call_module(_SPEC, endpoint_id=endpoint_id, events=events)
+            if not module_result.ok or module_result.payload is None:
+                st.error(module_result.message)
+                return
+            result = module_result.payload
+            if risk_score_value(result.get("risk_score")) == "—":
+                raise ValueError("Module 2 returned an invalid risk score.")
+            # Preserve the module payload, including its status, without rewriting it.
+            st.session_state["endpoint_assessment"] = (context, result, threshold)
+            remember("endpoint", f"{source_label}:{endpoint_id}", {
+                "result": result, "threshold": threshold, "source": source_label,
+                "flagged": result["risk_score"] >= threshold,
+            })
+        except Exception as exc:
+            st.error(f"Analysis failed: {exc}")
             return
 
-        result = module_result.payload
-
-        score = float(result["risk_score"])
-
-        suspicious = score >= threshold
-
-    except Exception as exc:
-
-        st.error(f"Analysis failed: {exc}")
+    saved = st.session_state.get("endpoint_assessment")
+    if not saved or saved[0] != context:
+        st.info("Select an endpoint and click Analyze endpoint.")
         return
+    _, result, threshold = saved
+    score = result["risk_score"]
+    suspicious = score >= threshold
+    st.caption(f"Source: {source_label}. Module-reported status: {result.get('status', 'unspecified')}.")
 
     st.divider()
 
@@ -244,7 +248,7 @@ def render() -> None:
 
     col3.metric(
         "Classification",
-        "Suspicious" if suspicious else "Benign"
+        "Above threshold" if suspicious else "Below threshold"
     )
 
     st.progress(

@@ -10,7 +10,7 @@ from dashboard.components import (
     page_intro,
     reserved_panel,
     spec_by_key,
-    unavailable_metrics,
+    risk_score_value,
 )
 from modules.registry import inspect_module
 
@@ -58,13 +58,18 @@ def render() -> None:
     elif correlate_clicked:
         st.info(inspect_module(spec_by_key("module3")).user_message)
 
-    unavailable_metrics(
-        [
-            ("Package risk score", "Returned by Module 1. Not calculated here."),
-            ("Endpoint risk score", "Returned by Module 2. Not calculated here."),
-            ("Correlated risk score", "Returned by Module 3. Not calculated here."),
-        ]
-    )
+    package = st.session_state.get("latest_package_result", {})
+    endpoint_record = st.session_state.get("latest_endpoint_result", {})
+    endpoint = endpoint_record.get("result", {})
+    columns = st.columns(3)
+    columns[0].metric("Package risk score", risk_score_value(package.get("risk_score")))
+    columns[1].metric("Endpoint risk score", risk_score_value(endpoint.get("risk_score")))
+    columns[2].metric("Correlated risk score", "—")
+    st.caption("Latest independent session assessments are shown for reference only. They are not linked to each other or to the selected scenario.")
+    if package:
+        st.write(f"Package: {package.get('package')} @ {package.get('version')} · {package.get('metadata', {}).get('source', 'Unspecified source')}")
+    if endpoint:
+        st.write(f"Endpoint: {endpoint.get('endpoint_id')} · {endpoint_record.get('source')}")
 
     st.subheader("Installation records")
     empty_table(

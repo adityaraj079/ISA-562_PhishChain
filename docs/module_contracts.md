@@ -1,8 +1,12 @@
 # Dashboard integration assumptions and module contracts
 
+**Current status (2026-11-30):** Modules 1 and 2 are implemented and integrated from teammate PRs. Their authoritative actual interfaces are [Module 1's contract](module1_supply_chain.md) and [Module 2's schema](module2_schema.md); see [runtime integration and known discrepancies](module12_integration.md). Module 3 remains absent. Historical provisional notes below are retained for comparison and do not override these delivered contracts.
+
+Module 1 uses `assess_package(package_name, version, config)` and returns its documented error/source/version fields. Module 2 uses `assess_endpoint(endpoint_id, events, config)` with the five-column synthetic-event DataFrame, and the dashboard applies its configured threshold. Neither module is trained by Streamlit.
+
 The Markdown files in `prompts/` are the authoritative development specifications. They fix ownership, module/config filenames, notebooks, and responsibilities, but do not define callable signatures or serialized dataset schemas. The signatures and field names below describe the existing dashboard adapter assumptions, pending teammate agreement; they are not new requirements imposed on teammate implementations. See [integration_review.md](integration_review.md) for discrepancies and the manual integration checklist.
 
-No teammate implementation is assumed complete. These notes describe the future Python modules. The functions are not implemented in this repository. The dashboard loads a module only when the file, the callable, and a calibrated JSON config are all present. Until then every page reports **Module not integrated** and continues to run.
+The following original assumptions predate the delivered Modules 1 and 2; only Module 3 still awaits implementation. Module 3 remains unimplemented; Modules 1 and 2 now follow their delivered contracts linked above. The dashboard loads a module only when the file, the callable, and a calibrated JSON config are all present. Until then every page reports **Module not integrated** and continues to run.
 
 Training and parameter calibration stay offline. The Streamlit process only reads the finished config and calls the function.
 
@@ -66,7 +70,7 @@ Conceptual output:
 - `timeseries`: timestamps paired with an activity count for the file-activity chart.
 - `events`: rows that support the score.
 
-The current scaffold previews uploads only. Even when the module is available, execution remains pending until endpoint inventory, validated event parsing, and full output rendering are connected in `dashboard/pages/endpoint_analysis.py`. Uploads are held in Streamlit server memory, not saved to disk.
+Module 2 now receives validated synthetic events and a selected endpoint from `dashboard/pages/endpoint_analysis.py`. The page renders its scores, indicators, timeline, and supporting events. Uploads are held in Streamlit server memory, not saved to disk.
 
 ## Module 3 — `correlate`
 

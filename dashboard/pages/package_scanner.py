@@ -2,14 +2,16 @@
 
 from __future__ import annotations
 
+import json
 import re
 
 import streamlit as st
 
 from dashboard.components import module_status_panel, page_intro, reserved_panel, risk_score_value, spec_by_key
 from modules.registry import call_module, inspect_module
+from dashboard.state import remember
 
-_PACKAGE_NAME = re.compile(r"^[A-Za-z0-9._@/-]{1,214}$")
+_PACKAGE_NAME = re.compile(r"^(?:@[a-z0-9][a-z0-9._~-]*/)?[a-z0-9][a-z0-9._~-]*$")
 _SPEC = spec_by_key("module1")
 
 
@@ -23,36 +25,48 @@ def render() -> None:
     status = inspect_module(_SPEC)
     module_status_panel(status)
 
-    with st.form("package_scan"):
-        package_name = st.text_input(
-            "npm package name",
-            placeholder="example-package",
-            help="The name is kept in this session. The scaffold does not install it.",
-        )
-        st.selectbox(
-            "Package version",
-            ["Versions appear after Module 1 is integrated"],
-            disabled=True,
-            help="The version list will come from the supply-chain module.",
-        )
-        submitted = st.form_submit_button("Scan Package", type="primary")
+    if "package_name" not in st.session_state:
+        st.session_state["package_name"] = st.session_state.get("package_scan_result", {}).get("package", "")
+    package_name = st.text_input(
+        "npm package name", key="package_name",
+        placeholder="ransomchain-test-hijacked-utils",
+        help="Reads metadata only. No package is installed or executed.",
+    ).strip()
+    previous = st.session_state.get("package_scan_result", {})
+    same_package = previous.get("package") == package_name
+    versions = previous.get("metadata", {}).get("available_versions", []) if same_package else []
+    version = st.selectbox(
+        "Package version", ["Latest"] + list(reversed(versions)),
+        key=f"package_version_{package_name}",
+        help="Scan Latest once to discover up to 50 recent versions from Module 1.",
+    )
+    st.caption("Try ransomchain-test-hijacked-utils for a local simulated fixture. Other names use public npm metadata, with local snapshots as fallback.")
+    submitted = st.button("Scan Package", type="primary")
+    if submitted:
+        if not _PACKAGE_NAME.fullmatch(package_name) or len(package_name) > 214:
+            st.warning("Enter a valid lowercase npm name, optionally @scope/name (maximum 214 characters).")
+            return
+        with st.spinner("Assessing package metadata..."):
+            response = call_module(_SPEC, package_name=package_name, version=None if version == "Latest" else version)
+        if not response.ok or response.payload is None:
+            st.info(response.message)
+            _placeholders()
+            return
+        payload = response.payload
+        st.session_state["package_scan_result"] = payload
+        if not payload.get("error") and risk_score_value(payload.get("risk_score")) != "—":
+            remember("package", f"{payload.get('package')}@{payload.get('version')}", payload)
+        st.rerun()
 
-    if not submitted:
+    payload = st.session_state.get("package_scan_result", {})
+    if payload.get("package") != package_name:
         _placeholders()
         return
-
-    if not _PACKAGE_NAME.fullmatch(package_name.strip()):
-        st.warning("Enter a package name using letters, numbers, and . _ @ / - only.")
-        _placeholders()
+    if payload.get("error"):
+        st.error(str(payload["error"]))
         return
-
-    result = call_module(_SPEC, package_name=package_name.strip(), version=None)
-    if not result.ok or result.payload is None:
-        st.info(result.message)
-        _placeholders()
-        return
-
-    _render_payload(package_name.strip(), result.payload)
+    st.caption(f"Last completed assessment: {payload.get('package')} @ {payload.get('version')}. Click Scan Package to assess a different selection.")
+    _render_payload(package_name, payload)
 
 
 def _placeholders() -> None:
@@ -84,6 +98,13 @@ def _render_payload(package_name: str, payload: dict) -> None:
     if risk_score_value(score) == "—":
         st.warning("Module 1 did not return a finite risk score between 0 and 100.")
     st.caption(f"Module output for {package_name}. This value was returned by Module 1.")
+    metadata = payload.get("metadata", {})
+    st.info("Simulated metadata — harmless local fixture." if metadata.get("simulated") else f"Real public metadata — {metadata.get('source', 'source unspecified')}.")
+    st.write(f"Risk level: {payload.get('risk_level', 'Unavailable')} · Threshold: {payload.get('threshold', 'Unavailable')}")
+    if metadata.get("missing_features"):
+        st.warning("Missing metadata features: " + ", ".join(metadata["missing_features"]) + ". Missing features contribute zero; this is not evidence of safety.")
+    st.caption(str(payload.get("disclaimer", "Suspicious metadata is not proof of malware.")))
+    st.download_button("Download package assessment", json.dumps(payload, indent=2), file_name="package_assessment.json", mime="application/json")
     indicators = payload.get("indicators")
     metadata = payload.get("metadata")
     actions = payload.get("recommended_actions")

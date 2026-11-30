@@ -28,6 +28,10 @@ def render() -> None:
         "Research and Performance",
         "Reserved space for measured results exported by the offline evaluation workflow.",
     )
+    scope = st.selectbox("Evaluation scope", ["Combined framework (Module 3 pending)", "Module 1", "Module 2"])
+    if scope != "Combined framework (Module 3 pending)":
+        _module_evaluation(scope)
+        return
     st.info(
         "This page does not compute precision, recall, confusion matrices, timing, or memory. "
         "Those values appear only when `results/evaluation_summary.json` is supplied."
@@ -128,3 +132,45 @@ def _comparison_chart(title: str, values: object, y_title: str) -> None:
     )
     st.plotly_chart(figure, width="stretch")
     st.caption("Values were read from the offline artifact.")
+
+
+def _module_evaluation(scope: str) -> None:
+    filename = "module1_evaluation.json" if scope == "Module 1" else "module2_evaluation_summary.json"
+    path = PROJECT_ROOT / "results" / filename
+    try:
+        summary = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(summary, dict):
+            raise ValueError("Expected a JSON object")
+        metrics = summary["heldout"]["detector"] if scope == "Module 1" else summary["metrics"]
+        if not isinstance(metrics, dict):
+            raise ValueError("Expected metric fields")
+    except (OSError, ValueError, KeyError, TypeError):
+        st.warning(f"Evaluation artifact missing or invalid: results/{filename}")
+        return
+    st.caption(f"Owner-provided offline results: results/{filename}. These are not live measurements or a combined-framework evaluation.")
+    if scope == "Module 1":
+        st.warning("Evaluation mixes real public metadata with simulated positive releases. These figures are not real-world malware detection rates.")
+    else:
+        st.warning("Synthetic telemetry only; six held-out endpoints. Grouped cross-validation was not performed. Do not compare directly with Module 1's different dataset.")
+    columns = st.columns(4)
+    for column, (key, label) in zip(columns, METRIC_FIELDS):
+        value = metrics.get(key)
+        valid = type(value) in (int, float) and 0 <= value <= 1
+        column.metric(label, f"{value:.3f}" if valid else "—")
+    st.subheader("Confusion matrix")
+    st.json(summary.get("confusion_matrix_detector" if scope == "Module 1" else "confusion_matrix", {}))
+    if scope == "Module 1":
+        st.subheader("Standalone baselines — Module 1 dataset only")
+        st.dataframe(pd.DataFrame(summary["heldout"]).T, width="stretch")
+        st.subheader("Scenario-level results")
+        st.dataframe(pd.DataFrame(summary.get("heldout_per_scenario", [])), hide_index=True, width="stretch")
+        st.subheader("Offline execution time and memory")
+        st.caption("Module 1's original units: ms_per_assessment and peak_kib. No Module 2 or combined measurements are inferred.")
+        st.dataframe(pd.DataFrame(summary.get("performance", {}).get("per_assessment", [])), hide_index=True, width="stretch")
+        with st.expander("Evaluation dataset and environment"):
+            st.json({"dataset": summary.get("dataset"), "environment": summary.get("environment")})
+    else:
+        st.subheader("Reported limitations")
+        for limitation in summary.get("limitations", []):
+            st.write(f"- {limitation}")
+        st.info("Execution time, memory, and G1–G5 comparison results are not supplied by this artifact.")
