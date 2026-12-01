@@ -1,0 +1,101 @@
+scenario_id,group,template_group,ground_truth,package_prediction,endpoint_prediction,correlation_prediction,combined_score,assessment,fold,selected_window_threshold
+RC-001-G1,G1,nanoid,1,1,1,1,54.3724,Correlated threat signal (not proof of causation),1,50.08
+RC-001-G2,G2,nanoid,0,0,0,0,,No alert at configured thresholds,1,50.08
+RC-001-G3,G3,nanoid,0,0,1,0,,Behavior-only alert,1,50.08
+RC-001-G4,G4,nanoid,0,0,0,0,,No alert at configured thresholds,1,50.08
+RC-001-G5,G5,nanoid,0,1,1,0,,Both signals present; correlation not established,1,50.08
+RC-007-G1,G1,socks,1,1,1,1,46.1713,Correlated threat signal (not proof of causation),1,50.08
+RC-007-G2,G2,socks,0,1,0,0,,Package-only alert,1,50.08
+RC-007-G3,G3,socks,0,0,1,0,,Behavior-only alert,1,50.08
+RC-007-G4,G4,socks,0,0,0,0,,No alert at configured thresholds,1,50.08
+RC-007-G5,G5,socks,0,1,1,0,,Both signals present; correlation not established,1,50.08
+RC-008-G1,G1,prop-types,1,1,1,1,49.9263,Correlated threat signal (not proof of causation),1,50.08
+RC-008-G2,G2,prop-types,0,1,0,0,,Package-only alert,1,50.08
+RC-008-G3,G3,prop-types,0,0,1,0,,Behavior-only alert,1,50.08
+RC-008-G4,G4,prop-types,0,0,0,0,,No alert at configured thresholds,1,50.08
+RC-008-G5,G5,prop-types,0,1,1,0,,Both signals present; correlation not established,1,50.08
+RC-013-G1,G1,helmet,1,1,1,1,48.6572,Correlated threat signal (not proof of causation),1,50.08
+RC-013-G2,G2,helmet,0,0,0,0,,No alert at configured thresholds,1,50.08
+RC-013-G3,G3,helmet,0,0,1,0,,Behavior-only alert,1,50.08
+RC-013-G4,G4,helmet,0,0,1,0,,Behavior-only alert,1,50.08
+RC-013-G5,G5,helmet,0,1,1,0,,Both signals present; correlation not established,1,50.08
+RC-002-G1,G1,debug,1,1,1,1,45.1026,Correlated threat signal (not proof of causation),2,50.08
+RC-002-G2,G2,debug,0,1,0,0,,Package-only alert,2,50.08
+RC-002-G3,G3,debug,0,0,0,0,,No alert at configured thresholds,2,50.08
+RC-002-G4,G4,debug,0,0,0,0,,No alert at configured thresholds,2,50.08
+RC-002-G5,G5,debug,0,1,1,0,,Both signals present; correlation not established,2,50.08
+RC-003-G1,G1,chalk,1,1,1,1,45.1565,Correlated threat signal (not proof of causation),2,50.08
+RC-003-G2,G2,chalk,0,1,0,0,,Package-only alert,2,50.08
+RC-003-G3,G3,chalk,0,0,1,0,,Behavior-only alert,2,50.08
+RC-003-G4,G4,chalk,0,0,0,0,,No alert at configured thresholds,2,50.08
+RC-003-G5,G5,chalk,0,1,1,0,,Both signals present; correlation not established,2,50.08
+RC-011-G1,G1,glob,1,1,1,1,47.0505,Correlated threat signal (not proof of causation),2,50.08
+RC-011-G2,G2,glob,0,1,0,0,,Package-only alert,2,50.08
+RC-011-G3,G3,glob,0,0,1,0,,Behavior-only alert,2,50.08
+RC-011-G4,G4,glob,0,0,0,0,,No alert at configured thresholds,2,50.08
+RC-011-G5,G5,glob,0,1,0,0,,Package-only alert,2,50.08
+RC-020-G1,G1,finalhandler,1,1,1,1,42.9816,Correlated threat signal (not proof of causation),2,50.08
+RC-020-G2,G2,finalhandler,0,1,0,0,,Package-only alert,2,50.08
+RC-020-G3,G3,finalhandler,0,0,1,0,,Behavior-only alert,2,50.08
+RC-020-G4,G4,finalhandler,0,0,0,0,,No alert at configured thresholds,2,50.08
+RC-020-G5,G5,finalhandler,0,0,1,0,,Behavior-only alert,2,50.08
+RC-004-G1,G1,graceful-fs,1,1,1,1,50.3462,Correlated threat signal (not proof of causation),3,50.08
+RC-004-G2,G2,graceful-fs,0,0,0,0,,No alert at configured thresholds,3,50.08
+RC-004-G3,G3,graceful-fs,0,0,1,0,,Behavior-only alert,3,50.08
+RC-004-G4,G4,graceful-fs,0,0,0,0,,No alert at configured thresholds,3,50.08
+RC-004-G5,G5,graceful-fs,0,1,0,0,,Package-only alert,3,50.08
+RC-006-G1,G1,ms,1,1,1,1,52.3192,Correlated threat signal (not proof of causation),3,50.08
+RC-006-G2,G2,ms,0,1,0,0,,Package-only alert,3,50.08
+RC-006-G3,G3,ms,0,0,0,0,,No alert at configured thresholds,3,50.08
+RC-006-G4,G4,ms,0,0,0,0,,No alert at configured thresholds,3,50.08
+RC-006-G5,G5,ms,0,1,1,0,,Both signals present; correlation not established,3,50.08
+RC-012-G1,G1,handlebars,1,1,0,0,,Package-only alert,3,50.08
+RC-012-G2,G2,handlebars,0,1,0,0,,Package-only alert,3,50.08
+RC-012-G3,G3,handlebars,0,0,1,0,,Behavior-only alert,3,50.08
+RC-012-G4,G4,handlebars,0,0,0,0,,No alert at configured thresholds,3,50.08
+RC-012-G5,G5,handlebars,0,1,1,0,,Both signals present; correlation not established,3,50.08
+RC-018-G1,G1,ansi-styles,1,1,1,1,45.3786,Correlated threat signal (not proof of causation),3,50.08
+RC-018-G2,G2,ansi-styles,0,1,0,0,,Package-only alert,3,50.08
+RC-018-G3,G3,ansi-styles,0,0,1,0,,Behavior-only alert,3,50.08
+RC-018-G4,G4,ansi-styles,0,0,1,0,,Behavior-only alert,3,50.08
+RC-018-G5,G5,ansi-styles,0,1,1,0,,Both signals present; correlation not established,3,50.08
+RC-005-G1,G1,string-width,1,1,1,1,46.6559,Correlated threat signal (not proof of causation),4,50.08
+RC-005-G2,G2,string-width,0,1,0,0,,Package-only alert,4,50.08
+RC-005-G3,G3,string-width,0,0,1,0,,Behavior-only alert,4,50.08
+RC-005-G4,G4,string-width,0,0,0,0,,No alert at configured thresholds,4,50.08
+RC-005-G5,G5,string-width,0,1,1,0,,Both signals present; correlation not established,4,50.08
+RC-009-G1,G1,yargs-parser,1,1,0,0,,Package-only alert,4,50.08
+RC-009-G2,G2,yargs-parser,0,1,0,0,,Package-only alert,4,50.08
+RC-009-G3,G3,yargs-parser,0,0,1,0,,Behavior-only alert,4,50.08
+RC-009-G4,G4,yargs-parser,0,0,0,0,,No alert at configured thresholds,4,50.08
+RC-009-G5,G5,yargs-parser,0,1,1,0,,Both signals present; correlation not established,4,50.08
+RC-014-G1,G1,axios,1,1,1,1,48.4604,Correlated threat signal (not proof of causation),4,50.08
+RC-014-G2,G2,axios,0,1,0,0,,Package-only alert,4,50.08
+RC-014-G3,G3,axios,0,0,1,0,,Behavior-only alert,4,50.08
+RC-014-G4,G4,axios,0,0,0,0,,No alert at configured thresholds,4,50.08
+RC-014-G5,G5,axios,0,1,1,0,,Both signals present; correlation not established,4,50.08
+RC-015-G1,G1,rc,1,1,1,1,48.9764,Correlated threat signal (not proof of causation),4,50.08
+RC-015-G2,G2,rc,0,1,0,0,,Package-only alert,4,50.08
+RC-015-G3,G3,rc,0,0,1,0,,Behavior-only alert,4,50.08
+RC-015-G4,G4,rc,0,0,0,0,,No alert at configured thresholds,4,50.08
+RC-015-G5,G5,rc,0,1,1,0,,Both signals present; correlation not established,4,50.08
+RC-010-G1,G1,colors,1,1,1,1,43.9364,Correlated threat signal (not proof of causation),5,50.08
+RC-010-G2,G2,colors,0,0,0,0,,No alert at configured thresholds,5,50.08
+RC-010-G3,G3,colors,0,0,1,0,,Behavior-only alert,5,50.08
+RC-010-G4,G4,colors,0,0,0,0,,No alert at configured thresholds,5,50.08
+RC-010-G5,G5,colors,0,1,1,0,,Both signals present; correlation not established,5,50.08
+RC-016-G1,G1,husky,1,1,1,1,52.5116,Correlated threat signal (not proof of causation),5,50.08
+RC-016-G2,G2,husky,0,1,0,0,,Package-only alert,5,50.08
+RC-016-G3,G3,husky,0,0,1,0,,Behavior-only alert,5,50.08
+RC-016-G4,G4,husky,0,0,0,0,,No alert at configured thresholds,5,50.08
+RC-016-G5,G5,husky,0,1,1,0,,Both signals present; correlation not established,5,50.08
+RC-017-G1,G1,picocolors,1,1,1,1,49.6442,Correlated threat signal (not proof of causation),5,50.08
+RC-017-G2,G2,picocolors,0,1,0,0,,Package-only alert,5,50.08
+RC-017-G3,G3,picocolors,0,0,1,0,,Behavior-only alert,5,50.08
+RC-017-G4,G4,picocolors,0,0,0,0,,No alert at configured thresholds,5,50.08
+RC-017-G5,G5,picocolors,0,1,1,0,,Both signals present; correlation not established,5,50.08
+RC-019-G1,G1,kleur,1,1,1,1,49.0894,Correlated threat signal (not proof of causation),5,50.08
+RC-019-G2,G2,kleur,0,0,0,0,,No alert at configured thresholds,5,50.08
+RC-019-G3,G3,kleur,0,0,1,0,,Behavior-only alert,5,50.08
+RC-019-G4,G4,kleur,0,0,0,0,,No alert at configured thresholds,5,50.08
+RC-019-G5,G5,kleur,0,1,1,0,,Both signals present; correlation not established,5,50.08

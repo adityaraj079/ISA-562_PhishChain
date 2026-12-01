@@ -1,0 +1,3 @@
+scenario_id,group,template_group,ground_truth,package_prediction,endpoint_prediction,correlation_prediction,combined_score,assessment,fold,selected_window_threshold,package_score,endpoint_score
+RC-012-G1,G1,handlebars,1,1,0,0,,Package-only alert,3,50.08,44.34490002728397,47.91
+RC-009-G1,G1,yargs-parser,1,1,0,0,,Package-only alert,4,50.08,34.83127602292535,49.77

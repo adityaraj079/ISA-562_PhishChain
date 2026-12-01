@@ -1,0 +1,6 @@
+group,total,ground_truth,package_alerts,endpoint_alerts,correlated_alerts,package_alerts_rate,endpoint_alerts_rate,correlated_alerts_rate
+G1,20,20,20,18,18,1.0,0.9,0.9
+G2,20,0,15,0,0,0.75,0.0,0.0
+G3,20,0,0,18,0,0.0,0.9,0.0
+G4,20,0,0,2,0,0.0,0.1,0.0
+G5,20,0,19,18,0,0.95,0.9,0.0
