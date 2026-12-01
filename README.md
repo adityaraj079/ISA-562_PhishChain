@@ -38,7 +38,7 @@ The app uses paths relative to the repository root. Start it from that root so S
 4. Dependencies are read from `requirements.txt`. Under **Advanced settings → Python version**, select **3.11**. `runtime.txt` is only a project runtime note; it does not select Cloud's interpreter. See the [official deployment instructions](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
 5. Deploy. The scaffold has no required secrets, so the Cloud secrets dialog can stay empty.
 
-Cloud reads the theme from `.streamlit/config.toml`.
+Cloud reads the light theme from `.streamlit/config.toml`. The workspace opens with task shortcuts and shows assessment results only after a user runs an analysis. Technical details are available in expandable sections rather than the primary workflow.
 
 ## Environment variables
 
@@ -98,7 +98,7 @@ Each owner synchronizes with `main`, completes and approves their independent wo
 ## Using the integrated pages
 
 - **Package Scanner:** enter `ransomchain-test-hijacked-utils` for an offline simulated example, scan Latest, then choose a returned version and scan again. Other package names use public npm metadata, with local snapshot fallback.
-- **Endpoint Analysis:** choose the synthetic evaluation or calibration split and a host, then analyze. Alternatively upload a synthetic CSV/JSON matching [the Module 2 schema](docs/module2_schema.md).
+- **Endpoint Analysis:** upload a synthetic CSV/JSON matching [the Module 2 schema](docs/module2_schema.md), then choose a host and analyze. For a demonstration, explicitly select Built-in synthetic dataset and choose the evaluation or calibration split.
 - **Overview:** session assessment counts and independent flagged results; no automatic host monitoring.
-- **Incident Investigation:** select a provided G1–G5 scenario instance and run all three modules, or select session assessments and upload synthetic installation records.
+- **Incident Investigation:** select your session assessments and upload synthetic installation records. Provided scenarios is an opt-in demonstration mode for the supplied G1–G5 cases. No unrelated scores or empty result tables are shown before an investigation.
 - **Research and Performance:** choose Combined framework, Module 1, or Module 2. The combined view compares three approaches on the same controlled dataset and displays the owner's offline metrics and limitations.

@@ -1,4 +1,4 @@
-"""RansomChain Streamlit entry point: integrated Modules 1, 2, and 3.
+"""RansomChain light workspace: package checks, endpoint analysis, and investigations.
 
 Launch locally with:
 

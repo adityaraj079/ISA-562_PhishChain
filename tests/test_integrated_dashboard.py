@@ -16,6 +16,8 @@ def open_page(name):
     app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
     app.sidebar.radio[0].set_value(name).run()
     assert not app.exception
+    if name == "Endpoint Analysis":
+        next(r for r in app.radio if r.label == "Data source").set_value("Built-in synthetic dataset").run()
     return app
 
 
@@ -25,7 +27,7 @@ def test_package_versions_and_result_survive_navigation():
     app.button[0].click().run()
     assert not app.exception
     assert "1.0.0" in app.selectbox[0].options
-    assert any("Simulated metadata" in item.value for item in app.info)
+    assert any("Simulated metadata" in item.value for item in app.caption)
     app.selectbox[0].set_value("1.0.0").run()
     app.button[0].click().run()
     assert app.session_state["latest_package_result"]["version"] == "1.0.0"
@@ -34,7 +36,7 @@ def test_package_versions_and_result_survive_navigation():
     app.sidebar.radio[0].set_value("Package Scanner").run()
     assert not app.exception
     assert app.text_input[0].value == "ransomchain-test-hijacked-utils"
-    assert any("1.0.0" in item.value for item in app.caption)
+    assert any("1.0.0" in item.value for item in app.subheader)
 
 
 def test_package_module_errors_are_visible_without_network():
@@ -57,8 +59,7 @@ def test_endpoint_assessment_and_download_reruns():
     app.run()
     assert any(metric.label == "Behavioral risk score" for metric in app.metric)
     app.sidebar.radio[0].set_value("Incident Investigation").run()
-    assert app.metric[1].value != "—"
-    assert app.metric[2].value == "—"
+    assert not app.metric  # No unrelated session scores are presented as an investigation.
     app.sidebar.radio[0].set_value("Endpoint Analysis").run()
     assert not app.exception
     assert any(metric.label == "Behavioral risk score" for metric in app.metric)
@@ -94,3 +95,22 @@ def test_endpoint_saved_evaluation_is_reproduced():
     for _, row in expected.iterrows():
         result = assess_endpoint(row["endpoint_id"], events, config)
         assert result["risk_score"] == pytest.approx(row["risk_score"], abs=0.01)
+
+
+def test_first_visit_has_actions_instead_of_placeholder_results():
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    assert not app.metric and not app.dataframe
+    next(button for button in app.button if button.label == "Open scanner").click().run()
+    assert app.sidebar.radio[0].value == "Package Scanner"
+    assert not app.exception and not app.metric
+    assert not any("Reserved" in item.value for item in app.markdown)
+
+
+def test_demos_are_opt_in_and_do_not_create_initial_findings():
+    app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
+    app.sidebar.radio[0].set_value("Endpoint Analysis").run()
+    assert next(r for r in app.radio if r.label == "Data source").value == "Upload synthetic dataset"
+    assert not app.metric and not app.dataframe
+    app.sidebar.radio[0].set_value("Incident Investigation").run()
+    assert next(r for r in app.radio if r.label == "Investigation inputs").value == "Session assessments"
+    assert not app.metric and not app.dataframe

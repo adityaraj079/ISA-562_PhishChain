@@ -60,6 +60,10 @@ def _open(page: str) -> AppTest:
     if page != "Overview":
         at.sidebar.radio[0].set_value(page).run()
     assert not at.exception
+    if page == "Endpoint Analysis":
+        next(r for r in at.radio if r.label == "Data source").set_value("Built-in synthetic dataset").run()
+    if page == "Incident Investigation":
+        next(r for r in at.radio if r.label == "Investigation inputs").set_value("Provided scenarios").run()
     return at
 
 

@@ -1,15 +1,13 @@
-"""Shared layout pieces for placeholder dashboard sections."""
+"""Shared navigation, page headings, and service availability messages."""
 
 from __future__ import annotations
 
 import html
 import math
 
-import pandas as pd
-import plotly.graph_objects as go
 import streamlit as st
 
-from modules.registry import MODULE_SPECS, ModuleSpec, ModuleStatus, integration_snapshot
+from modules.registry import MODULE_SPECS, ModuleSpec, ModuleStatus
 
 UNAVAILABLE = "—"
 NOT_MEASURED = "Not measured"
@@ -22,24 +20,21 @@ def risk_score_value(value: object) -> int | float | str:
     return UNAVAILABLE
 
 
+def navigate(page: str) -> None:
+    st.session_state["navigation"] = page
+
+
 def render_sidebar(page_names: list[str]) -> str:
-    status = integration_snapshot()
     with st.sidebar:
         st.markdown('<div class="rc-brand">RansomChain</div>', unsafe_allow_html=True)
-        st.caption("ISA 562 · George Mason University")
+        st.caption("Supply-chain security workspace")
         st.divider()
-        selected = st.radio("Navigate", page_names)
+        selected = st.radio("Navigate", page_names, key="navigation", label_visibility="collapsed")
         st.divider()
-        st.markdown("**Module status**")
-        for item in status:
-            if item.ready:
-                st.success(f"{item.spec.title}: ready")
-            else:
-                st.info(f"{item.spec.title}: not integrated")
-        st.caption(
-            "Detection runs only after each module and its calibrated config are present. "
-            "This scaffold does not train models or invent scores."
-        )
+        st.caption("Your assessments stay in this session.")
+        with st.expander("About this workspace"):
+            st.write("Review npm metadata, analyze synthetic endpoint activity, and investigate related signals.")
+            st.caption("Research prototype · ISA 562, George Mason University. Risk signals are not proof of malware. Endpoint and installation data must be synthetic.")
     return selected
 
 
@@ -49,67 +44,15 @@ def page_intro(kicker: str, title: str, subtitle: str) -> None:
     st.markdown(f'<div class="rc-subtitle">{html.escape(subtitle)}</div>', unsafe_allow_html=True)
 
 
-def unavailable_metrics(items: list[tuple[str, str]]) -> None:
-    columns = st.columns(len(items))
-    for column, (label, help_text) in zip(columns, items):
-        column.metric(label, UNAVAILABLE, help=help_text)
-
-
-def reserved_panel(title: str, body: str) -> None:
-    with st.container(border=True):
-        st.subheader(title)
-        st.markdown(f'<p class="rc-note">{html.escape(body)}</p>', unsafe_allow_html=True)
-
-
 def module_status_panel(status: ModuleStatus) -> None:
-    with st.container(border=True):
-        st.markdown(f"**{status.spec.title}** · {status.spec.owner}")
-        if status.ready:
-            st.success(status.user_message)
-        else:
-            st.info(status.user_message)
-        config_label = "found" if status.config_present else "not found"
-        readable = "readable" if status.config_readable else "not readable"
-        st.caption(
-            f"Expected module: `{status.spec.import_name}` · "
-            f"entrypoint `{status.spec.entrypoint}` · "
-            f"config `artifacts/{status.spec.config_filename}` ({config_label}, {readable})"
-        )
-
-
-def empty_table(columns: list[str], caption: str) -> None:
-    frame = pd.DataFrame(columns=columns)
-    st.dataframe(frame, width="stretch", hide_index=True)
-    st.caption(caption)
-
-
-def empty_figure(message: str) -> go.Figure:
-    figure = go.Figure()
-    figure.update_layout(
-        template="plotly_dark",
-        paper_bgcolor="rgba(0,0,0,0)",
-        plot_bgcolor="rgba(0,0,0,0)",
-        height=340,
-        margin=dict(l=24, r=24, t=36, b=24),
-        xaxis={"visible": False},
-        yaxis={"visible": False},
-        annotations=[
-            {
-                "text": message,
-                "showarrow": False,
-                "font": {"size": 15, "color": "#9AABC4"},
-                "xref": "paper",
-                "yref": "paper",
-                "x": 0.5,
-                "y": 0.5,
-            }
-        ],
-    )
-    return figure
+    if not status.ready:
+        st.warning(f"{status.spec.title} is currently unavailable. Module not integrated.")
+        with st.expander("Service details"):
+            st.caption(status.user_message)
 
 
 def show_chart(message: str) -> None:
-    st.plotly_chart(empty_figure(message), width="stretch")
+    st.caption(message)
 
 
 def spec_by_key(key: str) -> ModuleSpec:

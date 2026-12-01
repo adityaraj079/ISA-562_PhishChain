@@ -1,4 +1,4 @@
-"""Incident investigation scaffold for the five planned scenario groups."""
+"""Investigate session evidence or opt into supplied demonstration cases."""
 
 from __future__ import annotations
 
@@ -13,10 +13,8 @@ from dashboard.correlation import manifest, run_case, validate_installations
 from dashboard.state import records, remember
 
 from dashboard.components import (
-    empty_table,
     module_status_panel,
     page_intro,
-    reserved_panel,
     spec_by_key,
     risk_score_value,
 )
@@ -49,20 +47,21 @@ SCENARIOS = {
 
 
 def render() -> None:
-    page_intro("Modules 1–3", "Incident Investigation",
-               "Correlate package and endpoint evidence using synthetic installation records.")
+    page_intro("Investigation", "Incident Investigation",
+               "Check whether package and endpoint signals share an installation history.")
     statuses = [inspect_module(spec) for spec in _SPECS]
     for status in statuses:
         module_status_panel(status)
-    groups = list(SCENARIOS)
-    scenario = st.selectbox("Scenario", groups, index=groups.index(st.session_state.get("incident_group", groups[0])))
-    st.session_state["incident_group"] = scenario
-    st.caption(SCENARIOS[scenario])
-    st.caption("Scenario groups filter supplied evidence only. Labels and ground truth are never used to decide the result. Association is not proof of causation.")
-    mode = st.radio("Investigation inputs", ["Provided scenarios", "Session assessments"], horizontal=True)
+    modes = ["Session assessments", "Provided scenarios"]
+    mode = st.radio("Investigation inputs", modes, horizontal=True, index=modes.index(st.session_state.get("investigation_mode", modes[0])))
+    st.session_state["investigation_mode"] = mode
     context = None
     inputs = None
     if mode == "Provided scenarios":
+        st.caption("Demo cases · Endpoint activity and installation records are synthetic. Scenario labels describe the study design, not the detector's verdict.")
+        groups = list(SCENARIOS)
+        scenario = st.selectbox("Scenario", groups, index=groups.index(st.session_state.get("incident_group", groups[0])))
+        st.session_state["incident_group"] = scenario
         try:
             cases = manifest()
             ids = cases.loc[cases.scenario_id.str.endswith("-" + scenario[:2]), "scenario_id"].tolist()
@@ -71,8 +70,8 @@ def render() -> None:
                 context = st.selectbox("Scenario instance", ids, index=ids.index(previous) if previous in ids else 0)
                 st.session_state["incident_case"] = context
                 selected = cases.loc[cases.scenario_id == context].iloc[0]
-                st.info(f"Package metadata: {selected.provenance}. Endpoint events and installations: synthetic. Experiment dates are simulated, not a live incident history.")
-                st.caption("Running this case executes the three modules on committed evidence with deployment configs; it does not replay saved predictions or refit models.")
+                st.caption(f"{selected.package} @ {selected.version} · {selected.provenance.capitalize()} package metadata · Synthetic experiment dates")
+
         except (OSError, ValueError, KeyError) as exc:
             st.info(f"Scenario data unavailable: {exc}")
     else:
@@ -91,11 +90,13 @@ def render() -> None:
                     installations = validate_installations(frame)
                     inputs = (packages[pi], endpoints[ei]["result"], installations.to_dict("records"))
                     context = "session:" + hashlib.sha256(json.dumps(inputs, sort_keys=True).encode()).hexdigest()
-                    st.dataframe(installations, hide_index=True, width="stretch")
+                    with st.expander("Preview installation records"):
+                        st.dataframe(installations, hide_index=True, width="stretch")
                 except (ValueError, TypeError, OSError) as exc:
                     st.error(f"Invalid installation records: {exc}")
         else:
-            st.info("Complete a package scan and an endpoint assessment first, then supply their synthetic installation evidence.")
+            st.info("Start with a package scan and an endpoint assessment. Then return here to upload the matching synthetic installation records.")
+            st.caption("Want to try an investigation first? Select Provided scenarios for labeled demo cases.")
 
     if st.button("Run correlation", type="primary"):
         if not all(status.ready for status in statuses):
@@ -121,18 +122,15 @@ def render() -> None:
     saved = st.session_state.get("correlation_display")
     if saved and saved["context"] == context:
         _render_result(saved)
-    else:
-        package = st.session_state.get("latest_package_result", {})
-        endpoint = st.session_state.get("latest_endpoint_result", {}).get("result", {})
-        _metrics(package.get("risk_score"), endpoint.get("risk_score"), None)
-        st.caption("Latest independent session scores are reference only; they are not linked to this scenario. Run correlation to assess the selected evidence.")
-        empty_table(["Timestamp", "Package", "Version", "Endpoint", "Source"], "No correlation result for the current inputs.")
+    elif context is not None:
+        st.caption("Ready to investigate. Results will appear after you run correlation.")
 
 
 def _metrics(package, endpoint, correlated):
     columns = st.columns(3)
     for column, label, score in zip(columns, ["Package risk score", "Endpoint risk score", "Correlated risk score"], [package, endpoint, correlated]):
-        column.metric(label, risk_score_value(score))
+        value = risk_score_value(score)
+        column.metric(label, f"{value:.1f} / 100" if isinstance(value, (int, float)) else value)
 
 
 def _render_result(record):
@@ -142,8 +140,8 @@ def _render_result(record):
     (st.warning if result.get("correlated") else st.info)(result.get("assessment", "Assessment unavailable"))
     if result.get("correlated_risk_score") is None:
         st.caption("No combined score was returned; this is not a zero-risk finding.")
-    st.subheader("Installation records")
-    st.dataframe(pd.DataFrame(result.get("installation_records", [])), hide_index=True, width="stretch")
+    with st.expander("Installation records"):
+        st.dataframe(pd.DataFrame(result.get("installation_records", [])), hide_index=True, width="stretch")
     st.subheader("Incident timeline")
     if result.get("timeline"):
         st.dataframe(pd.DataFrame(result["timeline"]), hide_index=True, width="stretch")
@@ -152,5 +150,5 @@ def _render_result(record):
     st.subheader("Correlation evidence")
     for evidence in result.get("evidence", []):
         st.write(evidence)
-    st.caption("Deployment parameters were fitted on development data. This interactive result is not a held-out evaluation measurement.")
+    st.caption("A correlated signal is an association, not proof of causation. Synthetic-data assessments are not evidence of a live incident.")
     st.download_button("Download investigation", json.dumps(record, indent=2), file_name="correlation_assessment.json", mime="application/json")

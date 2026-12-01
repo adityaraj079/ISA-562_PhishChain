@@ -90,14 +90,13 @@ def validate_events(frame):
 def render() -> None:
 
     page_intro(
-        "Module 2 · Archana",
+        "Endpoint activity",
         "Endpoint Analysis",
-        "Behavioral anomaly detection using synthetic endpoint telemetry.",
+        "Find unusual file activity in your synthetic event logs.",
     )
 
     st.caption(
-        "Research prototype. Synthetic telemetry only. "
-        "Anomaly scores are not ransomware probabilities."
+        "Synthetic telemetry only · Scores describe unusual behavior, not the probability of ransomware."
     )
 
     status = inspect_module(_SPEC)
@@ -106,12 +105,15 @@ def render() -> None:
     source = st.radio(
         "Data source",
         [
-            "Built-in synthetic dataset",
-            "Upload synthetic dataset"
+            "Upload synthetic dataset",
+            "Built-in synthetic dataset"
         ],
-        horizontal=True
+        horizontal=True,
+        key="endpoint_source",
+        index=0 if st.session_state.get("endpoint_source_preference", "Upload synthetic dataset") == "Upload synthetic dataset" else 1,
     )
 
+    st.session_state["endpoint_source_preference"] = source
     try:
 
         if source == "Built-in synthetic dataset":
@@ -131,7 +133,9 @@ def render() -> None:
             )
 
             if upload is None:
-                st.info("Upload a synthetic CSV or JSON dataset.")
+                with st.expander("Required log format"):
+                    st.write("CSV or JSON, up to 1 MB. Include timestamp (UTC), endpoint_id, event_type, path, and process. Supported events: file_read, file_write, file_create, file_rename.")
+                    st.caption("No logs yet? Select Built-in synthetic dataset to try a demonstration.")
                 return
 
             if upload.size > MAX_UPLOAD_BYTES:
@@ -164,12 +168,7 @@ def render() -> None:
         events["endpoint_id"].unique().tolist()
     )
 
-    st.success("Synthetic endpoint dataset loaded.")
-
-    col1, col2 = st.columns(2)
-
-    col1.metric("Available endpoints", len(hosts))
-    col2.metric("Total event records", len(events))
+    st.caption(f"{len(hosts):,} endpoints · {len(events):,} event records · Synthetic telemetry")
 
     endpoint_id = st.selectbox(
         "Endpoint or host",
@@ -228,7 +227,7 @@ def render() -> None:
     _, result, threshold = saved
     score = result["risk_score"]
     suspicious = score >= threshold
-    st.caption(f"Source: {source_label}. Module-reported status: {result.get('status', 'unspecified')}.")
+    st.caption(f"Source: {source_label}")
 
     st.divider()
 
@@ -265,20 +264,10 @@ def render() -> None:
     else:
 
         st.success(
-            "Endpoint activity is below the prototype threshold."
+            "Activity is below the alert threshold. This does not establish that the endpoint is safe."
         )
 
-    col1, col2 = st.columns(2)
-
-    col1.metric(
-        "Events analyzed",
-        result["total_events"]
-    )
-
-    col2.metric(
-        "Rolling windows",
-        result["windows_analyzed"]
-    )
+    st.caption(f"{result['total_events']:,} events analyzed across {result['windows_analyzed']:,} rolling windows.")
 
     st.subheader("File activity time series")
 
@@ -321,15 +310,9 @@ def render() -> None:
 
         st.info("No behavioral indicators available.")
 
-    st.subheader("Endpoint event table")
-
-    evidence = pd.DataFrame(result["events"])
-
-    st.dataframe(
-        evidence,
-        hide_index=True,
-        width="stretch"
-    )
+    with st.expander("Supporting events and analysis details"):
+        st.dataframe(pd.DataFrame(result["events"]), hide_index=True, width="stretch")
+        st.caption(f"Detector status: {result.get('status', 'unspecified')}. Synthetic research data; manually selected feature weights. False positives are possible.")
 
     st.download_button(
         "Download analysis results",

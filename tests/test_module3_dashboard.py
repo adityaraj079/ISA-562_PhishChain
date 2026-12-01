@@ -15,6 +15,10 @@ def open_page(page):
     app = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30).run()
     app.sidebar.radio[0].set_value(page).run()
     assert not app.exception
+    if page == "Endpoint Analysis":
+        next(r for r in app.radio if r.label == "Data source").set_value("Built-in synthetic dataset").run()
+    if page == "Incident Investigation":
+        next(r for r in app.radio if r.label == "Investigation inputs").set_value("Provided scenarios").run()
     return app
 
 
@@ -55,7 +59,7 @@ def test_investigation_renders_linked_and_unrelated_cases_and_persists():
     app.sidebar.radio[0].set_value("Incident Investigation").run()
     assert app.metric[2].value != "—"
     app.selectbox[0].set_value("G5: Suspicious but unrelated events").run()
-    assert app.metric[2].value == "—"
+    assert not app.metric
     app.button[0].click().run()
     assert not app.exception and not app.error
     result = app.session_state["correlation_display"]["result"]
