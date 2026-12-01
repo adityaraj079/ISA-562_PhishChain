@@ -12,7 +12,7 @@ RansomChain is a course prototype for ISA 562 at George Mason University. This r
 
 Streamlit integration and deployment: Aditya.
 
-Modules 1 and 2 are integrated with their teammate-supplied configs, datasets, and offline evaluation artifacts. Module 3 remains pending. See [the integration record](docs/module12_integration.md) for runtime behavior, validation, and known limitations. The [teammate prompts](prompts/) are the development specifications. Module interfaces and the remaining provisional Module 3 assumptions are documented in [docs/module_contracts.md](docs/module_contracts.md), with unresolved decisions in [docs/integration_review.md](docs/integration_review.md). The directory map is in [docs/repository_structure.md](docs/repository_structure.md).
+All three modules are integrated with their teammate-supplied configs, datasets, and offline evaluation artifacts. See [Module 3 dashboard integration](docs/module3_dashboard_integration.md) for scenario replay, session correlation, and combined evaluation. See [the integration record](docs/module12_integration.md) for runtime behavior, validation, and known limitations. The [teammate prompts](prompts/) are the development specifications. Module interfaces are documented in [docs/module_contracts.md](docs/module_contracts.md), with unresolved decisions in [docs/integration_review.md](docs/integration_review.md). The directory map is in [docs/repository_structure.md](docs/repository_structure.md).
 
 The target runtime is Python 3.11. No FastAPI service, frontend framework, container platform, or external database is required.
 
@@ -60,8 +60,8 @@ Keep future credentials out of Git:
    - `artifacts/module2_config.json`
    - `artifacts/module3_config.json`
 3. Produce that JSON with the offline training or calibration workflow. Do not train inside the Streamlit process.
-4. Restart the app after adding or editing Python modules. `modules/registry.py` imports the callable and reads the config. If either is missing or invalid, the page shows **Module not integrated** instead of raising an exception. Package scanning and endpoint analysis are connected. Incident correlation remains pending Module 3 and installation data.
-5. Modules 1 and 2 retain their original evaluation artifacts and have separate Research and Performance views. Agree with Chaitra on combined evaluation output formats. `results/evaluation_summary.json` is a provisional dashboard convention, not a teammate deliverable mandated by the prompts. Only load results after a real offline run. Until that file exists, Research and Performance shows **Not measured**.
+4. Restart the app after adding or editing Python modules. `modules/registry.py` imports the callable and reads the config. If either is missing or invalid, the page shows **Module not integrated** instead of raising an exception. Package scanning and endpoint analysis are connected. Incident Investigation can replay provided scenarios or correlate session assessments with uploaded synthetic installation records.
+5. Modules 1 and 2 retain their original evaluation artifacts and have separate Research and Performance views. The combined view reads Chaitra's `results/evaluation_summary.json`. Its per-model metrics, confusion matrices, scenario results, and benchmarks come from the independently supplied offline evaluation. Missing artifacts remain **Not measured**.
 
 Illustrative interface text is not a research result. Simulated logs, if added later, need an explicit simulated-data label and must stay separate from real package metadata.
 
@@ -75,10 +75,10 @@ The tests cover missing integrations, all navigation sections, both teammate det
 
 ## Remaining integration work
 
-- Module 3 still needs its independently implemented callable, config, synthetic installation records, and reviewed joins. Modules 1 and 2 are wired to their actual contracts.
+- All three delivered modules are wired to their documented contracts. Review further changes through teammate PRs; preserve provenance and separation of inference evidence from ground truth.
 - Resolve Module 2's returned status/config mismatch and grouped cross-validation limitation with its owner before making broader research claims.
-- Pass package and endpoint results plus installation records to correlation; render its timeline, evidence, and assessment. Scenario labels alone are not inputs sufficient for an assessment.
-- Agree on the offline evaluation schema and export actual measurements. The UI cannot establish the provenance of an evaluation file.
+- Correlation uses exact package/version/host matches and temporal evidence. A detected association does not establish causation; no live endpoint collection is performed.
+- Keep combined evaluation limitations visible: synthetic telemetry and installations, fixed component configs, shared simulation mechanisms, and development-fitted deployment parameters.
 - The scaffold is maintained on `main`. Review subsequent changes with `git status --short` and `git diff` before committing. Deployment can track this branch directly.
 
 ## Course constraints
@@ -100,4 +100,5 @@ Each owner synchronizes with `main`, completes and approves their independent wo
 - **Package Scanner:** enter `ransomchain-test-hijacked-utils` for an offline simulated example, scan Latest, then choose a returned version and scan again. Other package names use public npm metadata, with local snapshot fallback.
 - **Endpoint Analysis:** choose the synthetic evaluation or calibration split and a host, then analyze. Alternatively upload a synthetic CSV/JSON matching [the Module 2 schema](docs/module2_schema.md).
 - **Overview:** session assessment counts and independent flagged results; no automatic host monitoring.
-- **Research and Performance:** choose Module 1 or Module 2 to view owner-provided offline results and limitations. The combined view remains pending.
+- **Incident Investigation:** select a provided G1–G5 scenario instance and run all three modules, or select session assessments and upload synthetic installation records.
+- **Research and Performance:** choose Combined framework, Module 1, or Module 2. The combined view compares three approaches on the same controlled dataset and displays the owner's offline metrics and limitations.

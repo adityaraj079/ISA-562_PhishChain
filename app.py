@@ -1,4 +1,4 @@
-"""RansomChain Streamlit entry point.
+"""RansomChain Streamlit entry point: integrated Modules 1, 2, and 3.
 
 Launch locally with:
 

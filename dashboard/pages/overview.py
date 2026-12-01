@@ -14,13 +14,14 @@ def render() -> None:
         "RansomChain",
         "Software Supply Chain Risk Assessment and Incident Investigation",
     )
-    st.caption("Counts reflect completed assessments in this browser session only. No endpoints are monitored automatically; correlation awaits Module 3.")
+    st.caption("Counts reflect completed assessments in this browser session only. No endpoints are monitored automatically. Correlated signals represent synthetic installation associations, not proof of causation.")
     packages, endpoints = records("package"), records("endpoint")
     columns = st.columns(4)
     columns[0].metric("Package versions analyzed", len(packages))
     columns[1].metric("Endpoint assessments", len(endpoints))
     columns[2].metric("Flagged package versions", sum(bool(item.get("flagged")) for item in packages))
-    columns[3].metric("Correlated incidents", "—", help="Module 3 not integrated")
+    correlated = [item for item in records("correlation") if item["result"].get("correlated")]
+    columns[3].metric("Correlated signals", len(correlated), help="Unique input sets assessed in this session; not an incident count.")
 
     left, right = st.columns([1.15, 0.85])
     with left:
@@ -32,9 +33,13 @@ def render() -> None:
             {"Source": "Module 2", "Subject": item["result"]["endpoint_id"], "Risk score": item["result"]["risk_score"], "Data": item["source"]}
             for item in endpoints if item.get("flagged")
         ]
+        alerts += [
+            {"Source": "Module 3", "Subject": item["context"], "Risk score": item["result"]["correlated_risk_score"], "Data": "Synthetic installation association"}
+            for item in correlated
+        ]
         if alerts:
             st.dataframe(alerts, hide_index=True, width="stretch")
-            st.caption("Latest flagged assessments per package version or endpoint dataset. Independent risk signals, not correlated incidents.")
+            st.caption("Latest flagged assessments per package version or endpoint dataset. Module 3 entries are correlated signals, not confirmed incidents.")
         else:
             empty_table(["Source", "Subject", "Risk score", "Data"], "No flagged assessments in this session.")
 
@@ -48,7 +53,7 @@ def render() -> None:
         )
         st.markdown(
             """
-            | Stage | Owner | Future interface |
+            | Stage | Owner | Runtime interface |
             | --- | --- | --- |
             | npm Supply-Chain Detector | Sampreeth | `modules/supply_chain_detector.py` |
             | Ransomware Behavior Detector | Archana | `modules/behavior_detector.py` |

@@ -1,12 +1,12 @@
 # Dashboard integration assumptions and module contracts
 
-**Current status (2026-11-30):** Modules 1 and 2 are implemented and integrated from teammate PRs. Their authoritative actual interfaces are [Module 1's contract](module1_supply_chain.md) and [Module 2's schema](module2_schema.md); see [runtime integration and known discrepancies](module12_integration.md). Module 3 remains absent. Historical provisional notes below are retained for comparison and do not override these delivered contracts.
+**Current status (2026-11-30):** All three modules are integrated. Delivered contracts: [Module 1](module1_supply_chain.md), [Module 2](module2_schema.md), and [Module 3](module3_implementation.md). See [Module 3 dashboard integration](module3_dashboard_integration.md) for actual input adapters and evaluation schema. Historical provisional notes below do not override delivered contracts.
 
 Module 1 uses `assess_package(package_name, version, config)` and returns its documented error/source/version fields. Module 2 uses `assess_endpoint(endpoint_id, events, config)` with the five-column synthetic-event DataFrame, and the dashboard applies its configured threshold. Neither module is trained by Streamlit.
 
 The Markdown files in `prompts/` are the authoritative development specifications. They fix ownership, module/config filenames, notebooks, and responsibilities, but do not define callable signatures or serialized dataset schemas. The signatures and field names below describe the existing dashboard adapter assumptions, pending teammate agreement; they are not new requirements imposed on teammate implementations. See [integration_review.md](integration_review.md) for discrepancies and the manual integration checklist.
 
-The following original assumptions predate the delivered Modules 1 and 2; only Module 3 still awaits implementation. Module 3 remains unimplemented; Modules 1 and 2 now follow their delivered contracts linked above. The dashboard loads a module only when the file, the callable, and a calibrated JSON config are all present. Until then every page reports **Module not integrated** and continues to run.
+The following original assumptions predate the delivered implementations; actual contracts are linked above. The dashboard loads a module only when the file, the callable, and a calibrated JSON config are all present. Until then every page reports **Module not integrated** and continues to run.
 
 Training and parameter calibration stay offline. The Streamlit process only reads the finished config and calls the function.
 
@@ -107,7 +107,7 @@ Conceptual output:
 
 Planned scenario groups, used as labels rather than as findings:
 
-The incident action remains pending even when Module 3 is present until package and endpoint results and installation records are connected. Do not wire scenario labels or ground truth as a shortcut to an assessment. If the owners agree to retain fixture-selection context, use the group identifier (`G1`–`G5`) rather than the complete display label. Correlation must use actual package/version/host/timestamp evidence.
+The incident action now passes assessed package and endpoint evidence plus validated synthetic installation records to Module 3. Do not wire scenario labels or ground truth as a shortcut to an assessment. The dashboard passes constant `scenario="dashboard"` context; G1–G5 labels only filter input selection. Correlation must use actual package/version/host/timestamp evidence.
 
 - G1: Linked supply-chain threat
 - G2: Suspicious package only
@@ -117,7 +117,7 @@ The incident action remains pending even when Module 3 is present until package 
 
 ## Offline evaluation artifact
 
-`results/evaluation_summary.json` is the existing dashboard's optional export convention, not a filename required by Chaitra's prompt. Its schema needs manual agreement or an adapter to the independently produced evaluation outputs. When it is absent, the Research and Performance page shows **Not measured**. When a teammate exports it, the page can display these fields if they exist:
+`results/evaluation_summary.json` is now supplied by Module 3. Metric fields and confusion matrices are dictionaries keyed by approach; `scenarios` is a list of group results. The dashboard adapts these actual outputs without modifying the artifact. When it is absent, the Research and Performance page shows **Not measured**. When a teammate exports it, the page can display these fields if they exist:
 
 - `precision`, `recall`, `f1`, `false_positive_rate`
 - `confusion_matrices`

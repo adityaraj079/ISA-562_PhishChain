@@ -28,8 +28,8 @@ def render() -> None:
         "Research and Performance",
         "Reserved space for measured results exported by the offline evaluation workflow.",
     )
-    scope = st.selectbox("Evaluation scope", ["Combined framework (Module 3 pending)", "Module 1", "Module 2"])
-    if scope != "Combined framework (Module 3 pending)":
+    scope = st.selectbox("Evaluation scope", ["Combined framework", "Module 1", "Module 2"])
+    if scope != "Combined framework":
         _module_evaluation(scope)
         return
     st.info(
@@ -88,14 +88,28 @@ def _load_summary() -> dict | None:
 
 
 def _render_summary(summary: dict) -> None:
+    st.info(f"{summary.get('evaluation_method', 'Offline evaluation')} · {summary.get('total_scenarios', 'Unknown')} scenarios. Target: linked supply-chain-associated scenarios (G1).")
+    st.warning("Controlled experimental results, not production detection rates. Component detectors remain fixed across folds; deployment parameters were fitted separately on development data.")
+    metrics = {key: value for key, value in summary.items() if key in dict(METRIC_FIELDS) and isinstance(value, dict)}
+    models = list(dict.fromkeys(model for values in metrics.values() for model in values))
+    selected = st.selectbox("Approach", models, index=models.index("RansomChain") if "RansomChain" in models else 0) if models else None
     columns = st.columns(4)
     for column, (key, label) in zip(columns, METRIC_FIELDS):
-        value = summary.get(key)
-        column.metric(label, value if isinstance(value, (int, float)) else "—")
-
+        raw = summary.get(key)
+        value = raw.get(selected) if isinstance(raw, dict) else raw
+        valid = type(value) in (float, int) and 0 <= value <= 1
+        column.metric(label, f"{value:.3f}" if valid else "—")
+    if models:
+        st.subheader("Same-dataset comparison")
+        st.dataframe(pd.DataFrame(metrics), width="stretch")
     matrices = summary.get("confusion_matrices")
     st.subheader("Confusion matrices")
-    if isinstance(matrices, list) and matrices:
+    if isinstance(matrices, dict) and matrices:
+        for model, matrix in matrices.items():
+            figure = go.Figure(go.Heatmap(z=matrix, x=["Not linked", "Linked"], y=["Not linked", "Linked"], texttemplate="%{z}", showscale=False))
+            figure.update_layout(title=model, xaxis_title="Predicted", yaxis_title="Actual", yaxis_autorange="reversed", height=300)
+            st.plotly_chart(figure, width="stretch")
+    elif isinstance(matrices, list) and matrices:
         st.json(matrices)
     else:
         show_chart("The artifact does not include confusion matrices.")
@@ -107,8 +121,12 @@ def _render_summary(summary: dict) -> None:
     else:
         st.caption(NOT_MEASURED)
 
+    st.caption(f"Benchmark: {summary.get('benchmark_sample_size', 'unspecified')} scenarios, {summary.get('benchmark_trials', 'unspecified')} trials. {summary.get('benchmark_scope', 'Scope unspecified')}. Different retained output structures affect memory comparisons.")
     _comparison_chart("Execution time comparison", summary.get("execution_time_seconds"), "Seconds")
-    _comparison_chart("Memory consumption comparison", summary.get("memory_mb"), "MB")
+    _comparison_chart("Memory consumption comparison", summary.get("memory_mb"), "MiB (Python-traced peak)")
+    with st.expander("Evaluation limitations", expanded=True):
+        for limitation in summary.get("limitations", []):
+            st.write(f"- {limitation}")
 
 
 def _comparison_chart(title: str, values: object, y_title: str) -> None:
