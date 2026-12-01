@@ -1,0 +1,8 @@
+{
+    "package_threshold": 33.127,
+    "endpoint_threshold": 50.08,
+    "window_threshold": 50.08,
+    "observation_window_hours": 24,
+    "alpha": 0.5,
+    "status": "calibrated_on_synthetic_development_data"
+}

@@ -1,0 +1,23 @@
+{
+    "operating_system": "Windows-10-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "architecture": "AMD64",
+    "physical_cpu_cores": 12,
+    "logical_cpu_cores": 16,
+    "total_ram_gb": 15.69,
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.67.0",
+    "random_seed": 562,
+    "benchmark_trials": 5,
+    "benchmark_sample_sizes": [
+        10,
+        25,
+        50,
+        75,
+        100
+    ]
+}
