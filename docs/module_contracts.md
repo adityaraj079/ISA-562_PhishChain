@@ -14,7 +14,7 @@ Training and parameter calibration stay offline. The Streamlit process only read
 | --- | --- | --- | --- | --- |
 | npm Supply-Chain Detector | `modules/supply_chain_detector.py` | Sampreeth | `artifacts/module1_config.json` | `assess_package` |
 | Ransomware Behavior Detector | `modules/behavior_detector.py` | Archana | `artifacts/module2_config.json` | `assess_endpoint` |
-| Risk Correlation Engine | `modules/correlation_engine.py` | Chaitra | `artifacts/module3_config.json` | `correlate` |
+| Risk Correlation Engine | `modules/correlation_engine.py` | Chaithra | `artifacts/module3_config.json` | `correlate` |
 
 Streamlit, integration, and deployment remain with Aditya (`app.py` and `dashboard/`).
 
@@ -59,8 +59,8 @@ def assess_endpoint(endpoint_id: str | None, events: object | None, config: dict
 
 Conceptual input:
 
-- `endpoint_id`: host label from a synthetic endpoint dataset; agree with Chaitra on the shared identifier.
-- `events`: synthetic tabular log. Current display columns (timestamp, event type, path, process) are illustrative, not a validated input schema. Host identity, timestamp format/timezone, event vocabulary, and serialization remain to be agreed by Archana and Chaitra.
+- `endpoint_id`: host label from a synthetic endpoint dataset; agree with Chaithra on the shared identifier.
+- `events`: synthetic tabular log. Current display columns (timestamp, event type, path, process) are illustrative, not a validated input schema. Host identity, timestamp format/timezone, event vocabulary, and serialization remain to be agreed by Archana and Chaithra.
 - `config`: contents of `artifacts/module2_config.json`.
 
 Conceptual output:
@@ -74,7 +74,7 @@ Module 2 now receives validated synthetic events and a selected endpoint from `d
 
 ## Module 3 — `correlate`
 
-Owner: Chaitra.
+Owner: Chaithra.
 
 ```python
 def correlate(
