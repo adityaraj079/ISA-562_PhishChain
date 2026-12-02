@@ -8,7 +8,7 @@ RansomChain is a course prototype for ISA 562 at George Mason University. This r
 | --- | --- | --- | --- |
 | 1 | npm supply-chain detection | Sampreeth | `modules/supply_chain_detector.py` |
 | 2 | Ransomware behavior detection | Archana | `modules/behavior_detector.py` |
-| 3 | Risk correlation | Chaitra | `modules/correlation_engine.py` |
+| 3 | Risk correlation | Chaithra | `modules/correlation_engine.py` |
 
 Streamlit integration and deployment: Aditya.
 
@@ -61,7 +61,7 @@ Keep future credentials out of Git:
    - `artifacts/module3_config.json`
 3. Produce that JSON with the offline training or calibration workflow. Do not train inside the Streamlit process.
 4. Restart the app after adding or editing Python modules. `modules/registry.py` imports the callable and reads the config. If either is missing or invalid, the page shows **Module not integrated** instead of raising an exception. Package scanning and endpoint analysis are connected. Incident Investigation can replay provided scenarios or correlate session assessments with uploaded synthetic installation records.
-5. Modules 1 and 2 retain their original evaluation artifacts and have separate Research and Performance views. The combined view reads Chaitra's `results/evaluation_summary.json`. Its per-model metrics, confusion matrices, scenario results, and benchmarks come from the independently supplied offline evaluation. Missing artifacts remain **Not measured**.
+5. Modules 1 and 2 retain their original evaluation artifacts and have separate Research and Performance views. The combined view reads Chaithra's `results/evaluation_summary.json`. Its per-model metrics, confusion matrices, scenario results, and benchmarks come from the independently supplied offline evaluation. Missing artifacts remain **Not measured**.
 
 Illustrative interface text is not a research result. Simulated logs, if added later, need an explicit simulated-data label and must stay separate from real package metadata.
 
@@ -91,7 +91,7 @@ This prototype must not install npm packages, collect private device data, or cr
 | --- | --- | --- |
 | Sampreeth | `feature/module1-supply-chain` | `main` |
 | Archana | `feature/module2-behavior` | `main` |
-| Chaitra | `feature/module3-correlation` | `main` |
+| Chaithra | `feature/module3-correlation` | `main` |
 
 Each owner synchronizes with `main`, completes and approves their independent work, verifies their notebook/module/artifacts, and submits a PR. Review the [integration checklist](docs/integration_review.md) before manually merging. Do not merge teammate PRs automatically. A merge into `main` triggers the existing Streamlit deployment only if it tracks `main` and automatic redeployment is configured; this task has not inspected or changed those settings.
 
